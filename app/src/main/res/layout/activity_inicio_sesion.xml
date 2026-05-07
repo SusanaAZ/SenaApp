@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F2EC"
+    android:padding="24dp">
+
+    <!-- Contenedor central -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/logoLogin"
+            android:layout_width="180dp"
+            android:layout_height="100dp"
+            android:src="@drawable/sena_logos"
+            android:contentDescription="Logo SENA"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/inicioSesion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Iniciar sesión"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#0F2E3A"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Usuario -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Usuario"
+            app:boxBackgroundMode="outline"
+            app:boxCornerRadiusTopStart="14dp"
+            app:boxCornerRadiusTopEnd="14dp"
+            app:boxCornerRadiusBottomStart="14dp"
+            app:boxCornerRadiusBottomEnd="14dp"
+            app:boxStrokeColor="#43A047"
+            android:layout_marginBottom="14dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etUsuarioLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPersonName"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Contraseña -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contraseña"
+            app:boxBackgroundMode="outline"
+            app:boxCornerRadiusTopStart="14dp"
+            app:boxCornerRadiusTopEnd="14dp"
+            app:boxCornerRadiusBottomStart="14dp"
+            app:boxCornerRadiusBottomEnd="14dp"
+            app:boxStrokeColor="#43A047"
+            app:endIconMode="password_toggle"
+            android:layout_marginBottom="26dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etContrasenaLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Botón entrar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEntrar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Iniciar sesión"
+            android:textAllCaps="false"
+            android:textSize="17sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#43A047"
+            android:elevation="6dp"
+            app:cornerRadius="18dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Botón regresar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRegresar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Regresar"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="#43A047"
+            android:backgroundTint="@android:color/white"
+            app:cornerRadius="18dp"
+            app:strokeColor="#43A047"
+            app:strokeWidth="2dp"/>
+    </LinearLayout>
+
+    <!-- Footer -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SENA · Lengua de Señas Mexicana"
+        android:textSize="12sp"
+        android:textColor="#8A8A8A"
+        android:layout_gravity="center_horizontal"/>
+
+</LinearLayout>

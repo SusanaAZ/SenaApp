@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SENA">
+        <activity
+            android:name=".CuestionarioDificil"
+            android:exported="false" />
+        <activity
+            android:name=".CuestionarioIntermedio"
+            android:exported="false" />
+        <activity
+            android:name=".CuestionarioFacil"
+            android:exported="false" />
+        <activity
+            android:name=".Vestimenta"
+            android:exported="false" />
+        <activity
+            android:name=".Cuerpo"
+            android:exported="false" />
+        <activity
+            android:name=".Animales"
+            android:exported="false" />
+        <activity
+            android:name=".Alimentos"
+            android:exported="false" />
+        <activity
+            android:name=".Numeros"
+            android:exported="false" />
+        <activity
+            android:name=".Colores"
+            android:exported="false" />
+        <activity
+            android:name=".AbecedarioMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CategoriaLista"
+            android:exported="false" />
+        <activity
+            android:name=".Bienvenida"
+            android:exported="false" />
+        <activity
+            android:name=".Progreso"
+            android:exported="false" />
+        <activity
+            android:name=".Perfil"
+            android:exported="false" />
+        <activity
+            android:name=".Configuracion"
+            android:exported="false" />
+        <activity
+            android:name=".Diccionario"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Avanzado"
+            android:exported="false" />
+        <activity
+            android:name=".Intermedio"
+            android:exported="false" />
+        <activity
+            android:name=".Introduccion"
+            android:exported="false" />
+        <activity
+            android:name=".Basico"
+            android:exported="false" />
+        <activity
+            android:name=".Registro"
+            android:exported="false" />
+        <activity
+            android:name=".InicioSesion"
+            android:exported="false" />
+        <activity
+            android:name=".Inicio"
+            android:exported="false" />
+        <activity
+            android:name=".Cuestionarios"
+            android:exported="false" />
+        <activity
+            android:name=".Juegos"
+            android:exported="false" />
+    </application>
+
+</manifest>
