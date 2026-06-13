@@ -1,92 +1,302 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="#F5F2EC"
-    android:padding="24dp">
+    android:fillViewport="true"
+    android:background="@drawable/bg_screen_avanzado">
 
-    <!-- Contenedor principal centrado -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:gravity="center"
+        android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <!-- Logo -->
-        <ImageView
-            android:id="@+id/logo"
-            android:layout_width="200dp"
-            android:layout_height="200dp"
-            android:contentDescription="Logo SENA"
-            android:scaleType="fitCenter"
-            android:src="@drawable/logo_sena"
-            android:layout_marginBottom="16dp"/>
-
-        <!-- Nombre App -->
-        <TextView
-            android:id="@+id/titulo"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="SENA"
-            android:textSize="36sp"
-            android:textStyle="bold"
-            android:textColor="#0F2E3A"
-            android:letterSpacing="0.15"
-            android:layout_marginBottom="6dp"/>
-
-        <!-- Slogan -->
-        <TextView
-            android:id="@+id/slogan"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Aprende con las manos, comunica sin límites"
-            android:textSize="15sp"
-            android:textColor="#4A5A60"
-            android:gravity="center"
-            android:layout_marginBottom="32dp"/>
-
-        <!-- Botón Iniciar sesión -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnIniciar"
+        <!-- Encabezado visual -->
+        <RelativeLayout
             android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:text="Iniciar sesión"
-            android:textSize="18sp"
-            android:textAllCaps="false"
-            android:textColor="@android:color/white"
-            android:backgroundTint="#43A047"
-            android:elevation="6dp"
-            app:cornerRadius="18dp"
-            app:rippleColor="#66FFFFFF"
-            android:layout_marginBottom="16dp"/>
+            android:layout_height="310dp"
+            android:background="@drawable/bg_header_avanzado"
+            android:elevation="10dp"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="24dp">
 
-        <!-- Botón Registrarse -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnRegistrarse"
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_alignParentStart="true"
+                android:background="@drawable/bg_chip_header_avanzado"
+                android:gravity="center"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:text="SENA"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_alignParentEnd="true"
+                android:background="@drawable/bg_chip_header_avanzado"
+                android:gravity="center"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:text="LSM"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <!-- Logo -->
+                <FrameLayout
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:background="@drawable/bg_nav_selected_avanzado"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/logo"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="Logo SENA"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/logo_sena" />
+
+                </FrameLayout>
+
+                <!-- Nombre App -->
+                <TextView
+                    android:id="@+id/titulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SENA"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"
+                    android:letterSpacing="0.15"
+                    android:layout_marginTop="18dp" />
+
+                <!-- Slogan -->
+                <TextView
+                    android:id="@+id/slogan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Aprende con las manos, comunica sin límites"
+                    android:textSize="15sp"
+                    android:textColor="#E0F2FE"
+                    android:gravity="center"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <!-- Contenido inferior -->
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:text="Registrarse"
-            android:textSize="18sp"
-            android:textAllCaps="false"
-            android:textColor="#43A047"
-            android:backgroundTint="@android:color/white"
-            android:elevation="2dp"
-            app:cornerRadius="18dp"
-            app:strokeColor="#43A047"
-            app:strokeWidth="2dp"/>
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="28dp">
+
+            <!-- Tarjeta de bienvenida -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_avanzado_intro"
+                android:elevation="6dp"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_avanzado"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="Bienvenido"
+                    android:textColor="#0F766E"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Comienza tu aprendizaje"
+                    android:textColor="#111827"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="14dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Explora señas, practica con cuestionarios y mejora tu comunicación visual paso a paso."
+                    android:textColor="#64748B"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="22dp" />
+
+                <!-- Botón Iniciar sesión -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnIniciar"
+                    android:layout_width="match_parent"
+                    android:layout_height="58dp"
+                    android:text="Iniciar sesión"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:textColor="@android:color/white"
+                    android:elevation="5dp"
+                    app:backgroundTint="#16A34A"
+                    app:cornerRadius="18dp"
+                    app:rippleColor="#99F6E4"
+                    app:strokeColor="#86EFAC"
+                    app:strokeWidth="1dp" />
+
+                <!-- Botón Registrarse -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRegistrarse"
+                    android:layout_width="match_parent"
+                    android:layout_height="58dp"
+                    android:text="Registrarse"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:textColor="#0F766E"
+                    android:elevation="2dp"
+                    android:layout_marginTop="12dp"
+                    app:backgroundTint="#FFFFFF"
+                    app:cornerRadius="18dp"
+                    app:rippleColor="#CCFBF1"
+                    app:strokeColor="#0F766E"
+                    app:strokeWidth="2dp" />
+
+            </LinearLayout>
+
+            <!-- Tarjetas pequeñas -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="18dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="96dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_topic_card_green"
+                    android:elevation="3dp"
+                    android:padding="10dp"
+                    android:layout_marginEnd="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Aprende"
+                        android:textColor="#14532D"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Señas"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="96dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_topic_card_blue"
+                    android:elevation="3dp"
+                    android:padding="10dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginEnd="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Practica"
+                        android:textColor="#075985"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Juegos"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="96dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_topic_card_purple"
+                    android:elevation="3dp"
+                    android:padding="10dp"
+                    android:layout_marginStart="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Avanza"
+                        android:textColor="#581C87"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Niveles"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Footer -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="© 2026 SENA · Inclusión y accesibilidad"
+                android:textSize="12sp"
+                android:textColor="#64748B"
+                android:gravity="center"
+                android:layout_marginTop="24dp" />
+
+        </LinearLayout>
+
     </LinearLayout>
 
-    <!-- Footer sutil -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="© 2026 SENA · Inclusión y accesibilidad"
-        android:textSize="12sp"
-        android:textColor="#8A8A8A"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginTop="8dp"/>
-
-</LinearLayout>
+</ScrollView>

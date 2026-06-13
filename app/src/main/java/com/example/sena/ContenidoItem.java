@@ -1,20 +1,48 @@
 package com.example.sena;
 
 public class ContenidoItem {
+
     private final String id;
     private final String titulo;
     private final String descripcion;
-    private final String imageResName; // nombre del drawable, ej: "lsm_a" (por ahora puede ir "")
+    private final String imageResName;
 
     public ContenidoItem(String id, String titulo, String descripcion, String imageResName) {
-        this.id = id;
-        this.titulo = titulo;
-        this.descripcion = descripcion;
-        this.imageResName = imageResName;
+        this.id = limpiar(id);
+        this.titulo = limpiar(titulo);
+        this.descripcion = limpiar(descripcion);
+        this.imageResName = limpiar(imageResName);
     }
 
-    public String getId() { return id; }
-    public String getTitulo() { return titulo; }
-    public String getDescripcion() { return descripcion; }
-    public String getImageResName() { return imageResName; }
+    public String getId() {
+        return id;
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public String getDescripcion() {
+        return descripcion;
+    }
+
+    public String getImageResName() {
+        return imageResName;
+    }
+
+    public boolean tieneImagen() {
+        return imageResName != null && !imageResName.trim().isEmpty();
+    }
+
+    private String limpiar(String valor) {
+        if (valor == null) {
+            return "";
+        }
+        return valor.trim();
+    }
+
+    @Override
+    public String toString() {
+        return titulo;
+    }
 }

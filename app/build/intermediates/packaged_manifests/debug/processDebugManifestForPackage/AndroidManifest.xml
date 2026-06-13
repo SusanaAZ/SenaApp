@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.sena"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="24"
+        android:targetSdkVersion="36" />
+
+    <!-- Necesario para Retrofit / Spring Boot / enlaces externos -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <permission
+        android:name="com.example.sena.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.example.sena.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+
+    <application
+        android:allowBackup="true"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:debuggable="true"
+        android:extractNativeLibs="false"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:testOnly="true"
+        android:theme="@style/Theme.SENA"
+        android:usesCleartextTraffic="true" >
+
+        <!-- Pantalla principal / launcher -->
+        <activity
+            android:name="com.example.sena.MainActivity"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Inicio / sesión / registro -->
+        <activity
+            android:name="com.example.sena.Bienvenida"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.InicioSesion"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Registro"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Inicio"
+            android:exported="false" />
+
+        <!-- Módulos principales -->
+        <activity
+            android:name="com.example.sena.Introduccion"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Basico"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Intermedio"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Avanzado"
+            android:exported="false" />
+
+        <!-- Diccionario / contenido -->
+        <activity
+            android:name="com.example.sena.AbecedarioMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.CategoriaListaActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.DetalleContenidoActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Diccionario"
+            android:exported="false" />
+
+        <!-- Cuestionarios por categoría -->
+        <activity
+            android:name="com.example.sena.Colores"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Numeros"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Alimentos"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Animales"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Cuerpo"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Vestimenta"
+            android:exported="false" />
+
+        <!-- Cuestionarios generales -->
+        <activity
+            android:name="com.example.sena.Cuestionarios"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.CuestionarioFacil"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.CuestionarioIntermedio"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.CuestionarioDificil"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.QuizActivity"
+            android:exported="false" />
+
+        <!-- Juegos -->
+        <activity
+            android:name="com.example.sena.Juegos"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.JuegoMemoriaActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.JuegoAdivinanzaActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.JuegoCrucigramaActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.JuegoParejasActivity"
+            android:exported="false" />
+
+        <!-- Perfil / progreso / configuración -->
+        <activity
+            android:name="com.example.sena.Perfil"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Progreso"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.Configuracion"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.EditarPerfilActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.CambiarContrasenaActivity"
+            android:exported="false" />
+
+        <!-- Premium / pago -->
+        <activity
+            android:name="com.example.sena.PremiumActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.PagoSimuladoActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.PagoExitosoActivity"
+            android:exported="false" />
+
+        <!-- Soporte / legales -->
+        <activity
+            android:name="com.example.sena.ContactoActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.TerminosActivity"
+            android:exported="false" />
+
+        <!-- Historial / ranking / lecciones -->
+        <activity
+            android:name="com.example.sena.HistorialActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.RankingActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.LeccionesActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sena.DetalleActividadActivity"
+            android:exported="false" />
+
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false" />
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false" />
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="com.example.sena.androidx-startup"
+            android:exported="false" >
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup" />
+        </provider>
+
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:directBootAware="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.DUMP" >
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

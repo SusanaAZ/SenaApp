@@ -1,228 +1,450 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#43A047">
+    android:background="@drawable/bg_screen_avanzado">
 
+    <!-- Encabezado -->
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp">
+        android:layout_height="178dp"
+        android:background="@drawable/bg_header_avanzado"
+        android:elevation="10dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="16dp">
 
         <TextView
-            android:id="@+id/tvTituloPerfil"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Perfil"
+            android:layout_height="30dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_chip_header_avanzado"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="Cuenta"
             android:textColor="@android:color/white"
-            android:textSize="22sp"
-            android:textStyle="bold"
-            android:layout_centerInParent="true" />
+            android:textSize="12sp"
+            android:textStyle="bold" />
 
         <ImageView
             android:id="@+id/btnSettings"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
             android:layout_alignParentEnd="true"
-            android:layout_centerVertical="true"
-            android:src="@drawable/ic_settings" />
+            android:layout_marginTop="0dp"
+            android:background="@drawable/bg_nav_selected_avanzado"
+            android:padding="10dp"
+            android:src="@drawable/ic_settings"
+            android:tint="@android:color/white"
+            android:contentDescription="Configuración"
+            android:clickable="true"
+            android:focusable="true"
+            tools:ignore="UseAppTint" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="24dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTituloPerfil"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Perfil"
+                android:textColor="@android:color/white"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Consulta tu avance y administra tu cuenta"
+                android:textColor="#E0F2FE"
+                android:textSize="15sp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
     </RelativeLayout>
 
+    <!-- Contenido -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1">
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:gravity="center_horizontal"
-            android:padding="24dp">
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="28dp">
 
-            <ImageView
-                android:id="@+id/imgAvatar"
-                android:layout_width="96dp"
-                android:layout_height="96dp"
-                android:src="@drawable/ic_perfil" />
-
-            <TextView
-                android:id="@+id/tvNombre"
+            <!-- Tarjeta principal de perfil -->
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:paddingVertical="10dp"
-                android:paddingHorizontal="16dp"
-                android:gravity="center"
-                android:text="fergabyg"
-                android:textColor="@android:color/black"
-                android:textStyle="bold"
-                android:background="@android:color/white" />
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:background="@drawable/bg_card_avanzado_intro"
+                android:elevation="6dp"
+                android:padding="20dp"
+                android:layout_marginBottom="18dp">
 
-            <TextView
-                android:id="@+id/tvNivel"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:paddingVertical="10dp"
-                android:paddingHorizontal="16dp"
-                android:gravity="center"
-                android:text="Nivel 1"
-                android:textColor="@android:color/black"
-                android:textStyle="bold"
-                android:background="@android:color/white" />
+                <FrameLayout
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:background="@drawable/bg_nav_selected_avanzado"
+                    android:padding="12dp">
 
+                    <ImageView
+                        android:id="@+id/imgAvatar"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_perfil"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="Avatar de usuario" />
+
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_avanzado"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="Perfil activo"
+                    android:textColor="#0F766E"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="16dp" />
+
+                <TextView
+                    android:id="@+id/tvNombre"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="fergabyg"
+                    android:textColor="#111827"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:id="@+id/tvNivel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="@drawable/bg_chip_count_avanzado"
+                    android:gravity="center"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:text="Nivel 1"
+                    android:textColor="#2E7D32"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sigue practicando para desbloquear nuevos avances."
+                    android:textColor="#64748B"
+                    android:textSize="14sp"
+                    android:gravity="center"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="12dp" />
+
+            </LinearLayout>
+
+            <!-- Tarjeta de progreso -->
             <LinearLayout
                 android:id="@+id/layoutProgreso"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:paddingVertical="10dp"
-                android:paddingHorizontal="16dp"
+                android:layout_height="110dp"
                 android:orientation="horizontal"
                 android:gravity="center_vertical"
-                android:background="@android:color/white">
+                android:background="@drawable/bg_topic_card_blue"
+                android:elevation="5dp"
+                android:padding="16dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="18dp">
 
-                <ImageView
-                    android:id="@+id/iconProgreso"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:src="@drawable/ic_progreso" />
+                <FrameLayout
+                    android:layout_width="62dp"
+                    android:layout_height="62dp"
+                    android:background="@drawable/bg_icon_blue">
 
-                <TextView
-                    android:id="@+id/tvMiProgreso"
+                    <ImageView
+                        android:id="@+id/iconProgreso"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_progreso"
+                        android:tint="@android:color/white"
+                        android:contentDescription="Icono progreso"
+                        tools:ignore="UseAppTint" />
+
+                </FrameLayout>
+
+                <LinearLayout
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="8dp"
+                    android:layout_height="match_parent"
                     android:layout_weight="1"
-                    android:gravity="center"
-                    android:text="Mi Progreso"
-                    android:textColor="@android:color/black"
-                    android:textStyle="bold" />
+                    android:orientation="vertical"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="16dp">
+
+                    <TextView
+                        android:id="@+id/tvMiProgreso"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Mi Progreso"
+                        android:textColor="#075985"
+                        android:textSize="19sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Consulta tus puntos, niveles y avance de aprendizaje."
+                        android:textColor="#64748B"
+                        android:textSize="13sp"
+                        android:lineSpacingExtra="2dp"
+                        android:layout_marginTop="5dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ver avance  →"
+                        android:textColor="#0284C7"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="end"
+                        android:layout_marginTop="8dp" />
+
+                </LinearLayout>
+
             </LinearLayout>
 
-            <TextView
-                android:id="@+id/btnX"
+            <!-- Sección redes -->
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:paddingVertical="12dp"
-                android:paddingHorizontal="16dp"
-                android:gravity="center"
-                android:text="Síguenos en X"
-                android:textColor="@android:color/white"
-                android:textStyle="bold"
-                android:background="#000000" />
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_avanzado_intro"
+                android:elevation="5dp"
+                android:padding="18dp"
+                android:layout_marginBottom="18dp">
 
-            <TextView
-                android:id="@+id/btnInstagram"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:paddingVertical="12dp"
-                android:paddingHorizontal="16dp"
-                android:gravity="center"
-                android:text="Síguenos en Instagram"
-                android:textColor="@android:color/white"
-                android:textStyle="bold"
-                android:background="#E1306C" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_avanzado"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="Comunidad"
+                    android:textColor="#0F766E"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
 
-            <TextView
-                android:id="@+id/btnFacebook"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:paddingVertical="12dp"
-                android:paddingHorizontal="16dp"
-                android:gravity="center"
-                android:text="Síguenos en Facebook"
-                android:textColor="@android:color/white"
-                android:textStyle="bold"
-                android:background="#1877F2" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Síguenos en redes"
+                    android:textColor="#111827"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="14dp" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mantente al tanto de novedades, práctica y contenido de aprendizaje."
+                    android:textColor="#64748B"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- X -->
+                <TextView
+                    android:id="@+id/btnX"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:gravity="center"
+                    android:text="Síguenos en X"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:background="#000000"
+                    android:elevation="3dp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <!-- Instagram -->
+                <TextView
+                    android:id="@+id/btnInstagram"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:gravity="center"
+                    android:text="Síguenos en Instagram"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:background="#E1306C"
+                    android:elevation="3dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginTop="12dp" />
+
+                <!-- Facebook -->
+                <TextView
+                    android:id="@+id/btnFacebook"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:gravity="center"
+                    android:text="Síguenos en Facebook"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:background="#1877F2"
+                    android:elevation="3dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginTop="12dp" />
+
+            </LinearLayout>
+
+            <!-- Botón regresar -->
             <Button
                 android:id="@+id/btnRegresar"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                android:layout_height="56dp"
                 android:text="Regresar"
-                android:backgroundTint="#2E7D32"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_btn_regresar_avanzado"
+                android:backgroundTint="@null"
                 android:textColor="@android:color/white"
-                android:layout_marginVertical="10dp"
-                android:layout_marginHorizontal="50dp"/>
+                android:elevation="4dp"
+                android:layout_marginStart="42dp"
+                android:layout_marginEnd="42dp"
+                android:layout_marginBottom="8dp" />
 
         </LinearLayout>
 
     </ScrollView>
 
+    <!-- Barra inferior -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="72dp"
+        android:layout_height="82dp"
         android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
         android:paddingTop="8dp"
         android:paddingBottom="8dp"
-        android:background="#0A1F28">
+        android:background="@drawable/bg_bottom_nav_avanzado"
+        android:elevation="12dp">
 
+        <!-- Diccionario -->
         <LinearLayout
             android:id="@+id/navDiccionario"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:gravity="center"
             android:orientation="vertical"
-            android:gravity="center">
+            android:clickable="true"
+            android:focusable="true">
 
             <ImageView
                 android:id="@+id/navDiccionarioIcon"
                 android:layout_width="28dp"
                 android:layout_height="28dp"
-                android:src="@drawable/diccionario" />
+                android:src="@drawable/diccionario"
+                android:tint="#D1FAE5"
+                tools:ignore="UseAppTint" />
 
             <TextView
                 android:id="@+id/navDiccionarioText"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Diccionario"
-                android:textColor="@android:color/white"
-                android:textSize="12sp" />
+                android:textColor="#D1FAE5"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp" />
+
         </LinearLayout>
 
+        <!-- Progreso -->
         <LinearLayout
             android:id="@+id/navProgreso"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="5dp"
+            android:gravity="center"
             android:orientation="vertical"
-            android:gravity="center">
+            android:clickable="true"
+            android:focusable="true">
 
             <ImageView
                 android:id="@+id/navProgresoIcon"
                 android:layout_width="28dp"
                 android:layout_height="28dp"
-                android:src="@drawable/progreso" />
+                android:src="@drawable/progreso"
+                android:tint="#D1FAE5"
+                tools:ignore="UseAppTint" />
 
             <TextView
                 android:id="@+id/navProgresoText"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Progreso"
-                android:textColor="@android:color/white"
-                android:textSize="12sp" />
+                android:textColor="#D1FAE5"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp" />
+
         </LinearLayout>
 
+        <!-- Mi perfil -->
         <LinearLayout
             android:id="@+id/navPerfil"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:gravity="center"
             android:orientation="vertical"
-            android:gravity="center">
+            android:background="@drawable/bg_nav_selected_avanzado"
+            android:clickable="true"
+            android:focusable="true">
 
             <ImageView
                 android:id="@+id/navPerfilIcon"
                 android:layout_width="28dp"
                 android:layout_height="28dp"
-                android:src="@drawable/perfil" />
+                android:src="@drawable/perfil"
+                android:tint="@android:color/white"
+                tools:ignore="UseAppTint" />
 
             <TextView
                 android:id="@+id/navPerfilText"
@@ -230,8 +452,12 @@
                 android:layout_height="wrap_content"
                 android:text="Mi perfil"
                 android:textColor="@android:color/white"
-                android:textSize="12sp" />
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="3dp" />
+
         </LinearLayout>
+
     </LinearLayout>
 
 </LinearLayout>

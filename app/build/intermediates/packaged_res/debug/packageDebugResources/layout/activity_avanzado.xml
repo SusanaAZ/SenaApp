@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_screen_avanzado">
+
+    <!-- Encabezado -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="172dp"
+        android:background="@drawable/bg_header_avanzado"
+        android:elevation="10dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_chip_header_avanzado"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="Nivel avanzado"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_chip_header_avanzado"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="SENA"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="24dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTituloIntermedio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Avanzado"
+                android:textColor="@android:color/white"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Domina temas más completos en LSM"
+                android:textColor="#E0F2FE"
+                android:textSize="15sp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <!-- Contenido -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="24dp">
+
+            <!-- Tarjeta introductoria -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_avanzado_intro"
+                android:elevation="5dp"
+                android:padding="18dp"
+                android:layout_marginBottom="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_avanzado"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="Nivel avanzado"
+                    android:textColor="#0F766E"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Elige un tema avanzado"
+                    android:textColor="#111827"
+                    android:textSize="23sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="14dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Practica vocabulario avanzado para formar ideas más claras y completas."
+                    android:textColor="#64748B"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="5dp" />
+
+            </LinearLayout>
+
+            <!-- Título de sección -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Temas disponibles"
+                    android:textColor="#1F2937"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_count_avanzado"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="6 temas"
+                    android:textColor="#2E7D32"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <!-- Grid de temas -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="false">
+
+                <!-- Preposiciones -->
+                <LinearLayout
+                    android:id="@+id/itemPreposiciones"
+                    android:layout_width="0dp"
+                    android:layout_height="178dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_topic_card_green"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <FrameLayout
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_green">
+
+                        <ImageView
+                            android:id="@+id/imgPreposiciones"
+                            android:layout_width="31dp"
+                            android:layout_height="31dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/prepo"
+                            android:tint="@android:color/white"
+                            android:contentDescription="Icono Preposiciones"
+                            tools:ignore="UseAppTint" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvPreposiciones"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Preposiciones"
+                        android:textColor="#14532D"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:text="Ubicación y relación"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Abrir  →"
+                        android:textColor="#16A34A"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="end" />
+
+                </LinearLayout>
+
+                <!-- Conectores Temporales -->
+                <LinearLayout
+                    android:id="@+id/itemConectoresTemporales"
+                    android:layout_width="0dp"
+                    android:layout_height="178dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_topic_card_blue"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <FrameLayout
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_blue">
+
+                        <ImageView
+                            android:id="@+id/imgConectoresTemporales"
+                            android:layout_width="31dp"
+                            android:layout_height="31dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/conectores"
+                            android:tint="@android:color/white"
+                            android:contentDescription="Icono Conectores Temporales"
+                            tools:ignore="UseAppTint" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvConectoresTemporales"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Conectores Temporales"
+                        android:textColor="#075985"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:text="Ordena el tiempo"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Abrir  →"
+                        android:textColor="#0284C7"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="end" />
+
+                </LinearLayout>
+
+                <!-- Adverbios -->
+                <LinearLayout
+                    android:id="@+id/itemAdverbios"
+                    android:layout_width="0dp"
+                    android:layout_height="178dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_topic_card_purple"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <FrameLayout
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_purple">
+
+                        <ImageView
+                            android:id="@+id/imgAdverbios"
+                            android:layout_width="31dp"
+                            android:layout_height="31dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/adverbios"
+                            android:tint="@android:color/white"
+                            android:contentDescription="Icono Adverbios"
+                            tools:ignore="UseAppTint" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvAdverbios"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Adverbios"
+                        android:textColor="#581C87"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:text="Modo, lugar y tiempo"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Abrir  →"
+                        android:textColor="#7E22CE"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="end" />
+
+                </LinearLayout>
+
+                <!-- Comparaciones y conectores -->
+                <LinearLayout
+                    android:id="@+id/itemComparacionesConectores"
+                    android:layout_width="0dp"
+                    android:layout_height="178dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_topic_card_yellow"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <FrameLayout
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_yellow">
+
+                        <ImageView
+                            android:id="@+id/imgComparacionesConectores"
+                            android:layout_width="31dp"
+                            android:layout_height="31dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/compycon"
+                            android:tint="@android:color/white"
+                            android:contentDescription="Icono Comparaciones y conectores"
+                            tools:ignore="UseAppTint" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvComparacionesConectores"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Comparaciones y conectores"
+                        android:textColor="#92400E"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:text="Une ideas complejas"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Abrir  →"
+                        android:textColor="#D97706"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="end" />
+
+                </LinearLayout>
+
+                <!-- Medio Ambiente -->
+                <LinearLayout
+                    android:id="@+id/itemMedioAmbiente"
+                    android:layout_width="0dp"
+                    android:layout_height="178dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_topic_card_teal"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <FrameLayout
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_teal">
+
+                        <ImageView
+                            android:id="@+id/imgMedioAmbiente"
+                            android:layout_width="31dp"
+                            android:layout_height="31dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/medioambiente"
+                            android:tint="@android:color/white"
+                            android:contentDescription="Icono Medio Ambiente"
+                            tools:ignore="UseAppTint" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvMedioAmbiente"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Medio Ambiente"
+                        android:textColor="#115E59"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:text="Naturaleza y cuidado"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Abrir  →"
+                        android:textColor="#0F766E"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="end" />
+
+                </LinearLayout>
+
+                <!-- Noticias y eventos -->
+                <LinearLayout
+                    android:id="@+id/itemNoticiasEventos"
+                    android:layout_width="0dp"
+                    android:layout_height="178dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_topic_card_coral"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <FrameLayout
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_icon_coral">
+
+                        <ImageView
+                            android:id="@+id/imgNoticiasEventos"
+                            android:layout_width="31dp"
+                            android:layout_height="31dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/noticias"
+                            android:tint="@android:color/white"
+                            android:contentDescription="Icono Noticias y eventos"
+                            tools:ignore="UseAppTint" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvNoticiasEventos"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Noticias y eventos"
+                        android:textColor="#9F1239"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:text="Actualidad y sociedad"
+                        android:textColor="#64748B"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Abrir  →"
+                        android:textColor="#E11D48"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="end" />
+
+                </LinearLayout>
+
+            </GridLayout>
+
+            <!-- Botón Regresar -->
+            <Button
+                android:id="@+id/btnRegresar"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Regresar"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:background="@drawable/bg_btn_regresar_avanzado"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:elevation="4dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Barra inferior -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:background="@drawable/bg_bottom_nav_avanzado"
+        android:elevation="12dp">
+
+        <!-- Diccionario -->
+        <LinearLayout
+            android:id="@+id/navDiccionario"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/bg_nav_selected_avanzado"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/diccionario"
+                android:tint="@android:color/white"
+                tools:ignore="UseAppTint" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Diccionario"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+        <!-- Progreso -->
+        <LinearLayout
+            android:id="@+id/navProgreso"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="5dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/progreso"
+                android:tint="#D1FAE5"
+                tools:ignore="UseAppTint" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Progreso"
+                android:textColor="#D1FAE5"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+        <!-- Mi perfil -->
+        <LinearLayout
+            android:id="@+id/navPerfil"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/perfil"
+                android:tint="#D1FAE5"
+                tools:ignore="UseAppTint" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mi perfil"
+                android:textColor="#D1FAE5"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

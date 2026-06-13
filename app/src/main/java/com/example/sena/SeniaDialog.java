@@ -3,6 +3,8 @@ package com.example.sena;
 import android.app.Dialog;
 import android.content.Context;
 import android.os.Bundle;
+import android.view.Window;
+import android.view.WindowManager;
 import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.TextView;
@@ -11,7 +13,7 @@ import androidx.annotation.NonNull;
 
 public class SeniaDialog extends Dialog {
 
-    private Senia senia;
+    private final Senia senia;
 
     public SeniaDialog(@NonNull Context context, Senia senia) {
         super(context);
@@ -21,15 +23,50 @@ public class SeniaDialog extends Dialog {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        requestWindowFeature(Window.FEATURE_NO_TITLE);
         setContentView(R.layout.dialog_senia);
 
         TextView txtPalabra = findViewById(R.id.txtPalabra);
         ImageView imgSenia = findViewById(R.id.imgSenia);
         Button btnCerrar = findViewById(R.id.btnCerrar);
 
-        txtPalabra.setText(senia.getPalabra());
-        imgSenia.setImageResource(senia.getImagenResId());
+        if (senia != null) {
+            txtPalabra.setText(senia.getPalabra().isEmpty() ? "Seña" : senia.getPalabra());
+
+            if (senia.tieneImagen()) {
+                imgSenia.setImageResource(senia.getImagenResId());
+            } else {
+                imgSenia.setImageResource(android.R.drawable.ic_menu_gallery);
+            }
+
+            imgSenia.setContentDescription("Imagen de " + senia.getPalabra());
+        } else {
+            txtPalabra.setText("Seña");
+            imgSenia.setImageResource(android.R.drawable.ic_menu_gallery);
+            imgSenia.setContentDescription("Imagen de seña");
+        }
 
         btnCerrar.setOnClickListener(v -> dismiss());
+
+        ajustarVentana();
+    }
+
+    private void ajustarVentana() {
+        Window window = getWindow();
+
+        if (window == null) {
+            return;
+        }
+
+        window.setBackgroundDrawableResource(android.R.color.transparent);
+
+        WindowManager.LayoutParams params = new WindowManager.LayoutParams();
+        params.copyFrom(window.getAttributes());
+
+        params.width = (int) (getContext().getResources().getDisplayMetrics().widthPixels * 0.90);
+        params.height = WindowManager.LayoutParams.WRAP_CONTENT;
+
+        window.setAttributes(params);
     }
 }

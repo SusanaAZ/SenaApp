@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Necesario para Retrofit / Spring Boot / enlaces externos -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -10,91 +13,199 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.SENA">
-        <activity
-            android:name=".CuestionarioDificil"
-            android:exported="false" />
-        <activity
-            android:name=".CuestionarioIntermedio"
-            android:exported="false" />
-        <activity
-            android:name=".CuestionarioFacil"
-            android:exported="false" />
-        <activity
-            android:name=".Vestimenta"
-            android:exported="false" />
-        <activity
-            android:name=".Cuerpo"
-            android:exported="false" />
-        <activity
-            android:name=".Animales"
-            android:exported="false" />
-        <activity
-            android:name=".Alimentos"
-            android:exported="false" />
-        <activity
-            android:name=".Numeros"
-            android:exported="false" />
-        <activity
-            android:name=".Colores"
-            android:exported="false" />
-        <activity
-            android:name=".AbecedarioMenuActivity"
-            android:exported="false" />
-        <activity
-            android:name=".CategoriaLista"
-            android:exported="false" />
-        <activity
-            android:name=".Bienvenida"
-            android:exported="false" />
-        <activity
-            android:name=".Progreso"
-            android:exported="false" />
-        <activity
-            android:name=".Perfil"
-            android:exported="false" />
-        <activity
-            android:name=".Configuracion"
-            android:exported="false" />
-        <activity
-            android:name=".Diccionario"
-            android:exported="false" />
+        android:theme="@style/Theme.SENA"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <!-- Pantalla principal / launcher -->
         <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Inicio / sesión / registro -->
         <activity
-            android:name=".Avanzado"
+            android:name=".Bienvenida"
             android:exported="false" />
-        <activity
-            android:name=".Intermedio"
-            android:exported="false" />
-        <activity
-            android:name=".Introduccion"
-            android:exported="false" />
-        <activity
-            android:name=".Basico"
-            android:exported="false" />
-        <activity
-            android:name=".Registro"
-            android:exported="false" />
+
         <activity
             android:name=".InicioSesion"
             android:exported="false" />
+
+        <activity
+            android:name=".Registro"
+            android:exported="false" />
+
         <activity
             android:name=".Inicio"
             android:exported="false" />
+
+        <!-- Módulos principales -->
+        <activity
+            android:name=".Introduccion"
+            android:exported="false" />
+
+        <activity
+            android:name=".Basico"
+            android:exported="false" />
+
+        <activity
+            android:name=".Intermedio"
+            android:exported="false" />
+
+        <activity
+            android:name=".Avanzado"
+            android:exported="false" />
+
+        <!-- Diccionario / contenido -->
+        <activity
+            android:name=".AbecedarioMenuActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CategoriaListaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DetalleContenidoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Diccionario"
+            android:exported="false" />
+
+        <!-- Cuestionarios por categoría -->
+        <activity
+            android:name=".Colores"
+            android:exported="false" />
+
+        <activity
+            android:name=".Numeros"
+            android:exported="false" />
+
+        <activity
+            android:name=".Alimentos"
+            android:exported="false" />
+
+        <activity
+            android:name=".Animales"
+            android:exported="false" />
+
+        <activity
+            android:name=".Cuerpo"
+            android:exported="false" />
+
+        <activity
+            android:name=".Vestimenta"
+            android:exported="false" />
+
+        <!-- Cuestionarios generales -->
         <activity
             android:name=".Cuestionarios"
             android:exported="false" />
+
+        <activity
+            android:name=".CuestionarioFacil"
+            android:exported="false" />
+
+        <activity
+            android:name=".CuestionarioIntermedio"
+            android:exported="false" />
+
+        <activity
+            android:name=".CuestionarioDificil"
+            android:exported="false" />
+
+        <activity
+            android:name=".QuizActivity"
+            android:exported="false" />
+
+        <!-- Juegos -->
         <activity
             android:name=".Juegos"
             android:exported="false" />
+
+        <activity
+            android:name=".JuegoMemoriaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".JuegoAdivinanzaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".JuegoCrucigramaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".JuegoParejasActivity"
+            android:exported="false" />
+
+        <!-- Perfil / progreso / configuración -->
+        <activity
+            android:name=".Perfil"
+            android:exported="false" />
+
+        <activity
+            android:name=".Progreso"
+            android:exported="false" />
+
+        <activity
+            android:name=".Configuracion"
+            android:exported="false" />
+
+        <activity
+            android:name=".EditarPerfilActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CambiarContrasenaActivity"
+            android:exported="false" />
+
+        <!-- Premium / pago -->
+        <activity
+            android:name=".PremiumActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PagoSimuladoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PagoExitosoActivity"
+            android:exported="false" />
+
+        <!-- Soporte / legales -->
+        <activity
+            android:name=".ContactoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TerminosActivity"
+            android:exported="false" />
+
+        <!-- Historial / ranking / lecciones -->
+        <activity
+            android:name=".HistorialActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RankingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LeccionesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DetalleActividadActivity"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+
     </application>
 
 </manifest>

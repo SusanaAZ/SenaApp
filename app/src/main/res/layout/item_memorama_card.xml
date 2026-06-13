@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardMemorama"
+    android:layout_width="0dp"
+    android:layout_height="92dp"
+    android:layout_columnWeight="1"
+    android:layout_margin="6dp"
+    android:background="@drawable/bg_card_memorama"
+    android:elevation="4dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:padding="8dp">
+
+    <!-- Imagen de la carta -->
+    <ImageView
+        android:id="@+id/imgCarta"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:visibility="gone"
+        android:contentDescription="Imagen de carta" />
+
+    <!-- Texto de la carta -->
+    <TextView
+        android:id="@+id/tvCarta"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="?"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:includeFontPadding="false" />
+
+</FrameLayout>

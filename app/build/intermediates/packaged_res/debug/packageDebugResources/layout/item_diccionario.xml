@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="14dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_topic_card_teal"
+    android:elevation="4dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Badge -->
+    <TextView
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:gravity="center"
+        android:text="LSM"
+        android:textColor="@android:color/white"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_icon_teal" />
+
+    <!-- Palabra -->
+    <TextView
+        android:id="@+id/txtPalabra"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Palabra"
+        android:textColor="#115E59"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:layout_marginStart="14dp" />
+
+    <!-- Flecha -->
+    <TextView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:gravity="center"
+        android:text="→"
+        android:textColor="#0F766E"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

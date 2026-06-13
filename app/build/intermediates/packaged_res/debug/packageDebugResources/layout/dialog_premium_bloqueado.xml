@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/bg_card_avanzado_intro">
+
+    <!-- Ícono premium -->
+    <TextView
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/bg_nav_selected_avanzado"
+        android:gravity="center"
+        android:text="🔒"
+        android:textColor="@android:color/white"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <!-- Chip -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="28dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_chip_avanzado"
+        android:gravity="center"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:text="Contenido Premium"
+        android:textColor="#0F766E"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTituloPremiumBloqueado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Desbloquea esta sección"
+        android:textColor="#111827"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="14dp" />
+
+    <!-- Mensaje -->
+    <TextView
+        android:id="@+id/tvMensajePremiumBloqueado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Esta función forma parte de SENA Premium. Activa Premium para acceder a más lecciones, juegos y cuestionarios."
+        android:textColor="#64748B"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:lineSpacingExtra="2dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="18dp" />
+
+    <!-- Beneficios rápidos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_topic_card_teal"
+        android:elevation="3dp"
+        android:padding="14dp"
+        android:layout_marginBottom="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Incluye:"
+            android:textColor="#115E59"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Lecciones avanzadas\n• Juegos especiales\n• Cuestionarios difíciles\n• Logros Premium"
+            android:textColor="#334155"
+            android:textSize="13sp"
+            android:lineSpacingExtra="3dp"
+            android:layout_marginTop="6dp" />
+
+    </LinearLayout>
+
+    <!-- Botón ver Premium -->
+    <Button
+        android:id="@+id/btnVerPremium"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Ver Premium"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="@drawable/bg_btn_regresar_avanzado"
+        android:backgroundTint="@null"
+        android:elevation="4dp" />
+
+    <!-- Botón cancelar -->
+    <Button
+        android:id="@+id/btnCancelarPremium"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="Ahora no"
+        android:textAllCaps="false"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#0F766E"
+        android:background="@drawable/bg_card_avanzado_intro"
+        android:backgroundTint="@null"
+        android:elevation="2dp"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>

@@ -2,71 +2,137 @@ package com.example.sena;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.widget.Button;
-import android.widget.LinearLayout;
+import android.view.View;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
 public class Introduccion extends AppCompatActivity {
+
+    private View itemAbecedario;
+    private View itemColores;
+    private View itemNumeros;
+    private View itemAlimentos;
+    private View itemAnimales;
+    private View itemCuerpo;
+    private View itemVestimenta;
+
+    private View btnRegresar;
+    private View navDiccionario;
+    private View navProgreso;
+    private View navPerfil;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_introduccion);
 
-        // ====== ITEMS DEL MENÚ ======
-        LinearLayout itemAbecedario = findViewById(R.id.itemFamilia);
-        LinearLayout itemColores = findViewById(R.id.itemPronombres);
-        LinearLayout itemNumeros = findViewById(R.id.itemTiempo);
-        LinearLayout itemAlimentos = findViewById(R.id.itemSaludos);
-        LinearLayout itemAnimales = findViewById(R.id.itemPalabrasBasicas);
-        LinearLayout itemCuerpo = findViewById(R.id.itemVerbos);
-        LinearLayout itemVestimenta = findViewById(R.id.itemEmociones);
+        inicializarVistas();
+        configurarEventos();
+    }
 
-        // ====== ABECEDARIO ======
-        itemAbecedario.setOnClickListener(v -> {
-            Intent intent = new Intent(Introduccion.this, AbecedarioMenuActivity.class);
+    private void inicializarVistas() {
+        /*
+         * Estos IDs vienen heredados del layout original.
+         * Aunque los nombres digan Familia/Pronombres/etc.,
+         * aquí representan Abecedario/Colores/Números/etc.
+         */
+        itemAbecedario = findViewByIdSeguro(R.id.itemFamilia);
+        itemColores = findViewByIdSeguro(R.id.itemPronombres);
+        itemNumeros = findViewByIdSeguro(R.id.itemTiempo);
+        itemAlimentos = findViewByIdSeguro(R.id.itemSaludos);
+        itemAnimales = findViewByIdSeguro(R.id.itemPalabrasBasicas);
+        itemCuerpo = findViewByIdSeguro(R.id.itemVerbos);
+        itemVestimenta = findViewByIdSeguro(R.id.itemEmociones);
+
+        btnRegresar = findViewByIdSeguro(R.id.btnRegresar);
+
+        navDiccionario = findViewByIdSeguro(R.id.navDiccionario);
+        navProgreso = findViewByIdSeguro(R.id.navProgreso);
+        navPerfil = findViewByIdSeguro(R.id.navPerfil);
+    }
+
+    private void configurarEventos() {
+        if (itemAbecedario != null) {
+            itemAbecedario.setOnClickListener(v ->
+                    abrirActividad(AbecedarioMenuActivity.class)
+            );
+        }
+
+        if (itemColores != null) {
+            itemColores.setOnClickListener(v ->
+                    abrirActividad(Colores.class)
+            );
+        }
+
+        if (itemNumeros != null) {
+            itemNumeros.setOnClickListener(v ->
+                    abrirActividad(Numeros.class)
+            );
+        }
+
+        if (itemAlimentos != null) {
+            itemAlimentos.setOnClickListener(v ->
+                    abrirActividad(Alimentos.class)
+            );
+        }
+
+        if (itemAnimales != null) {
+            itemAnimales.setOnClickListener(v ->
+                    abrirActividad(Animales.class)
+            );
+        }
+
+        if (itemCuerpo != null) {
+            itemCuerpo.setOnClickListener(v ->
+                    abrirActividad(Cuerpo.class)
+            );
+        }
+
+        if (itemVestimenta != null) {
+            itemVestimenta.setOnClickListener(v ->
+                    abrirActividad(Vestimenta.class)
+            );
+        }
+
+        if (btnRegresar != null) {
+            btnRegresar.setOnClickListener(v -> finish());
+        }
+
+        if (navDiccionario != null) {
+            navDiccionario.setOnClickListener(v ->
+                    abrirActividad(AbecedarioMenuActivity.class)
+            );
+        }
+
+        if (navProgreso != null) {
+            navProgreso.setOnClickListener(v ->
+                    abrirActividad(Progreso.class)
+            );
+        }
+
+        if (navPerfil != null) {
+            navPerfil.setOnClickListener(v ->
+                    abrirActividad(Perfil.class)
+            );
+        }
+    }
+
+    private void abrirActividad(Class<?> clase) {
+        try {
+            Intent intent = new Intent(this, clase);
             startActivity(intent);
-        });
+        } catch (Exception e) {
+            Toast.makeText(this, "Pantalla no disponible", Toast.LENGTH_SHORT).show();
+        }
+    }
 
-        // ====== COLORES ======
-        itemColores.setOnClickListener(v -> {
-            Intent intent = new Intent(Introduccion.this, Colores.class);
-            startActivity(intent);
-        });
-
-        // ====== NÚMEROS ======
-        itemNumeros.setOnClickListener(v -> {
-            Intent intent = new Intent(Introduccion.this, Numeros.class);
-            startActivity(intent);
-        });
-
-        // ====== ALIMENTOS ======
-        itemAlimentos.setOnClickListener(v -> {
-            Intent intent = new Intent(Introduccion.this, Alimentos.class);
-            startActivity(intent);
-        });
-
-        // ====== ANIMALES ======
-        itemAnimales.setOnClickListener(v -> {
-            Intent intent = new Intent(Introduccion.this, Animales.class);
-            startActivity(intent);
-        });
-
-        // ====== CUERPO ======
-        itemCuerpo.setOnClickListener(v -> {
-            Intent intent = new Intent(Introduccion.this, Cuerpo.class);
-            startActivity(intent);
-        });
-
-        // ====== VESTIMENTA ======
-        itemVestimenta.setOnClickListener(v -> {
-            Intent intent = new Intent(Introduccion.this, Vestimenta.class);
-            startActivity(intent);
-        });
-
-        // ====== BOTÓN REGRESAR ======
-        Button btnRegresar = findViewById(R.id.btnRegresar);
-        btnRegresar.setOnClickListener(v -> finish());
+    @SuppressWarnings("unchecked")
+    private <T extends View> T findViewByIdSeguro(int id) {
+        try {
+            return (T) findViewById(id);
+        } catch (Exception e) {
+            return null;
+        }
     }
 }

@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen_quiz">
+
+    <!-- Encabezado -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="135dp"
+        android:background="@drawable/bg_header_quiz"
+        android:elevation="8dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_alignParentStart="true"
+            android:background="@drawable/bg_chip_header_quiz"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="Quiz"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:background="@drawable/bg_chip_header_quiz"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="LSM"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTituloQuiz"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuestionario"
+                android:textColor="@android:color/white"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Responde, comprueba y continúa practicando"
+                android:textColor="#E0F2FE"
+                android:textSize="14sp"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <!-- Contenido -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:paddingBottom="28dp">
+
+            <!-- Tarjeta de progreso -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_progress_card"
+                android:elevation="4dp"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tvProgresoQuiz"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Pregunta 1/6"
+                        android:textColor="#334155"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="28dp"
+                        android:background="@drawable/bg_chip_progress"
+                        android:gravity="center"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:text="Práctica"
+                        android:textColor="#2E7D32"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ProgressBar
+                    android:id="@+id/progressQuizGeneral"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="8dp"
+                    android:layout_marginTop="12dp"
+                    android:max="6"
+                    android:progress="1"
+                    android:progressDrawable="@drawable/bg_progress_bar" />
+
+            </LinearLayout>
+
+            <!-- Tarjeta de pregunta -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_question_card"
+                android:elevation="4dp"
+                android:padding="18dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_learning"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="Pregunta"
+                    android:textColor="#0F766E"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvPregunta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Aquí va la pregunta"
+                    android:textSize="23sp"
+                    android:textStyle="bold"
+                    android:textColor="#111827"
+                    android:layout_marginTop="14dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Observa el material y selecciona una respuesta."
+                    android:textSize="14sp"
+                    android:textColor="#64748B"
+                    android:layout_marginTop="5dp" />
+
+            </LinearLayout>
+
+            <!-- Imagen opcional -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="230dp"
+                android:background="@drawable/bg_video_card"
+                android:elevation="5dp"
+                android:padding="10dp"
+                android:layout_marginBottom="18dp">
+
+                <TextView
+                    android:id="@+id/tvPlaceholderImg"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="Imagen de la seña"
+                    android:textColor="@android:color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:background="@android:color/transparent"
+                    android:padding="8dp" />
+
+            </FrameLayout>
+
+            <!-- Texto opciones -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Selecciona una opción"
+                android:textColor="#1F2937"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp" />
+
+            <!-- Opciones -->
+            <RadioGroup
+                android:id="@+id/rgOpciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rbOpcionA"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="Opción A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#075985"
+                    android:gravity="center_vertical"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:buttonTint="#0284C7"
+                    android:background="@drawable/bg_option_blue"
+                    android:backgroundTint="@null"
+                    android:layout_marginBottom="12dp" />
+
+                <RadioButton
+                    android:id="@+id/rbOpcionB"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="Opción B"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#6B21A8"
+                    android:gravity="center_vertical"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:buttonTint="#7E22CE"
+                    android:background="@drawable/bg_option_purple"
+                    android:backgroundTint="@null"
+                    android:layout_marginBottom="12dp" />
+
+                <RadioButton
+                    android:id="@+id/rbOpcionC"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="Opción C"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#BE123C"
+                    android:gravity="center_vertical"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:buttonTint="#E11D48"
+                    android:background="@drawable/bg_option_coral"
+                    android:backgroundTint="@null"
+                    android:layout_marginBottom="12dp" />
+
+                <RadioButton
+                    android:id="@+id/rbOpcionD"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="Opción D"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#14532D"
+                    android:gravity="center_vertical"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:buttonTint="#16A34A"
+                    android:background="@drawable/bg_topic_card_green"
+                    android:backgroundTint="@null"
+                    android:layout_marginBottom="4dp" />
+
+            </RadioGroup>
+
+            <!-- Botón comprobar -->
+            <Button
+                android:id="@+id/btnSiguiente"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Comprobar"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"
+                android:background="@drawable/bg_btn_regresar_avanzado"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:elevation="4dp" />
+
+            <!-- Panel de resultado -->
+            <LinearLayout
+                android:id="@+id/resultPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:visibility="gone"
+                android:background="@drawable/bg_topic_card_teal"
+                android:elevation="5dp"
+                android:layout_marginTop="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_avanzado"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="Resultado"
+                    android:textColor="#0F766E"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvResultTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="¡Correcto!"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#115E59"
+                    android:gravity="center"
+                    android:layout_marginTop="12dp" />
+
+                <TextView
+                    android:id="@+id/tvResultDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Descripción del resultado"
+                    android:textColor="#334155"
+                    android:textSize="14sp"
+                    android:gravity="center"
+                    android:lineSpacingExtra="2dp"
+                    android:paddingTop="6dp" />
+
+                <Button
+                    android:id="@+id/btnResultOk"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:text="Continuar"
+                    android:textAllCaps="false"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_btn_regresar_avanzado"
+                    android:backgroundTint="@null"
+                    android:textColor="@android:color/white" />
+
+            </LinearLayout>
+
+            <!-- Botón salir -->
+            <Button
+                android:id="@+id/btnSalirQuiz"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Salir del Quiz"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_exit_button"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:elevation="3dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

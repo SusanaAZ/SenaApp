@@ -2,50 +2,133 @@ package com.example.sena;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.widget.Button;
-import android.widget.LinearLayout;
+import android.view.View;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
 public class Basico extends AppCompatActivity {
+
+    private View itemFamilia;
+    private View itemPronombres;
+    private View itemTiempo;
+    private View itemSaludos;
+    private View itemPalabrasBasicas;
+    private View itemVerbos;
+    private View itemEmociones;
+
+    private View btnRegresar;
+    private View navDiccionario;
+    private View navProgreso;
+    private View navPerfil;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_basico);
 
-        LinearLayout itemFamilia = findViewById(R.id.itemFamilia);
-        LinearLayout itemPronombres = findViewById(R.id.itemPronombres);
-        LinearLayout itemTiempo = findViewById(R.id.itemTiempo);
-        LinearLayout itemSaludos = findViewById(R.id.itemSaludos);
-        LinearLayout itemPalabras = findViewById(R.id.itemPalabrasBasicas);
-        LinearLayout itemVerbos = findViewById(R.id.itemVerbos);
-        LinearLayout itemEmociones = findViewById(R.id.itemEmociones);
-
-        itemFamilia.setOnClickListener(v -> abrir("BAS_FAMILIA", "Familia"));
-        itemPronombres.setOnClickListener(v -> abrir("BAS_PRONOMBRES", "Pronombres"));
-        itemTiempo.setOnClickListener(v -> abrir("BAS_TIEMPO", "Semana/Mes/Año"));
-        itemSaludos.setOnClickListener(v -> abrir("BAS_SALUDOS", "Saludos"));
-        itemPalabras.setOnClickListener(v -> abrir("BAS_PALABRAS", "Palabras básicas"));
-        itemVerbos.setOnClickListener(v -> abrir("BAS_VERBOS", "Verbos"));
-        itemEmociones.setOnClickListener(v -> abrir("BAS_EMOCIONES", "Emociones y Sentimientos"));
-
-        Button btnRegresar = findViewById(R.id.btnRegresar);
-        btnRegresar.setOnClickListener(v -> finish());
+        inicializarVistas();
+        configurarClicks();
     }
 
-    private void abrir(String categoryKey, String titulo) {
-        Intent i = new Intent(this, CategoriaListaActivity.class);
-        i.putExtra("MODE", CategoriaListaActivity.MODE_SECTIONS);
-        i.putExtra("MODULE_KEY", ModuleStructure.BASICO);
-        startActivity(i);
+    private void inicializarVistas() {
+        itemFamilia = findViewById(R.id.itemFamilia);
+        itemPronombres = findViewById(R.id.itemPronombres);
+        itemTiempo = findViewById(R.id.itemTiempo);
+        itemSaludos = findViewById(R.id.itemSaludos);
+        itemPalabrasBasicas = findViewById(R.id.itemPalabrasBasicas);
+        itemVerbos = findViewById(R.id.itemVerbos);
+        itemEmociones = findViewById(R.id.itemEmociones);
 
+        btnRegresar = findViewById(R.id.btnRegresar);
+        navDiccionario = findViewById(R.id.navDiccionario);
+        navProgreso = findViewById(R.id.navProgreso);
+        navPerfil = findViewById(R.id.navPerfil);
+    }
 
-        // ✅ ESTE ES EL PASO 6: decirle el módulo
-        i.putExtra("MODULE_KEY", "BASICO");
+    private void configurarClicks() {
+        if (itemFamilia != null) {
+            itemFamilia.setOnClickListener(v ->
+                    abrirCategoria("BAS_FAMILIA", "Familia")
+            );
+        }
 
-        i.putExtra("CATEGORY_KEY", categoryKey);
-        i.putExtra("TITLE", titulo);
-        startActivity(i);
+        if (itemPronombres != null) {
+            itemPronombres.setOnClickListener(v ->
+                    abrirCategoria("BAS_PRONOMBRES", "Pronombres")
+            );
+        }
+
+        if (itemTiempo != null) {
+            itemTiempo.setOnClickListener(v ->
+                    abrirCategoria("BAS_TIEMPO", "Semana / Mes / Año")
+            );
+        }
+
+        if (itemSaludos != null) {
+            itemSaludos.setOnClickListener(v ->
+                    abrirCategoria("BAS_SALUDOS", "Saludos")
+            );
+        }
+
+        if (itemPalabrasBasicas != null) {
+            itemPalabrasBasicas.setOnClickListener(v ->
+                    abrirCategoria("BAS_PALABRAS", "Palabras básicas")
+            );
+        }
+
+        if (itemVerbos != null) {
+            itemVerbos.setOnClickListener(v ->
+                    abrirCategoria("BAS_VERBOS", "Verbos")
+            );
+        }
+
+        if (itemEmociones != null) {
+            itemEmociones.setOnClickListener(v ->
+                    abrirCategoria("BAS_EMOCIONES", "Emociones y Sentimientos")
+            );
+        }
+
+        if (btnRegresar != null) {
+            btnRegresar.setOnClickListener(v -> finish());
+        }
+
+        if (navDiccionario != null) {
+            navDiccionario.setOnClickListener(v ->
+                    abrirPantalla(AbecedarioMenuActivity.class)
+            );
+        }
+
+        if (navProgreso != null) {
+            navProgreso.setOnClickListener(v ->
+                    abrirPantalla(Progreso.class)
+            );
+        }
+
+        if (navPerfil != null) {
+            navPerfil.setOnClickListener(v ->
+                    abrirPantalla(Perfil.class)
+            );
+        }
+    }
+
+    private void abrirCategoria(String categoryKey, String titulo) {
+        Intent intent = new Intent(this, CategoriaListaActivity.class);
+
+        intent.putExtra("MODE", CategoriaListaActivity.MODE_SECTIONS);
+        intent.putExtra("MODULE_KEY", ModuleStructure.BASICO);
+        intent.putExtra("CATEGORY_KEY", categoryKey);
+        intent.putExtra("TITLE", titulo);
+
+        startActivity(intent);
+    }
+
+    private void abrirPantalla(Class<?> clase) {
+        try {
+            Intent intent = new Intent(this, clase);
+            startActivity(intent);
+        } catch (Exception e) {
+            Toast.makeText(this, "Pantalla no disponible", Toast.LENGTH_SHORT).show();
+        }
     }
 }

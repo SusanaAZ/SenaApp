@@ -4,16 +4,21 @@ import java.util.ArrayList;
 
 public class Arreglo {
 
-    private ArrayList<String> actividades;
+    private final ArrayList<String> actividades;
 
-    public Arreglo(){
+    public Arreglo() {
         actividades = new ArrayList<>();
-        actividades.add("Inicio de Sesión");
+
+        actividades.add("Inicio de sesión");
         actividades.add("Registro");
+        actividades.add("Cuestionario completado");
+        actividades.add("Juego completado");
+        actividades.add("Lección completada");
+        actividades.add("Premium activado");
+        actividades.add("Perfil actualizado");
     }
 
     public ArrayList<String> regresa() {
         return actividades;
     }
 }
-//Gabrielle Góngora Méndez 5IM8

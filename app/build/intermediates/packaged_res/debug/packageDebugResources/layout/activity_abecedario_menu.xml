@@ -1,0 +1,1533 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_screen_abecedario">
+
+    <!-- Encabezado -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="132dp"
+        android:background="@drawable/bg_header_abecedario"
+        android:elevation="8dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="16dp">
+
+        <Button
+            android:id="@+id/btnRegresar"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="2dp"
+            android:background="@drawable/bg_back_circle"
+            android:backgroundTint="@null"
+            android:text="←"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:gravity="center"
+            android:padding="0dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:contentDescription="Regresar" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_chip_header_abecedario"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="LSM"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Abecedario LSM"
+                android:textColor="@android:color/white"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aprende las letras en Lengua de Señas Mexicana"
+                android:textColor="#E0F2FE"
+                android:textSize="14sp"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <!-- Contenido -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:paddingBottom="28dp">
+
+            <!-- Tarjeta introductoria -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_intro_abecedario"
+                android:elevation="4dp"
+                android:padding="18dp"
+                android:layout_marginBottom="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_learning_abecedario"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="Modo aprendizaje"
+                    android:textColor="#0F766E"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Practica cada letra"
+                    android:textColor="#111827"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="14dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Observa la seña, identifica la letra y repítela con calma."
+                    android:textColor="#64748B"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="5dp" />
+
+            </LinearLayout>
+
+            <!-- Título de sección -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Catálogo de letras"
+                    android:textColor="#1F2937"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:background="@drawable/bg_chip_count_abecedario"
+                    android:gravity="center"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="26 letras"
+                    android:textColor="#2E7D32"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <!-- Catálogo -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="false">
+
+                <!-- A -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_green"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/a"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra A" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_green"
+                            android:gravity="center"
+                            android:text="A"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra A"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- B -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_blue"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/b"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra B" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_blue"
+                            android:gravity="center"
+                            android:text="B"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra B"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- C -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_purple"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/c"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra C" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_purple"
+                            android:gravity="center"
+                            android:text="C"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra C"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- D -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_yellow"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/d"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra D" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_yellow"
+                            android:gravity="center"
+                            android:text="D"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra D"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- E -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_coral"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/e"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra E" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_coral"
+                            android:gravity="center"
+                            android:text="E"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra E"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- F -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_green"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/f"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra F" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_green"
+                            android:gravity="center"
+                            android:text="F"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra F"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- G -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_blue"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/g"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra G" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_blue"
+                            android:gravity="center"
+                            android:text="G"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra G"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- H -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_purple"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/h"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra H" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_purple"
+                            android:gravity="center"
+                            android:text="H"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra H"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- I -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_yellow"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/i"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra I" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_yellow"
+                            android:gravity="center"
+                            android:text="I"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra I"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- J -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_coral"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/j"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra J" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_coral"
+                            android:gravity="center"
+                            android:text="J"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra J"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- K -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_green"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/k"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra K" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_green"
+                            android:gravity="center"
+                            android:text="K"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra K"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- L -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_blue"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/l"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra L" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_blue"
+                            android:gravity="center"
+                            android:text="L"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra L"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- M -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_purple"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/m"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra M" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_purple"
+                            android:gravity="center"
+                            android:text="M"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra M"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- N usando imagen M -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_yellow"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/m"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Letra N, imagen provisional" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_yellow"
+                            android:gravity="center"
+                            android:text="N"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra N"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- O -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_coral"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/o"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra O" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_coral"
+                            android:gravity="center"
+                            android:text="O"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra O"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- P -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_green"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/p"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra P" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_green"
+                            android:gravity="center"
+                            android:text="P"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra P"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- Q usando imagen R -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_blue"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/r"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Letra Q, imagen provisional" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_blue"
+                            android:gravity="center"
+                            android:text="Q"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra Q"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- R -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_purple"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/r"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra R" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_purple"
+                            android:gravity="center"
+                            android:text="R"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra R"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- S -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_yellow"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/s"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra S" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_yellow"
+                            android:gravity="center"
+                            android:text="S"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra S"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- T usando imagen S -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_coral"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/s"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Letra T, imagen provisional" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_coral"
+                            android:gravity="center"
+                            android:text="T"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra T"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- U -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_green"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/u"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra U" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_green"
+                            android:gravity="center"
+                            android:text="U"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra U"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- V -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_blue"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/v"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra V" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_blue"
+                            android:gravity="center"
+                            android:text="V"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra V"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- W -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_purple"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/w"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra W" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_purple"
+                            android:gravity="center"
+                            android:text="W"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra W"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- X -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_yellow"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/x"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra X" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_yellow"
+                            android:gravity="center"
+                            android:text="X"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra X"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- Y -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_coral"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/y"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra Y" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_coral"
+                            android:gravity="center"
+                            android:text="Y"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra Y"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+                <!-- Z -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="7dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:minHeight="195dp"
+                    android:background="@drawable/bg_card_green"
+                    android:elevation="3dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="138dp"
+                        android:background="@drawable/bg_image_holder">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/z"
+                            android:scaleType="fitCenter"
+                            android:adjustViewBounds="true"
+                            android:padding="6dp"
+                            android:contentDescription="Seña de la letra Z" />
+
+                        <TextView
+                            android:layout_width="42dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="top|start"
+                            android:background="@drawable/bg_badge_green"
+                            android:gravity="center"
+                            android:text="Z"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Letra Z"
+                        android:textColor="#1F2937"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="9dp" />
+
+                </LinearLayout>
+
+            </GridLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

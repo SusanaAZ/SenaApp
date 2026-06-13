@@ -2,12 +2,18 @@ package com.example.sena;
 
 public class Senia {
 
-    private String palabra;
-    private int imagenResId;
+    private final String palabra;
+    private final int imagenResId;
+    private final String descripcion;
 
     public Senia(String palabra, int imagenResId) {
-        this.palabra = palabra;
+        this(palabra, imagenResId, "");
+    }
+
+    public Senia(String palabra, int imagenResId, String descripcion) {
+        this.palabra = limpiar(palabra);
         this.imagenResId = imagenResId;
+        this.descripcion = limpiar(descripcion);
     }
 
     public String getPalabra() {
@@ -16,5 +22,26 @@ public class Senia {
 
     public int getImagenResId() {
         return imagenResId;
+    }
+
+    public String getDescripcion() {
+        return descripcion;
+    }
+
+    public boolean tieneImagen() {
+        return imagenResId != 0;
+    }
+
+    private String limpiar(String valor) {
+        if (valor == null) {
+            return "";
+        }
+
+        return valor.trim();
+    }
+
+    @Override
+    public String toString() {
+        return palabra;
     }
 }

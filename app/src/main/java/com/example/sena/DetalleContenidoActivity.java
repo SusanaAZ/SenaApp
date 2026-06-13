@@ -1,6 +1,7 @@
 package com.example.sena;
 
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.TextView;
@@ -9,42 +10,119 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class DetalleContenidoActivity extends AppCompatActivity {
 
+    private TextView tvTitulo;
+    private ImageView ivSena;
+    private TextView tvDescripcion;
+    private Button btnRegresar;
+
+    private String titulo;
+    private String descripcion;
+    private String imgName;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_detalle_contenido);
 
-        // ✅ IDs reales de tu XML
-        TextView tvTitulo = findViewById(R.id.tvTituloDetalle);
-        ImageView ivSena = findViewById(R.id.ivSenaDetalle);
-        TextView tvDesc = findViewById(R.id.tvDescripcionDetalle);
-        Button btnBack = findViewById(R.id.btnRegresarDetalle);
+        inicializarVistas();
+        recibirDatos();
+        pintarDatos();
+        configurarEventos();
+        registrarVistaComoPractica();
+    }
 
-        // Datos que llegan desde CategoriaListaActivity
-        String titulo = getIntent().getStringExtra("TITULO");
-        String descripcion = getIntent().getStringExtra("DESCRIPCION");
-        String imgName = getIntent().getStringExtra("IMAGEN_RES"); // puede venir "" (placeholder)
+    private void inicializarVistas() {
+        tvTitulo = findViewById(R.id.tvTituloDetalle);
+        ivSena = findViewById(R.id.ivSenaDetalle);
+        tvDescripcion = findViewById(R.id.tvDescripcionDetalle);
+        btnRegresar = findViewById(R.id.btnRegresarDetalle);
+    }
 
-        if (titulo == null) titulo = "Detalle";
-        if (descripcion == null) descripcion = "";
+    private void recibirDatos() {
+        titulo = getIntent().getStringExtra("TITULO");
+        descripcion = getIntent().getStringExtra("DESCRIPCION");
+        imgName = getIntent().getStringExtra("IMAGEN_RES");
 
-        tvTitulo.setText(titulo);
-        tvDesc.setText(descripcion);
-
-        // ✅ Imagen: si viene el nombre, la intenta cargar; si no, se queda con el ícono placeholder
-        if (imgName != null && !imgName.trim().isEmpty()) {
-            int resId = getResources().getIdentifier(imgName.trim(), "drawable", getPackageName());
-            if (resId != 0) {
-                ivSena.setImageResource(resId);
-            } else {
-                // Si el nombre no existe todavía en drawable, dejamos placeholder
-                ivSena.setImageResource(android.R.drawable.ic_menu_gallery);
-            }
-        } else {
-            ivSena.setImageResource(android.R.drawable.ic_menu_gallery);
+        if (TextUtils.isEmpty(titulo)) {
+            titulo = "Detalle";
         }
 
-        // ✅ Regresar
-        btnBack.setOnClickListener(v -> finish());
+        if (TextUtils.isEmpty(descripcion)) {
+            descripcion = "Observa la imagen de la seña y practica la posición de la mano con calma.";
+        }
+    }
+
+    private void pintarDatos() {
+        if (tvTitulo != null) {
+            tvTitulo.setText(titulo);
+        }
+
+        if (tvDescripcion != null) {
+            tvDescripcion.setText(descripcion);
+        }
+
+        cargarImagen();
+    }
+
+    private void cargarImagen() {
+        if (ivSena == null) return;
+
+        int placeholder = android.R.drawable.ic_menu_gallery;
+
+        if (TextUtils.isEmpty(imgName)) {
+            ivSena.setImageResource(placeholder);
+            ivSena.setContentDescription("Imagen no disponible");
+            return;
+        }
+
+        String nombreLimpio = limpiarNombreDrawable(imgName);
+
+        int resId = getResources().getIdentifier(
+                nombreLimpio,
+                "drawable",
+                getPackageName()
+        );
+
+        if (resId != 0) {
+            ivSena.setImageResource(resId);
+            ivSena.setContentDescription("Seña de " + titulo);
+        } else {
+            ivSena.setImageResource(placeholder);
+            ivSena.setContentDescription("Imagen no encontrada para " + titulo);
+        }
+    }
+
+    private String limpiarNombreDrawable(String nombre) {
+        if (nombre == null) return "";
+
+        String limpio = nombre.trim();
+
+        if (limpio.contains(".")) {
+            limpio = limpio.substring(0, limpio.lastIndexOf("."));
+        }
+
+        limpio = limpio
+                .toLowerCase()
+                .replace(" ", "_")
+                .replace("-", "_");
+
+        return limpio;
+    }
+
+    private void configurarEventos() {
+        if (btnRegresar != null) {
+            btnRegresar.setOnClickListener(v -> finish());
+        }
+    }
+
+    private void registrarVistaComoPractica() {
+        /*
+         * Esto suma un pequeño avance cuando el usuario abre un contenido.
+         * Si después sientes que suma demasiado, podemos quitarlo o cambiarlo
+         * para que solo sume al completar una lección completa.
+         */
+        if (AdminSesiones.isLoggedIn(this)) {
+            Administracion.sumarPuntosLogged(this, 2);
+        }
     }
 }
