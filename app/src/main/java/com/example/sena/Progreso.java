@@ -13,7 +13,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Progreso extends AppCompatActivity {
+public class Progreso extends BaseActivity {
 
     private TextView tvTituloProgreso;
     private ImageView btnSettings;
@@ -45,6 +45,7 @@ public class Progreso extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_progreso);
+        setupGlobalChatButton();
 
         inicializarVistas();
         configurarEventos();

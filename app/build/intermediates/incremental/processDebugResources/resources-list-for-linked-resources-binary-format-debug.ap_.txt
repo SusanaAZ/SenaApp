@@ -1,1 +1,1 @@
-C:\SenaApp-master\app\build\intermediates\compiled_navigation_res\debug\compileDebugNavigationResources\navigation_navegador.xml.flat 
+C:\Users\Chris\Desktop\SENA-app\SenaApp\app\build\intermediates\compiled_navigation_res\debug\compileDebugNavigationResources\navigation_navegador.xml.flat 

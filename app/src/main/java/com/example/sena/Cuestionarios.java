@@ -8,7 +8,7 @@ import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Cuestionarios extends AppCompatActivity {
+public class Cuestionarios extends BaseActivity {
 
     private View btnFacil;
     private View btnIntermedio;

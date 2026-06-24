@@ -9,7 +9,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.material.textfield.TextInputEditText;
 
-public class CambiarContrasenaActivity extends AppCompatActivity {
+public class CambiarContrasenaActivity extends BaseActivity {
 
     private TextInputEditText etContrasenaActual;
     private TextInputEditText etNuevaContrasena;

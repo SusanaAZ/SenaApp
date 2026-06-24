@@ -15,7 +15,7 @@ import android.widget.VideoView;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Alimentos extends AppCompatActivity {
+public class Alimentos extends BaseActivity {
 
     private VideoView videoAlimento;
     private TextView tvPregunta;

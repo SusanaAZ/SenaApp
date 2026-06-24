@@ -13,7 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.material.textfield.TextInputEditText;
 
-public class ContactoActivity extends AppCompatActivity {
+public class ContactoActivity extends BaseActivity {
 
     private TextInputEditText etNombreContacto;
     private TextInputEditText etCorreoContacto;

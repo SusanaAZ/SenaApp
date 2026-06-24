@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.sena.app-mergeDebugResources-2:/values-xlarge-v4/values-xlarge-v4.xml",
+            "outputFile": "com.example.sena.app-mergeDebugResources-47:/values-xlarge-v4/values-xlarge-v4.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\arred\\.gradle\\caches\\8.13\\transforms\\aac802eeb043b7a39e5492f5bc83b90a\\transformed\\appcompat-1.6.1\\res\\values-xlarge-v4\\values-xlarge-v4.xml",
+                    "source": "C:\\Users\\Chris\\.gradle\\caches\\8.13\\transforms\\aac802eeb043b7a39e5492f5bc83b90a\\transformed\\appcompat-1.6.1\\res\\values-xlarge-v4\\values-xlarge-v4.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7",
                         "startColumns": "4,4,4,4,4,4",

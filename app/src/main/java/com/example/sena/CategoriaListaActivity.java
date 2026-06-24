@@ -18,7 +18,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import java.util.ArrayList;
 import java.util.List;
 
-public class CategoriaListaActivity extends AppCompatActivity {
+public class CategoriaListaActivity extends BaseActivity {
 
     public static final String MODE_SECTIONS = "SECTIONS";
     public static final String MODE_ITEMS = "ITEMS";

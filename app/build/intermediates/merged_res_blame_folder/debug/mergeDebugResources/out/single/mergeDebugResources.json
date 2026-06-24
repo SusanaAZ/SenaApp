@@ -1,1142 +1,1126 @@
 [
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_p.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\p.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_cell_blocked.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_cell_blocked.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_bottom_nav_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_bottom_nav_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_color_rojo.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\color_rojo.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_count_abecedario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_count_abecedario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-hdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_premium_beneficio.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_premium_beneficio.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_numeros.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\numeros.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\xml_data_extraction_rules.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\xml\\data_extraction_rules.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_basico.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_basico.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_back.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_back.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_k.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\k.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_eliminar_cuenta.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_eliminar_cuenta.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_calendario.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\calendario.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_learning.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_learning.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_btn_regresar_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_btn_regresar_menu.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_conectores.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\conectores.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_numeros.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_numeros.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_adivinanzas.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\adivinanzas.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_learning.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_learning.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_ranking_usuario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_ranking_usuario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_topic_card_purple.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_topic_card_purple.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_screen_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_screen_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-xxxhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_cerdo.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\cerdo.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_x.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\x.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_yellow.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_yellow.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_basico.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\basico.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_screen_quiz.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_screen_quiz.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_cargando.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_cargando.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_badge_yellow.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_badge_yellow.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_header_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_header_avanzado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_juego_memoria.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_juego_memoria.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_z.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\z.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_icon_yellow.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_icon_yellow.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_memoria.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\memoria.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-mdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-mdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_exit_button.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_exit_button.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_caballo.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\caballo.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_colores.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\colores.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_categoria.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_categoria.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_eliminar_cuenta.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_eliminar_cuenta.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_topic_card_green.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_topic_card_green.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_avatar.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_avatar.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_a.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\a.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_j.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\j.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_count_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_count_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_header_abecedario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_header_abecedario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_pollo.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\pollo.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_pronombres.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\pronombres.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_icon_green.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_icon_green.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-xhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_pago_exitoso.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_pago_exitoso.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_detalle_contenido.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_detalle_contenido.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_lock.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_lock.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_adivinanzas.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\adivinanzas.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_rounded_button.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\rounded_button.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_diccionario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_diccionario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_perfil.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\perfil.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_abcdario.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\abcdario.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_sena_logos.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\sena_logos.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_badge_coral.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_badge_coral.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_imagen_redondeada.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_imagen_redondeada.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\anim_escaladito.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\anim\\escaladito.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_avatar.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_avatar.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_lecciones.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_lecciones.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_oficiosyprof.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\oficiosyprof.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\xml\\data_extraction_rules.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_gato.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\gato.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_colores.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_colores.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_launcher_background.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_i.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\i.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_icon_blue.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_icon_blue.xml"
+        "merged": "com.example.sena.app-debug-49:/layout_activity_chat.xml.flat",
+        "source": "com.example.sena.app-main-51:/layout/activity_chat.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_screen_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_screen_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_bottom_nav_menu.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_menu_hero.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_menu_hero.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_adverbios.jpg.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\adverbios.jpg"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_main.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_main.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_bienvenida.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_bienvenida.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_video_card.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_video_card.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_pago_simulado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_pago_simulado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_header_quiz.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_header_quiz.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_premium_estado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_premium_estado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_prepo.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\prepo.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_premium_bloqueado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_premium_bloqueado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_r.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\r.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_learning_abecedario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_learning_abecedario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_configuracion.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_configuracion.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_preguntas.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\preguntas.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_btn_regresar_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_btn_regresar_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_back.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_back.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_c.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\c.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_w.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\w.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_topic_card_purple.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_topic_card_purple.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_pan.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\pan.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_juegos.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_juegos.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_juego_memoria.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_juego_memoria.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_lecciones.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_lecciones.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_config.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\config.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_huevo.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\huevo.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_l.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\l.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_leche.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\leche.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_comida.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\comida.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_perfil.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_perfil.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_x.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\x.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_o.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\o.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_cuestionario_facil.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_cuestionario_facil.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_cargando.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_cargando.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_animales.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\animales.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_memorama_selected.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_memorama_selected.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_cuestionario_intermedio.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_cuestionario_intermedio.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_cuestionario_facil.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_cuestionario_facil.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_option_purple.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_option_purple.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_pato.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\pato.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_noticias.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\noticias.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-mdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-mdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_quiz.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_quiz.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_intermedio.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_intermedio.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_cena.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\cena.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_introduccion.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_introduccion.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_bottom_nav_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_bottom_nav_avanzado.xml"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_terminos.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_terminos.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_historial_actividad.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_historial_actividad.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_sena.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_sena.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_letra.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_letra.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_settings.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_settings.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_categoria_lista.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_categoria_lista.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_count_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_count_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_header_quiz.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_header_quiz.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_intro_abecedario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_intro_abecedario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_oficiosyprof.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\oficiosyprof.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_lecciones.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_lecciones.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_header_sena.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_header_sena.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_premium_bloqueado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_premium_bloqueado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_imagen_redondeada.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_imagen_redondeada.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_header_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_header_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_cerdo.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\cerdo.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_menu_card_coral.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_menu_card_coral.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_alimentos.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\alimentos.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_badge_letter.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_badge_letter.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_nav_selected_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_nav_selected_avanzado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_launcher_foreground.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_count_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_count_menu.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_contacto.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_contacto.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_progress_bar.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_progress_bar.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_comida.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\comida.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_option_coral.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_option_coral.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_pan.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\pan.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_avanzado_intro.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_avanzado_intro.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_e.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\e.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_ranking_usuario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_ranking_usuario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_alimentos.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_alimentos.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_intro_abecedario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_intro_abecedario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_learning_abecedario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_learning_abecedario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_leon.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\leon.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_nivel_subido.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_nivel_subido.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_introduccion.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_introduccion.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\xml_backup_rules.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\xml\\backup_rules.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_manzana.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\manzana.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_purple.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_purple.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_lecciones.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_lecciones.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_historial.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_historial.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_quiz_lista.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_quiz_lista.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_topic_card_yellow.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_topic_card_yellow.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_blue.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_blue.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_modal_redondeado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_modal_redondeado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_g.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\g.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_topic_card_teal.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_topic_card_teal.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_burbuja_bot.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_burbuja_bot.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_badge_green.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_badge_green.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_premium.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_premium.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_x.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\x.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_color_verde.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\color_verde.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_premium_bloqueado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_premium_bloqueado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_question_card.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_question_card.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_editar_perfil.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_editar_perfil.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_layout_estado_vacio.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\layout_estado_vacio.xml"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/drawable_bg_cell_blocked.xml.flat",
-        "source": "com.example.sena.app-main-6:/drawable/bg_cell_blocked.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_perfil.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_perfil.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_memoria.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\memoria.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_topic_card_blue.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_topic_card_blue.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_letra.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_letra.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_topic_card_yellow.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_topic_card_yellow.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_avanzado_intro.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_avanzado_intro.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_palabritasbas.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\palabritasbas.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_sena.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_sena.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_inicio_sesion.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_inicio_sesion.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_crucigrama.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\crucigrama.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_menu_hero.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_menu_hero.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-xhdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_racha.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_racha.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_u.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\u.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_juego_crucigrama.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_juego_crucigrama.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_d.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\d.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_search.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_search.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_k.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\k.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_verbos.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\verbos.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_progreso.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_progreso.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_menu_card_coral.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_menu_card_coral.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_animales.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_animales.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_desayuno.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\desayuno.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_topic_card_blue.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_topic_card_blue.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_terminos.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_terminos.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_pago_simulado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_pago_simulado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_cuestionarios.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_cuestionarios.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_cambiar_contrasena.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_cambiar_contrasena.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_video_card.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_video_card.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_juego_parejas.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_juego_parejas.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_memorama_correct.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_memorama_correct.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_m.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\m.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_cuerpo.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_cuerpo.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_badge_blue.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_badge_blue.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_color_azul.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\color_azul.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_nivel_subido.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_nivel_subido.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-xxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-xxhdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_medioambiente.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\medioambiente.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_icon_coral.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_icon_coral.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_diccionario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_diccionario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_vestimenta.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\vestimenta.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_screen_quiz.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_screen_quiz.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_progress.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_progress.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_avanzado.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\avanzado.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_sena.jpg.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\sena.jpg"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_purple.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_purple.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_menu_card_blue.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_menu_card_blue.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_header_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_header_menu.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_progress_bar.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_progress_bar.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_bg_burbuja_chat.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\bg_burbuja_chat.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_green.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_green.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_icon_green.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_icon_green.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_menu_card_yellow.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_menu_card_yellow.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_menu_card_yellow.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_menu_card_yellow.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_memorama.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_memorama.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_contacto.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_contacto.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_elefante.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\elefante.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_avanzado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_basico.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_basico.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_icon_teal.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_icon_teal.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_j.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\j.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_back_circle.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_back_circle.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_topic_card_coral.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_topic_card_coral.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_pair_card.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_pair_card.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_cuerpos.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\cuerpos.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_menu_card_blue.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_menu_card_blue.xml"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_detalle_actividad.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_detalle_actividad.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_inicio.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_inicio.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_search.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_search.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_rounded_button.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\rounded_button.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_juego_crucigrama.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_juego_crucigrama.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_registro.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_registro.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_back_circle.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_back_circle.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_screen_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_screen_avanzado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_header_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_header_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_icon_yellow.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_icon_yellow.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_image_holder.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_image_holder.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_b.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\b.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_v.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\v.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_vaca.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\vaca.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_feedback.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_feedback.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-mdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_badge_purple.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_badge_purple.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-xxhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_diccionario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_diccionario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_s.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\s.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_leccion.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_leccion.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_sena.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_sena.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_preguntas.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\preguntas.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_logro.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_logro.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_cuestionario_dificil.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_cuestionario_dificil.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_menu_card_teal.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_menu_card_teal.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_progreso.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\progreso.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_premium_bloqueado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_premium_bloqueado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_option_purple.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_option_purple.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_sena.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_sena.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_bienvenida.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_bienvenida.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_icon_blue.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_icon_blue.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_emoysenti.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\emoysenti.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_topic_card_coral.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_topic_card_coral.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_cuestionario_intermedio.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_cuestionario_intermedio.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_nivel.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_nivel.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_parejas.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\parejas.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_lock.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_transporteydireccion.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\transporteydireccion.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_configuracion.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_configuracion.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_memorama_correct.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_memorama_correct.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_topic_card_teal.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_topic_card_teal.xml"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_inicio_sesion.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_inicio_sesion.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_perfil.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_perfil.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_w.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\w.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_emoysenti.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\emoysenti.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-hdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_leccion.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_leccion.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_progress_card.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_progress_card.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_badge_green.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_badge_green.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_carta_memorama.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_carta_memorama.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_leche.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\leche.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-hdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_h.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\h.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_juego_adivinanza.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_juego_adivinanza.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_y.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\y.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_card_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\card_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_resultado_quiz.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_resultado_quiz.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_icon_teal.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_icon_teal.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_r.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\r.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_colores.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_colores.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_color_azul.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\color_azul.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_edittext_transparente.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\edittext_transparente.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_launcher_background.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_h.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\h.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_header_abecedario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_header_abecedario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_quiz_lista.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_quiz_lista.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_screen_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_screen_menu.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_option_coral.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_option_coral.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_badge_letter.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_badge_letter.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_x.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\x.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_badge_coral.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_badge_coral.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_d.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\d.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_diccionario.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\diccionario.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_btn_regresar_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_btn_regresar_avanzado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_memorama_card.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_memorama_card.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_coral.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_coral.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_perfil.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_perfil.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_arroz.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\arroz.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_prepo.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\prepo.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_header_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_header_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_oveja.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\oveja.mp4"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_premium.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_premium.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_progress_card.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_progress_card.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_intermedio.jpg.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\intermedio.jpg"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_resumen_progreso.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_resumen_progreso.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_learning_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_learning_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-hdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_frasescoti.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\frasescoti.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_juego_adivinanza.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_juego_adivinanza.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_pair_card.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_pair_card.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_carta_memorama.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_carta_memorama.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_categoria_lista.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_categoria_lista.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_learning_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_learning_menu.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_racha.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_racha.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_crucigrama.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\crucigrama.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_detalle_actividad.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_detalle_actividad.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_switch_on.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_switch_on.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_menu_card_teal.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_menu_card_teal.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_cuerpos.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\cuerpos.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_numeros.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_numeros.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_edittext_transparente.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\edittext_transparente.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_noticias.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\noticias.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_perro.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\perro.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_verbos.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\verbos.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_progress.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_progress.xml"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_registro.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_registro.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_caballo.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\caballo.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_basico.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\basico.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_diccionario.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\diccionario.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_animales.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\animales.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_cambiar_contrasena.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_cambiar_contrasena.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_header_sena.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_header_sena.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_introduccion.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\introduccion.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_blue.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_blue.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_cuestionario.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\cuestionario.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_screen_abecedario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_screen_abecedario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-mdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_switch_on.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_switch_on.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_c.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\c.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_abecedario_menu.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_abecedario_menu.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_vestimenta.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\vestimenta.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_ensalada.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\ensalada.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_card_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\card_menu.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_compycon.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\compycon.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_memorama.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_memorama.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_logro_desbloqueado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_logro_desbloqueado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_image_holder.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_image_holder.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_color_rojo.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\color_rojo.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\xml\\backup_rules.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_premium.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_premium.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-xhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_color_verde.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\color_verde.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_modal_redondeado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_modal_redondeado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_option_blue.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_option_blue.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_lugares.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\lugares.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_card_coral.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_card_coral.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_badge_purple.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_badge_purple.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_nav_selected_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_nav_selected_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_nav_selected.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_nav_selected.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_negyafirm.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\negyafirm.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_option_blue.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_option_blue.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_resultado_quiz.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_resultado_quiz.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_pato.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\pato.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_pescado.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\pescado.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_memorama_selected.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_memorama_selected.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_premium_estado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_premium_estado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_juego_parejas.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_juego_parejas.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_perro.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\perro.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_a.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\a.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_f.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\f.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_transporteydireccion.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\transporteydireccion.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_lugares.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\lugares.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_header.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_header.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_l.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\l.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_animales.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_animales.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_badge_blue.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_badge_blue.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_badge_yellow.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_badge_yellow.xml"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_cambiar_contrasena.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_cambiar_contrasena.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_header_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_header_menu.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_medioambiente.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\medioambiente.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_introduccion.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\introduccion.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_logro_desbloqueado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_logro_desbloqueado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_pair_card.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_pair_card.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_o.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\o.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_item_letra.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_item_letra.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_cuestionario.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\cuestionario.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_pair_card.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_pair_card.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_logo_sena.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\logo_sena.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_z.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\z.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_progreso.jpg.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_progreso.jpg"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_sesion_expirada.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_sesion_expirada.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_count_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_count_avanzado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_i.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\i.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_historial.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_historial.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_header.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_header.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_cell_crossword.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_cell_crossword.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_terminos.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_terminos.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_saludos.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\saludos.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_adjetivos.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\adjetivos.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_alimentos.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_alimentos.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_gato.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\gato.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_detalle_contenido.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_detalle_contenido.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_quiz_list.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_quiz_list.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_ranking.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_ranking.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_feedback.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_feedback.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_config.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\config.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_intermedio.jpg.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\intermedio.jpg"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_menu_card_purple.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_menu_card_purple.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_topic_card_green.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_topic_card_green.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_cell_crossword.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_cell_crossword.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_m.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\m.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_editar_perfil.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_editar_perfil.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_pronombres.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\pronombres.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_juegos.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\juegos.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_vaca.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\vaca.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_u.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\u.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_abcdario.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\abcdario.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_frasescoti.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\frasescoti.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_layout_estado_vacio.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\layout_estado_vacio.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_senia.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_senia.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_btn_regresar_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_btn_regresar_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_perfil.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\perfil.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_colores.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\colores.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_elefante.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\elefante.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_nav_selected.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_nav_selected.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-xxxhdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_green.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_green.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_progreso.jpg.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_progreso.jpg"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_ensalada.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\ensalada.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_registro.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_registro.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_main.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_pescado.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\pescado.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_confirmacion.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_confirmacion.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_juegos.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_juegos.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_question_card.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_question_card.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_f.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\f.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_quiz_list.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_quiz_list.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_sena.jpg.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\sena.jpg"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_oveja.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\oveja.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_card_yellow.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_card_yellow.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\anim_escaladito.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\anim\\escaladito.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_icon_coral.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_icon_coral.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_familia.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\familia.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_pollo.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\pollo.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_exit_button.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_exit_button.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_adjetivos.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\adjetivos.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_menu_card_green.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_menu_card_green.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_negyafirm.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\negyafirm.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_header_abecedario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_header_abecedario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_vestimenta.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_vestimenta.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_header_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_header_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_detalle_actividad.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_detalle_actividad.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_item_letra.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_item_letra.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_pago_exitoso.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_pago_exitoso.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_historial_actividad.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_historial_actividad.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_count_abecedario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_count_abecedario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_leon.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\leon.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\raw_huevo.mp4.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\raw\\huevo.mp4"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_pago_exitoso.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_pago_exitoso.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_compycon.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\compycon.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_logo_sena.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\logo_sena.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_cuerpo.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_cuerpo.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_saludos.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\saludos.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_bg_burbuja_usuario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\bg_burbuja_usuario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_g.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\g.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_burbuja_usuario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_burbuja_usuario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_y.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\y.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_parejas.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\parejas.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_senia.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_senia.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_ranking.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_ranking.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_resumen_progreso.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_resumen_progreso.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_sesion_expirada.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_sesion_expirada.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_numeros.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\numeros.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_cuestionario_dificil.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_cuestionario_dificil.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_manzana.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\manzana.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_menu_card_green.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_menu_card_green.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_juegos.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\juegos.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_sena_logos.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\sena_logos.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_desayuno.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\desayuno.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_base.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_base.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_chip_header_quiz.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_chip_header_quiz.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_p.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\p.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_avanzado.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\avanzado.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_e.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\e.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_ic_nivel.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\ic_nivel.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_progreso.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\progreso.png"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_pago_simulado.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_pago_simulado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_avanzado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_header_abecedario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_header_abecedario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_error.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_error.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_diccionario.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_diccionario.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_ic_settings.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\ic_settings.png"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_contacto.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_contacto.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_premium_beneficio.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_premium_beneficio.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_conectores.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\conectores.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_dialog_error.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\dialog_error.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_intermedio.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_intermedio.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_cuestionarios.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_cuestionarios.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_categoria.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_categoria.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_cena.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\cena.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_menu_card_purple.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_menu_card_purple.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_inicio.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_inicio.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_familia.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\familia.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_quiz.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_quiz.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_chat.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_chat.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_palabritasbas.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\palabritasbas.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_icon_purple.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_icon_purple.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_calendario.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\calendario.png"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_chip_header_quiz.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_chip_header_quiz.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_inicio_sesion.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_inicio_sesion.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_screen_abecedario.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_screen_abecedario.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_icon_purple.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_icon_purple.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_v.png.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\v.png"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_activity_vestimenta.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\activity_vestimenta.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\drawable_bg_header_avanzado.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\drawable\\bg_header_avanzado.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\mipmap-xhdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_progreso.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_progreso.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\raw_arroz.mp4.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\raw\\arroz.mp4"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_activity_abecedario_menu.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\activity_abecedario_menu.xml"
     },
     {
-        "merged": "com.example.sena.app-debug-4:/layout_activity_editar_perfil.xml.flat",
-        "source": "com.example.sena.app-main-6:/layout/activity_editar_perfil.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_item_memorama_card.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\item_memorama_card.xml"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_bg_bottom_nav_avanzado.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\bg_bottom_nav_avanzado.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\mipmap-xxhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_alimentos.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\alimentos.png"
-    },
-    {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_b.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\b.png"
-    },
-    {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_s.png.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\s.png"
-    },
-    {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\drawable_adverbios.jpg.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\drawable\\adverbios.jpg"
-    },
-    {
-        "merged": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-4:\\layout_item_logro.xml.flat",
-        "source": "C:\\Users\\arred\\.gradle\\daemon\\8.13\\com.example.sena.app-main-6:\\layout\\item_logro.xml"
+        "merged": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-debug-49:\\layout_dialog_confirmacion.xml.flat",
+        "source": "C:\\Users\\Chris\\.gradle\\daemon\\8.13\\com.example.sena.app-main-51:\\layout\\dialog_confirmacion.xml"
     }
 ]

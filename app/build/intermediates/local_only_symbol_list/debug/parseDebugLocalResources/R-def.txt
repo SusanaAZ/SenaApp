@@ -31,6 +31,8 @@ drawable bg_bottom_nav_avanzado
 drawable bg_bottom_nav_menu
 drawable bg_btn_regresar_avanzado
 drawable bg_btn_regresar_menu
+drawable bg_burbuja_bot
+drawable bg_burbuja_usuario
 drawable bg_card_avanzado_intro
 drawable bg_card_blue
 drawable bg_card_coral
@@ -211,6 +213,7 @@ id btnEliminarCuenta
 id btnEntrar
 id btnEnviarMensaje
 id btnFacebook
+id btnGlobalChat
 id btnGuardarContrasena
 id btnGuardarPerfil
 id btnIniciar
@@ -240,6 +243,7 @@ id btnReiniciar
 id btnReintentarResultado
 id btnResultOk
 id btnSalir
+id btnSalirChat
 id btnSalirDificil
 id btnSalirIntermedio
 id btnSalirQuiz
@@ -264,6 +268,7 @@ id c7
 id c8
 id cardMemorama
 id cardPair
+id chatLayersContainer
 id contentContainer
 id etConfirmarContrasena
 id etConfirmarEliminarCuenta
@@ -276,6 +281,7 @@ id etCorreoEditar
 id etCvv
 id etFechaTarjeta
 id etMensajeContacto
+id etMensajeInput
 id etNombreContacto
 id etNombreEditar
 id etNombreTitular
@@ -301,6 +307,7 @@ id imgAvatar3
 id imgAvatar4
 id imgAvatar5
 id imgAvatar6
+id imgAvatarBot
 id imgAvatarEditar
 id imgAvatarRanking
 id imgCarta
@@ -408,6 +415,7 @@ id rgOpciones
 id rgOpcionesDificil
 id rgOpcionesIntermedio
 id rvDiccionario
+id scrollViewChat
 id slogan
 id switchLeccionDiaria
 id switchSonido
@@ -455,6 +463,7 @@ id tvLetra
 id tvLogrosTitulo
 id tvLugares
 id tvMedioAmbiente
+id tvMensajeBot
 id tvMensajeCargando
 id tvMensajeConfirmacion
 id tvMensajeEliminarCuenta
@@ -466,6 +475,7 @@ id tvMensajePremiumBloqueado
 id tvMensajePremiumEstado
 id tvMensajeResultado
 id tvMensajeSesionExpirada
+id tvMensajeUsuario
 id tvMiDetalleRanking
 id tvMiPosicionRanking
 id tvMiProgreso
@@ -517,6 +527,7 @@ id tvTituloBeneficio
 id tvTituloCambiarContrasena
 id tvTituloCargando
 id tvTituloCategoria
+id tvTituloChat
 id tvTituloConfig
 id tvTituloConfirmacion
 id tvTituloContacto
@@ -566,10 +577,12 @@ layout activity_abecedario_menu
 layout activity_alimentos
 layout activity_animales
 layout activity_avanzado
+layout activity_base
 layout activity_basico
 layout activity_bienvenida
 layout activity_cambiar_contrasena
 layout activity_categoria_lista
+layout activity_chat
 layout activity_colores
 layout activity_configuracion
 layout activity_contacto
@@ -606,6 +619,8 @@ layout activity_ranking
 layout activity_registro
 layout activity_terminos
 layout activity_vestimenta
+layout bg_burbuja_chat
+layout bg_burbuja_usuario
 layout dialog_avatar
 layout dialog_cargando
 layout dialog_confirmacion

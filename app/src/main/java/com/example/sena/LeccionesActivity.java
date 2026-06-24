@@ -15,7 +15,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import java.util.List;
 
-public class LeccionesActivity extends AppCompatActivity {
+public class LeccionesActivity extends BaseActivity {
 
     private TextView tvTituloLeccionesPantalla;
     private TextView tvSubtituloLecciones;
@@ -32,6 +32,7 @@ public class LeccionesActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_lecciones);
+        setupGlobalChatButton();
 
         recibirExtras();
         inicializarVistas();

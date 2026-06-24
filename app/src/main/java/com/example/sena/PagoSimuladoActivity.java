@@ -10,7 +10,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.material.textfield.TextInputEditText;
 
-public class PagoSimuladoActivity extends AppCompatActivity {
+public class PagoSimuladoActivity extends BaseActivity {
 
     private TextInputEditText etNombreTitular;
     private TextInputEditText etNumeroTarjeta;
@@ -24,6 +24,7 @@ public class PagoSimuladoActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_pago_simulado);
+        setupGlobalChatButton();
 
         inicializarVistas();
         configurarEventos();

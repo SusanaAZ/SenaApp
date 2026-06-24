@@ -7,7 +7,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class PremiumActivity extends AppCompatActivity {
+public class PremiumActivity extends BaseActivity {
 
     private Button btnActivarPremium;
     private Button btnRegresarPremium;
@@ -16,6 +16,7 @@ public class PremiumActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_premium);
+        setupGlobalChatButton();
 
         inicializarVistas();
         configurarEventos();

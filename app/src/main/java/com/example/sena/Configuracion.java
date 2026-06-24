@@ -14,7 +14,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.material.textfield.TextInputEditText;
 
-public class Configuracion extends AppCompatActivity {
+public class Configuracion extends BaseActivity {
 
     private ImageView btnBack;
     private ImageView btnSettings;

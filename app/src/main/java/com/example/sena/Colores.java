@@ -15,7 +15,7 @@ import android.widget.VideoView;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Colores extends AppCompatActivity {
+public class Colores extends BaseActivity {
 
     private VideoView videoColor;
     private TextView tvPregunta;

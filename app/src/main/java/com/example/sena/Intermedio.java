@@ -7,7 +7,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Intermedio extends AppCompatActivity {
+public class Intermedio extends BaseActivity {
 
     private View itemOficiosProfesiones;
     private View itemAdjetivos;
@@ -31,6 +31,7 @@ public class Intermedio extends AppCompatActivity {
         }
 
         setContentView(R.layout.activity_intermedio);
+        setupGlobalChatButton();
 
         inicializarVistas();
         configurarClicks();

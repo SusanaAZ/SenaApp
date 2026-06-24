@@ -12,7 +12,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.material.textfield.TextInputEditText;
 
-public class EditarPerfilActivity extends AppCompatActivity {
+public class EditarPerfilActivity extends BaseActivity {
 
     private ImageView imgAvatarEditar;
 
@@ -31,6 +31,7 @@ public class EditarPerfilActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_editar_perfil);
+        setupGlobalChatButton();
 
         inicializarVistas();
         cargarDatosActuales();

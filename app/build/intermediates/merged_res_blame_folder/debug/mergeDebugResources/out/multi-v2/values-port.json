@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.sena.app-mergeDebugResources-2:/values-port/values-port.xml",
+            "outputFile": "com.example.sena.app-mergeDebugResources-47:/values-port/values-port.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\arred\\.gradle\\caches\\8.13\\transforms\\aac802eeb043b7a39e5492f5bc83b90a\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "source": "C:\\Users\\Chris\\.gradle\\caches\\8.13\\transforms\\aac802eeb043b7a39e5492f5bc83b90a\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

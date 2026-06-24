@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.sena.app-mergeDebugResources-2:/values-v24/values-v24.xml",
+            "outputFile": "com.example.sena.app-mergeDebugResources-47:/values-v24/values-v24.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\arred\\.gradle\\caches\\8.13\\transforms\\aac802eeb043b7a39e5492f5bc83b90a\\transformed\\appcompat-1.6.1\\res\\values-v24\\values-v24.xml",
+                    "source": "C:\\Users\\Chris\\.gradle\\caches\\8.13\\transforms\\aac802eeb043b7a39e5492f5bc83b90a\\transformed\\appcompat-1.6.1\\res\\values-v24\\values-v24.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
@@ -14,7 +14,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\arred\\.gradle\\caches\\8.13\\transforms\\9016405a26bb7d5baea30d55f48dd59c\\transformed\\material-1.10.0\\res\\values-v24\\values-v24.xml",
+                    "source": "C:\\Users\\Chris\\.gradle\\caches\\8.13\\transforms\\9016405a26bb7d5baea30d55f48dd59c\\transformed\\material-1.10.0\\res\\values-v24\\values-v24.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,9,12,15",
                         "startColumns": "4,4,4,4,4,4,4,4",

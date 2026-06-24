@@ -8,7 +8,7 @@ import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Juegos extends AppCompatActivity {
+public class Juegos extends BaseActivity {
 
     private View itemMemoria;
     private View itemAdivinanzas;
@@ -26,6 +26,7 @@ public class Juegos extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_juegos);
+        setupGlobalChatButton();
 
         inicializarVistas();
         configurarEventos();
