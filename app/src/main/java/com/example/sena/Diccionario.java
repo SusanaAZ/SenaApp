@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import java.util.ArrayList;
 
-public class Diccionario extends AppCompatActivity {
+public class Diccionario extends BaseActivity {
 
     private RecyclerView rvDiccionario;
     private Button btnRegresar;
@@ -21,6 +21,7 @@ public class Diccionario extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_diccionario);
+        setupGlobalChatButton();
 
         inicializarVistas();
         cargarDatos();

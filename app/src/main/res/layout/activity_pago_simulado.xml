@@ -91,6 +91,18 @@
             </LinearLayout>
         </LinearLayout>
 
+<<<<<<< HEAD
+=======
+        </RelativeLayout>
+        <ImageView
+            android:layout_width="67dp"
+            android:layout_height="67dp"
+            android:id="@+id/btnGlobalChat"
+            android:src="@drawable/logo_sena"
+
+            />
+        <!-- Contenido -->
+>>>>>>> 495f3f61330dc4d3f3428bb3373c8aeebdb4c7e4
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

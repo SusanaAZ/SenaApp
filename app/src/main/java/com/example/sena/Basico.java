@@ -7,7 +7,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Basico extends AppCompatActivity {
+public class Basico extends BaseActivity {
 
     private View itemFamilia;
     private View itemPronombres;
@@ -28,9 +28,13 @@ public class Basico extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_basico);
+<<<<<<< HEAD
 
         sesionManager = new SesionManager(this);
 
+=======
+        setupGlobalChatButton();
+>>>>>>> 495f3f61330dc4d3f3428bb3373c8aeebdb4c7e4
         inicializarVistas();
         configurarClicks();
     }

@@ -14,7 +14,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import java.util.List;
 
-public class HistorialActivity extends AppCompatActivity {
+public class HistorialActivity extends BaseActivity {
 
     private TextView tvTituloHistorial;
     private ListView lvHistorial;
@@ -27,6 +27,7 @@ public class HistorialActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_historial);
+        setupGlobalChatButton();
 
         inicializarVistas();
         configurarEventos();

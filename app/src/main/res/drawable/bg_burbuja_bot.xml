@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Degradado de Azul Claro a un tono Verde Azulado/Teal muy suave -->
+    <gradient
+        android:startColor="#E0F2FE"
+        android:endColor="#CCFBF1"
+        android:angle="45"
+        android:type="linear" />
+
+    <!-- Bordes redondeados idénticos para el Bot -->
+    <corners
+        android:topLeftRadius="16dp"
+        android:topRightRadius="16dp"
+        android:bottomLeftRadius="4dp"
+        android:bottomRightRadius="16dp" />
+
+    <!-- Borde sutil en un tono azul/teal un poco más subido para dar relieve -->
+    <stroke
+        android:width="1dp"
+        android:color="#93C5FD" />
+
+</shape>

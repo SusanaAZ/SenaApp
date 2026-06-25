@@ -14,6 +14,7 @@ import com.example.sena.dto.PremiumRequest;
 import com.example.sena.dto.PremiumResponse;
 import com.google.android.material.textfield.TextInputEditText;
 
+<<<<<<< HEAD
 import java.util.Calendar;
 
 import retrofit2.Call;
@@ -21,6 +22,9 @@ import retrofit2.Callback;
 import retrofit2.Response;
 
 public class PagoSimuladoActivity extends AppCompatActivity {
+=======
+public class PagoSimuladoActivity extends BaseActivity {
+>>>>>>> 495f3f61330dc4d3f3428bb3373c8aeebdb4c7e4
 
     private TextInputEditText etNombreTitular;
     private TextInputEditText etNumeroTarjeta;
@@ -37,6 +41,7 @@ public class PagoSimuladoActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_pago_simulado);
+        setupGlobalChatButton();
 
         sesionManager = new SesionManager(this);
         premiumApi = ApiClient.getRetrofit().create(PremiumApi.class);

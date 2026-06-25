@@ -8,7 +8,7 @@ import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Inicio extends AppCompatActivity {
+public class Inicio extends BaseActivity {
 
     private View btnIntroduccion;
     private View btnBasico;
@@ -36,6 +36,7 @@ public class Inicio extends AppCompatActivity {
 
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_inicio);
+        setupGlobalChatButton();
 
         inicializarVistas();
         configurarEventos();

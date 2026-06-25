@@ -7,7 +7,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Avanzado extends AppCompatActivity {
+public class Avanzado extends BaseActivity {
 
     private View itemPreposiciones;
     private View itemConectoresTemporales;

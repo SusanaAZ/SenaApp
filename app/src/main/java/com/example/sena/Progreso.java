@@ -12,6 +12,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+<<<<<<< HEAD
 import com.example.sena.api.ApiClient;
 import com.example.sena.api.ProgresoApi;
 import com.example.sena.dto.ProgresoResponse;
@@ -21,6 +22,9 @@ import retrofit2.Callback;
 import retrofit2.Response;
 
 public class Progreso extends AppCompatActivity {
+=======
+public class Progreso extends BaseActivity {
+>>>>>>> 495f3f61330dc4d3f3428bb3373c8aeebdb4c7e4
 
     private TextView tvTituloProgreso;
     private ImageView btnSettings;
@@ -55,6 +59,7 @@ public class Progreso extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_progreso);
+        setupGlobalChatButton();
 
         sesionManager = new SesionManager(this);
         progresoApi = ApiClient.getRetrofit().create(ProgresoApi.class);

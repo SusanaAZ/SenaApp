@@ -7,7 +7,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class AbecedarioMenuActivity extends AppCompatActivity {
+public class AbecedarioMenuActivity extends BaseActivity {
 
     private View btnRegresar;
     private View navDiccionario;

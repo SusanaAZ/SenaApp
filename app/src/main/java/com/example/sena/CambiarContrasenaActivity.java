@@ -13,11 +13,15 @@ import com.example.sena.dto.CambiarPasswordRequest;
 import com.example.sena.dto.MensajeResponse;
 import com.google.android.material.textfield.TextInputEditText;
 
+<<<<<<< HEAD
 import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
 public class CambiarContrasenaActivity extends AppCompatActivity {
+=======
+public class CambiarContrasenaActivity extends BaseActivity {
+>>>>>>> 495f3f61330dc4d3f3428bb3373c8aeebdb4c7e4
 
     private TextInputEditText etContrasenaActual;
     private TextInputEditText etNuevaContrasena;

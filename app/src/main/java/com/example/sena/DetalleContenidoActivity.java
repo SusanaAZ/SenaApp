@@ -8,7 +8,7 @@ import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class DetalleContenidoActivity extends AppCompatActivity {
+public class DetalleContenidoActivity extends BaseActivity {
 
     private TextView tvTitulo;
     private ImageView ivSena;
@@ -23,6 +23,7 @@ public class DetalleContenidoActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_detalle_contenido);
+        setupGlobalChatButton();
 
         inicializarVistas();
         recibirDatos();

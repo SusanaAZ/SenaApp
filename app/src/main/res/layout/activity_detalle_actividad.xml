@@ -10,6 +10,14 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
+        <ImageView
+            android:layout_width="67dp"
+            android:layout_height="67dp"
+            android:id="@+id/btnGlobalChat"
+            android:src="@drawable/logo_sena"
+
+            />
+
         <!-- Encabezado -->
         <RelativeLayout
             android:layout_width="match_parent"

@@ -16,11 +16,15 @@ import com.example.sena.api.ApiClient;
 import com.example.sena.api.AuthApi;
 import com.google.android.material.textfield.TextInputEditText;
 
+<<<<<<< HEAD
 import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
 public class Configuracion extends AppCompatActivity {
+=======
+public class Configuracion extends BaseActivity {
+>>>>>>> 495f3f61330dc4d3f3428bb3373c8aeebdb4c7e4
 
     private ImageView btnBack;
     private ImageView btnSettings;

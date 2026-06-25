@@ -20,7 +20,7 @@ import android.widget.VideoView;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
-public class CuestionarioDificil extends AppCompatActivity {
+public class CuestionarioDificil extends BaseActivity {
 
     private TextView tvPregunta;
     private TextView tvPuntos;

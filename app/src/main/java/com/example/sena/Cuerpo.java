@@ -17,7 +17,7 @@ import android.widget.VideoView;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
-public class Cuerpo extends AppCompatActivity {
+public class Cuerpo extends BaseActivity {
 
     private VideoView videoCuerpo;
     private ImageView imgCuerpo;
