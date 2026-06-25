@@ -21,6 +21,7 @@ public class HistorialActivity extends AppCompatActivity {
     private Button btnRegresarHistorial;
 
     private List<HistorialManager.HistorialItem> historial;
+    private HistorialAdapter adapter;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -57,24 +58,27 @@ public class HistorialActivity extends AppCompatActivity {
             tvTituloHistorial.setText("Historial");
         }
 
-        if (historial == null || historial.isEmpty()) {
-            Toast.makeText(this, "Aún no hay actividades registradas", Toast.LENGTH_SHORT).show();
-        }
-
         if (lvHistorial != null) {
-            lvHistorial.setAdapter(new HistorialAdapter());
-            lvHistorial.setOnItemClickListener((parent, view, position, id) -> {
-                if (historial == null || position < 0 || position >= historial.size()) return;
-
-                HistorialManager.HistorialItem item = historial.get(position);
-
-                Toast.makeText(
-                        this,
-                        item.getTitulo() + "\n" + item.getDescripcion(),
-                        Toast.LENGTH_LONG
-                ).show();
-            });
+            if (adapter == null) {
+                adapter = new HistorialAdapter();
+                lvHistorial.setAdapter(adapter);
+                lvHistorial.setOnItemClickListener((parent, view, position, id) -> mostrarDetalle(position));
+            } else {
+                adapter.notifyDataSetChanged();
+            }
         }
+    }
+
+    private void mostrarDetalle(int position) {
+        if (historial == null || position < 0 || position >= historial.size()) return;
+
+        HistorialManager.HistorialItem item = historial.get(position);
+
+        Toast.makeText(
+                this,
+                item.getTitulo() + "\n" + item.getDescripcion(),
+                Toast.LENGTH_LONG
+        ).show();
     }
 
     private class HistorialAdapter extends BaseAdapter {
@@ -142,7 +146,7 @@ public class HistorialActivity extends AppCompatActivity {
             if (tipo.contains("quiz") || tipo.contains("cuestionario")) return "?";
             if (tipo.contains("juego")) return "★";
             if (tipo.contains("premium")) return "P";
-            if (tipo.contains("perfil")) return "👤";
+            if (tipo.contains("perfil")) return "Perfil";
 
             return "✓";
         }

@@ -1,6 +1,7 @@
 package com.example.sena;
 
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.widget.Button;
 import android.widget.TextView;
 
@@ -41,19 +42,35 @@ public class DetalleActividadActivity extends AppCompatActivity {
         String descripcion = getIntent().getStringExtra("DESCRIPCION");
         int puntos = getIntent().getIntExtra("PUNTOS", 0);
 
-        if (titulo == null || titulo.trim().isEmpty()) titulo = "Actividad";
-        if (tipo == null || tipo.trim().isEmpty()) tipo = "Historial";
-        if (fecha == null || fecha.trim().isEmpty()) fecha = "Sin fecha";
-        if (descripcion == null || descripcion.trim().isEmpty()) descripcion = "Actividad registrada en SENA.";
+        if (TextUtils.isEmpty(titulo)) titulo = "Actividad";
+        if (TextUtils.isEmpty(tipo)) tipo = "Historial";
+        if (TextUtils.isEmpty(fecha)) fecha = "Sin fecha";
+        if (TextUtils.isEmpty(descripcion)) descripcion = "Actividad registrada en SENA.";
 
-        tvTituloDetalleActividad.setText(titulo);
-        tvTipoDetalleActividad.setText(tipo);
-        tvFechaDetalleActividad.setText(fecha);
-        tvDescripcionDetalleActividad.setText(descripcion);
-        tvPuntosDetalleActividad.setText("+" + puntos + " puntos");
+        if (tvTituloDetalleActividad != null) {
+            tvTituloDetalleActividad.setText(titulo);
+        }
+
+        if (tvTipoDetalleActividad != null) {
+            tvTipoDetalleActividad.setText(tipo);
+        }
+
+        if (tvFechaDetalleActividad != null) {
+            tvFechaDetalleActividad.setText(fecha);
+        }
+
+        if (tvDescripcionDetalleActividad != null) {
+            tvDescripcionDetalleActividad.setText(descripcion);
+        }
+
+        if (tvPuntosDetalleActividad != null) {
+            tvPuntosDetalleActividad.setText("+" + puntos + " puntos");
+        }
     }
 
     private void configurarEventos() {
-        btnRegresarDetalleActividad.setOnClickListener(v -> finish());
+        if (btnRegresarDetalleActividad != null) {
+            btnRegresarDetalleActividad.setOnClickListener(v -> finish());
+        }
     }
 }

@@ -19,6 +19,6 @@ public class Arreglo {
     }
 
     public ArrayList<String> regresa() {
-        return actividades;
+        return new ArrayList<>(actividades);
     }
 }

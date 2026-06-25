@@ -3,12 +3,21 @@ package com.example.sena;
 import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
+import android.util.Patterns;
 import android.widget.EditText;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.sena.api.ApiClient;
+import com.example.sena.api.AuthApi;
+import com.example.sena.dto.LoginResponse;
+import com.example.sena.dto.RegistroRequest;
 import com.google.android.material.button.MaterialButton;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 public class Registro extends AppCompatActivity {
 
@@ -19,10 +28,16 @@ public class Registro extends AppCompatActivity {
     private MaterialButton btnCrearCuenta;
     private MaterialButton btnRegresar;
 
+    private AuthApi authApi;
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_registro);
+
+        authApi = ApiClient.getRetrofit().create(AuthApi.class);
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarEventos();
@@ -39,7 +54,6 @@ public class Registro extends AppCompatActivity {
 
     private void configurarEventos() {
         btnCrearCuenta.setOnClickListener(v -> crearCuenta());
-
         btnRegresar.setOnClickListener(v -> regresarInicio());
     }
 
@@ -56,6 +70,13 @@ public class Registro extends AppCompatActivity {
             return;
         }
 
+        if (!Patterns.EMAIL_ADDRESS.matcher(correo).matches()) {
+            etCorreo.setError("Correo inválido");
+            etCorreo.requestFocus();
+            Toast.makeText(this, "Correo inválido.", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
         if (TextUtils.isEmpty(usuario)) {
             etUsuario.setError("Ingresa un usuario");
             etUsuario.requestFocus();
@@ -68,47 +89,72 @@ public class Registro extends AppCompatActivity {
             return;
         }
 
-        int resultado = Administracion.register(this, correo, usuario, pass);
-
-        switch (resultado) {
-            case 0:
-                Toast.makeText(this, "Cuenta creada. Bienvenido " + usuario, Toast.LENGTH_SHORT).show();
-                irAInicio();
-                break;
-
-            case 1:
-                Toast.makeText(this, "Completa todos los campos.", Toast.LENGTH_SHORT).show();
-                break;
-
-            case 2:
-                etUsuario.setError("Ese usuario ya existe");
-                etUsuario.requestFocus();
-                Toast.makeText(this, "Ese usuario ya existe.", Toast.LENGTH_SHORT).show();
-                break;
-
-            case 3:
-                etCorreo.setError("Correo inválido");
-                etCorreo.requestFocus();
-                Toast.makeText(this, "Correo inválido.", Toast.LENGTH_SHORT).show();
-                break;
-
-            case 4:
-                etContrasenaReg.setError("Usa mínimo 6 caracteres");
-                etContrasenaReg.requestFocus();
-                Toast.makeText(this, "La contraseña debe tener mínimo 6 caracteres.", Toast.LENGTH_SHORT).show();
-                break;
-
-            default:
-                Toast.makeText(this, "No se pudo crear la cuenta.", Toast.LENGTH_SHORT).show();
-                break;
+        if (pass.length() < 6) {
+            etContrasenaReg.setError("Usa mínimo 6 caracteres");
+            etContrasenaReg.requestFocus();
+            Toast.makeText(this, "La contraseña debe tener mínimo 6 caracteres.", Toast.LENGTH_SHORT).show();
+            return;
         }
+
+        btnCrearCuenta.setEnabled(false);
+        btnCrearCuenta.setText("Creando...");
+
+        RegistroRequest request = new RegistroRequest(
+                usuario,
+                usuario,
+                correo,
+                pass
+        );
+
+        authApi.registrar(request).enqueue(new Callback<LoginResponse>() {
+            @Override
+            public void onResponse(Call<LoginResponse> call, Response<LoginResponse> response) {
+                btnCrearCuenta.setEnabled(true);
+                btnCrearCuenta.setText("Crear cuenta");
+
+                if (response.isSuccessful() && response.body() != null) {
+                    LoginResponse loginResponse = response.body();
+
+                    if (loginResponse.getUsuario() == null || loginResponse.getToken() == null) {
+                        Toast.makeText(Registro.this, "Respuesta inválida del servidor", Toast.LENGTH_SHORT).show();
+                        return;
+                    }
+
+                    sesionManager.guardarSesion(
+                            loginResponse.getToken(),
+                            loginResponse.getUsuario().getId(),
+                            loginResponse.getUsuario().getNombre(),
+                            loginResponse.getUsuario().getUsername(),
+                            loginResponse.getUsuario().getCorreo()
+                    );
+
+                    Toast.makeText(
+                            Registro.this,
+                            "Cuenta creada. Bienvenido " + loginResponse.getUsuario().getUsername(),
+                            Toast.LENGTH_SHORT
+                    ).show();
+
+                    irAInicio();
+                } else {
+                    Toast.makeText(Registro.this, "No se pudo crear la cuenta. Revisa si el usuario o correo ya existen.", Toast.LENGTH_SHORT).show();
+                }
+            }
+
+            @Override
+            public void onFailure(Call<LoginResponse> call, Throwable t) {
+                btnCrearCuenta.setEnabled(true);
+                btnCrearCuenta.setText("Crear cuenta");
+
+                Toast.makeText(
+                        Registro.this,
+                        "No se pudo conectar con el servidor",
+                        Toast.LENGTH_SHORT
+                ).show();
+            }
+        });
     }
 
     private void irAInicio() {
-        /*
-         * Administracion.register(...) ya deja al usuario logueado.
-         * Por eso entramos directo a Inicio limpiando la pila.
-         */
         Intent intent = new Intent(this, Inicio.class);
         intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
         startActivity(intent);
@@ -116,14 +162,9 @@ public class Registro extends AppCompatActivity {
     }
 
     private void regresarInicio() {
-        boolean abierto = abrirPrimeraPantallaDisponible(
-                "com.example.sena.MainActivity",
-                "com.example.sena.Bienvenida"
-        );
-
-        if (!abierto) {
-            finish();
-        }
+        Intent intent = new Intent(this, MainActivity.class);
+        startActivity(intent);
+        finish();
     }
 
     private boolean abrirPrimeraPantallaDisponible(String... nombresClases) {

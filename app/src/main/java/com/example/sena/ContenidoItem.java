@@ -1,5 +1,7 @@
 package com.example.sena;
 
+import android.text.TextUtils;
+
 public class ContenidoItem {
 
     private final String id;
@@ -31,18 +33,23 @@ public class ContenidoItem {
     }
 
     public boolean tieneImagen() {
-        return imageResName != null && !imageResName.trim().isEmpty();
+        return !TextUtils.isEmpty(imageResName);
     }
 
     private String limpiar(String valor) {
         if (valor == null) {
             return "";
         }
+
         return valor.trim();
     }
 
     @Override
     public String toString() {
+        if (TextUtils.isEmpty(titulo)) {
+            return "Contenido";
+        }
+
         return titulo;
     }
 }

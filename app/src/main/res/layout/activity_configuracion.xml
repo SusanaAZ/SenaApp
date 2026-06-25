@@ -300,6 +300,7 @@
 
             <!-- Contacto -->
             <LinearLayout
+                android:id="@+id/btnContacto"
                 android:layout_width="match_parent"
                 android:layout_height="86dp"
                 android:orientation="horizontal"

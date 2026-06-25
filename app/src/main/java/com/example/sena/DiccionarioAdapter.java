@@ -26,7 +26,9 @@ public class DiccionarioAdapter extends RecyclerView.Adapter<DiccionarioAdapter.
     @NonNull
     @Override
     public ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View view = LayoutInflater.from(context)
+        Context ctx = context != null ? context : parent.getContext();
+
+        View view = LayoutInflater.from(ctx)
                 .inflate(R.layout.item_diccionario, parent, false);
 
         return new ViewHolder(view);
@@ -42,15 +44,17 @@ public class DiccionarioAdapter extends RecyclerView.Adapter<DiccionarioAdapter.
             palabra = "Seña";
         }
 
-        holder.txtPalabra.setText(palabra);
+        if (holder.txtPalabra != null) {
+            holder.txtPalabra.setText(palabra);
+        }
 
         holder.itemView.setOnClickListener(v -> {
             if (senia == null) {
-                Toast.makeText(context, "No se pudo abrir esta seña", Toast.LENGTH_SHORT).show();
+                Toast.makeText(v.getContext(), "No se pudo abrir esta seña", Toast.LENGTH_SHORT).show();
                 return;
             }
 
-            SeniaDialog dialog = new SeniaDialog(context, senia);
+            SeniaDialog dialog = new SeniaDialog(v.getContext(), senia);
             dialog.show();
         });
     }

@@ -27,10 +27,14 @@ public class EditarPerfilActivity extends AppCompatActivity {
     private int avatarSeleccionado = 0;
     private String usuarioActual = "";
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_editar_perfil);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         cargarDatosActuales();
@@ -50,29 +54,31 @@ public class EditarPerfilActivity extends AppCompatActivity {
     }
 
     private void cargarDatosActuales() {
-        usuarioActual = AdminSesiones.getLoggedUser(this);
-
-        if (TextUtils.isEmpty(usuarioActual)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para editar tu perfil", Toast.LENGTH_SHORT).show();
             finish();
             return;
         }
 
-        String nombre = Administracion.getNombre(this, usuarioActual);
-        String correo = Administracion.getEmail(this, usuarioActual);
-        avatarSeleccionado = Administracion.getAvatar(this, usuarioActual);
+        usuarioActual = sesionManager.getUsername();
 
-        if (TextUtils.isEmpty(nombre)) nombre = usuarioActual;
+        if (TextUtils.isEmpty(usuarioActual)) {
+            usuarioActual = sesionManager.getCorreo();
+        }
+
+        String nombre = sesionManager.getNombre();
+        String correo = sesionManager.getCorreo();
+
+        if (TextUtils.isEmpty(nombre)) {
+            nombre = usuarioActual;
+        }
+
+        avatarSeleccionado = Administracion.getAvatar(this, usuarioActual);
 
         if (etNombreEditar != null) etNombreEditar.setText(nombre);
         if (etUsuarioEditar != null) etUsuarioEditar.setText(usuarioActual);
         if (etCorreoEditar != null) etCorreoEditar.setText(correo);
 
-        /*
-         * Por ahora no permitimos cambiar username porque mover llaves
-         * locales en SharedPreferences puede romper progreso.
-         * Con Spring Boot sí lo hacemos bien.
-         */
         if (etUsuarioEditar != null) {
             etUsuarioEditar.setEnabled(false);
         }

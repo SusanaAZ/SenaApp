@@ -18,17 +18,19 @@ public class ModuleProgressManager {
     private static String userPrefix(Context ctx) {
         if (ctx == null) return "guest_";
 
-        /*
-         * Usamos SessionManager porque tú ya lo tenías.
-         * Si SessionManager es wrapper de AdminSesiones, todo queda unificado.
-         */
-        String prefix = SessionManager.userPrefix(ctx);
+        SesionManager sesionManager = new SesionManager(ctx);
 
-        if (TextUtils.isEmpty(prefix)) {
-            return "guest_";
+        String username = sesionManager.getUsername();
+        if (!TextUtils.isEmpty(username)) {
+            return "user_" + username.trim().toLowerCase() + "_";
         }
 
-        return prefix;
+        String correo = sesionManager.getCorreo();
+        if (!TextUtils.isEmpty(correo)) {
+            return "user_" + correo.trim().toLowerCase() + "_";
+        }
+
+        return "guest_";
     }
 
     private static String pref(Context ctx, String key) {

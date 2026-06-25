@@ -191,15 +191,12 @@ public class CuestionarioFacil extends AppCompatActivity {
     }
 
     private void finalizarCuestionario() {
-        Administracion.sumarPuntosLogged(this, puntos);
-        Administracion.registrarLeccionCompletadaLogged(this);
-
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntos,
                 "Cuestionario",
                 "Cuestionario Fácil",
-                "Completaste el cuestionario fácil con " + puntos + " puntos.",
-                puntos
+                "Completaste el cuestionario fácil con " + puntos + " puntos."
         );
 
         new AlertDialog.Builder(this)

@@ -58,6 +58,39 @@ public class Administracion {
         return "user_" + normalizarUsuario(user) + "_fecha_ultima_practica";
     }
 
+    private static String obtenerUsuarioSesion(Context ctx) {
+        if (ctx == null) return "";
+
+        SesionManager sesionManager = new SesionManager(ctx);
+
+        String username = sesionManager.getUsername();
+        if (!TextUtils.isEmpty(username)) {
+            return normalizarUsuario(username);
+        }
+
+        String correo = sesionManager.getCorreo();
+        if (!TextUtils.isEmpty(correo)) {
+            return normalizarUsuario(correo);
+        }
+
+        String nombre = sesionManager.getNombre();
+        if (!TextUtils.isEmpty(nombre)) {
+            return normalizarUsuario(nombre);
+        }
+
+        return "";
+    }
+
+    private static String resolverUsuario(Context ctx, String user) {
+        user = normalizarUsuario(user);
+
+        if (!TextUtils.isEmpty(user)) {
+            return user;
+        }
+
+        return getLoggedUser(ctx);
+    }
+
     public static boolean userExists(Context ctx, String user) {
         if (ctx == null || TextUtils.isEmpty(user)) return false;
 
@@ -66,19 +99,17 @@ public class Administracion {
     }
 
     public static boolean emailValido(String email) {
-        return !TextUtils.isEmpty(email) && Patterns.EMAIL_ADDRESS.matcher(email.trim()).matches();
+        return !TextUtils.isEmpty(email)
+                && Patterns.EMAIL_ADDRESS.matcher(email.trim()).matches();
     }
 
     public static boolean passwordValida(String pass) {
         return !TextUtils.isEmpty(pass) && pass.trim().length() >= 6;
     }
 
-    /**
-     * Login:
-     * 0 = OK
-     * 1 = usuario no existe
-     * 2 = contraseña incorrecta
-     * 3 = campos vacíos
+    /*
+     * Legacy local.
+     * La app actual debe iniciar sesión con InicioSesion + backend.
      */
     public static int login(Context ctx, String user, String pass) {
         if (ctx == null) return 3;
@@ -101,17 +132,13 @@ public class Administracion {
             return 2;
         }
 
-        SessionManager.setLoggedUser(ctx, user);
+        AdminSesiones.setLoggedUser(ctx, user);
         return 0;
     }
 
-    /**
-     * Registro:
-     * 0 = OK
-     * 1 = campos vacíos
-     * 2 = usuario ya existe
-     * 3 = correo inválido
-     * 4 = contraseña débil
+    /*
+     * Legacy local.
+     * La app actual debe registrarse con Registro + backend.
      */
     public static int register(Context ctx, String email, String user, String pass) {
         if (ctx == null) return 1;
@@ -152,28 +179,35 @@ public class Administracion {
                 .putString(keyFechaUltimaPractica(user), "")
                 .apply();
 
-        SessionManager.setLoggedUser(ctx, user);
+        AdminSesiones.setLoggedUser(ctx, user);
         return 0;
     }
 
     public static void logout(Context ctx) {
-        if (ctx != null) {
-            SessionManager.logout(ctx);
-        }
+        if (ctx == null) return;
+
+        new SesionManager(ctx).cerrarSesion();
+        AdminSesiones.logout(ctx);
     }
 
     public static String getLoggedUser(Context ctx) {
-        if (ctx == null) return "";
-        return SessionManager.getLoggedUser(ctx);
+        return obtenerUsuarioSesion(ctx);
     }
 
     public static boolean isLoggedIn(Context ctx) {
         if (ctx == null) return false;
-        return !TextUtils.isEmpty(SessionManager.getLoggedUser(ctx));
+        return new SesionManager(ctx).haySesion();
     }
 
     public static String getEmail(Context ctx, String user) {
         if (ctx == null) return "";
+
+        SesionManager sesionManager = new SesionManager(ctx);
+
+        String correoSesion = sesionManager.getCorreo();
+        if (!TextUtils.isEmpty(correoSesion)) {
+            return correoSesion;
+        }
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getString(keyEmail(user), "");
@@ -182,6 +216,18 @@ public class Administracion {
     public static String getNombre(Context ctx, String user) {
         if (ctx == null) return "";
 
+        SesionManager sesionManager = new SesionManager(ctx);
+
+        String nombreSesion = sesionManager.getNombre();
+        if (!TextUtils.isEmpty(nombreSesion)) {
+            return nombreSesion;
+        }
+
+        String usernameSesion = sesionManager.getUsername();
+        if (!TextUtils.isEmpty(usernameSesion)) {
+            return usernameSesion;
+        }
+
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getString(keyNombre(user), normalizarUsuario(user));
     }
@@ -189,25 +235,26 @@ public class Administracion {
     public static int getAvatar(Context ctx, String user) {
         if (ctx == null) return 0;
 
+        user = resolverUsuario(ctx, user);
+
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getInt(keyAvatar(user), 0);
     }
 
     public static boolean isPremium(Context ctx, String user) {
         if (ctx == null) return false;
-
-        SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
-        return sp.getBoolean(keyPremium(user), false);
+        return PremiumManager.esPremium(ctx);
     }
 
     public static boolean isPremiumLogged(Context ctx) {
-        String user = getLoggedUser(ctx);
-        if (TextUtils.isEmpty(user)) return false;
-        return isPremium(ctx, user);
+        return PremiumManager.esPremium(ctx);
     }
 
     public static void activarPremium(Context ctx, String user) {
-        if (ctx == null || TextUtils.isEmpty(user)) return;
+        if (ctx == null) return;
+
+        user = resolverUsuario(ctx, user);
+        if (TextUtils.isEmpty(user)) return;
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         sp.edit()
@@ -216,7 +263,10 @@ public class Administracion {
     }
 
     public static void desactivarPremium(Context ctx, String user) {
-        if (ctx == null || TextUtils.isEmpty(user)) return;
+        if (ctx == null) return;
+
+        user = resolverUsuario(ctx, user);
+        if (TextUtils.isEmpty(user)) return;
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         sp.edit()
@@ -227,12 +277,16 @@ public class Administracion {
     public static int getPuntos(Context ctx, String user) {
         if (ctx == null) return 0;
 
+        user = resolverUsuario(ctx, user);
+
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getInt(keyPuntos(user), 0);
     }
 
     public static int getNivel(Context ctx, String user) {
         if (ctx == null) return 1;
+
+        user = resolverUsuario(ctx, user);
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getInt(keyNivel(user), 1);
@@ -241,12 +295,16 @@ public class Administracion {
     public static int getRacha(Context ctx, String user) {
         if (ctx == null) return 0;
 
+        user = resolverUsuario(ctx, user);
+
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getInt(keyRacha(user), 0);
     }
 
     public static int getLeccionesHoy(Context ctx, String user) {
         if (ctx == null) return 0;
+
+        user = resolverUsuario(ctx, user);
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getInt(keyLeccionesHoy(user), 0);
@@ -255,12 +313,17 @@ public class Administracion {
     public static int getLeccionesCompletadas(Context ctx, String user) {
         if (ctx == null) return 0;
 
+        user = resolverUsuario(ctx, user);
+
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getInt(keyLeccionesCompletadas(user), 0);
     }
 
     public static void sumarPuntos(Context ctx, String user, int puntosGanados) {
-        if (ctx == null || TextUtils.isEmpty(user) || puntosGanados <= 0) return;
+        if (ctx == null || puntosGanados <= 0) return;
+
+        user = resolverUsuario(ctx, user);
+        if (TextUtils.isEmpty(user)) return;
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
 
@@ -276,6 +339,7 @@ public class Administracion {
 
     public static void sumarPuntosLogged(Context ctx, int puntosGanados) {
         String user = getLoggedUser(ctx);
+
         if (!TextUtils.isEmpty(user)) {
             sumarPuntos(ctx, user, puntosGanados);
         }
@@ -308,7 +372,10 @@ public class Administracion {
     }
 
     public static void registrarLeccionCompletada(Context ctx, String user) {
-        if (ctx == null || TextUtils.isEmpty(user)) return;
+        if (ctx == null) return;
+
+        user = resolverUsuario(ctx, user);
+        if (TextUtils.isEmpty(user)) return;
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
 
@@ -319,19 +386,21 @@ public class Administracion {
                 .putInt(keyLeccionesCompletadas(user), lecciones + 1)
                 .putInt(keyLeccionesHoy(user), leccionesHoy + 1)
                 .apply();
-
-        sumarPuntos(ctx, user, 10);
     }
 
     public static void registrarLeccionCompletadaLogged(Context ctx) {
         String user = getLoggedUser(ctx);
+
         if (!TextUtils.isEmpty(user)) {
             registrarLeccionCompletada(ctx, user);
         }
     }
 
     public static void actualizarRacha(Context ctx, String user, int nuevaRacha) {
-        if (ctx == null || TextUtils.isEmpty(user)) return;
+        if (ctx == null) return;
+
+        user = resolverUsuario(ctx, user);
+        if (TextUtils.isEmpty(user)) return;
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         sp.edit()
@@ -339,16 +408,14 @@ public class Administracion {
                 .apply();
     }
 
-    /**
-     * Actualizar perfil:
-     * 0 = OK
-     * 1 = campos vacíos
-     * 2 = correo inválido
+    /*
+     * Perfil local de respaldo.
+     * Si conectas editar perfil al backend, este método puede quedar solo para avatar local.
      */
     public static int actualizarPerfil(Context ctx, String userActual, String nombre, String correo, int avatar) {
         if (ctx == null) return 1;
 
-        userActual = normalizarUsuario(userActual);
+        userActual = resolverUsuario(ctx, userActual);
 
         if (TextUtils.isEmpty(userActual) || TextUtils.isEmpty(nombre) || TextUtils.isEmpty(correo)) {
             return 1;
@@ -371,21 +438,18 @@ public class Administracion {
         return 0;
     }
 
-    /**
-     * Cambiar contraseña:
-     * 0 = OK
-     * 1 = campos vacíos
-     * 2 = contraseña actual incorrecta
-     * 3 = nueva contraseña débil
-     * 4 = confirmación no coincide
+    /*
+     * Legacy local. La pantalla actual de cambio de contraseña ya debe usar backend.
      */
     public static int cambiarPassword(Context ctx, String user, String actual, String nueva, String confirmar) {
         if (ctx == null) return 1;
 
-        user = normalizarUsuario(user);
+        user = resolverUsuario(ctx, user);
 
-        if (TextUtils.isEmpty(user) || TextUtils.isEmpty(actual)
-                || TextUtils.isEmpty(nueva) || TextUtils.isEmpty(confirmar)) {
+        if (TextUtils.isEmpty(user)
+                || TextUtils.isEmpty(actual)
+                || TextUtils.isEmpty(nueva)
+                || TextUtils.isEmpty(confirmar)) {
             return 1;
         }
 
@@ -412,9 +476,10 @@ public class Administracion {
     }
 
     public static void eliminarCuenta(Context ctx, String user) {
-        if (ctx == null || TextUtils.isEmpty(user)) return;
+        if (ctx == null) return;
 
-        user = normalizarUsuario(user);
+        user = resolverUsuario(ctx, user);
+        if (TextUtils.isEmpty(user)) return;
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
 
@@ -432,9 +497,10 @@ public class Administracion {
                 .remove(keyFechaUltimaPractica(user))
                 .apply();
 
-        String logged = SessionManager.getLoggedUser(ctx);
+        String logged = getLoggedUser(ctx);
+
         if (user.equals(normalizarUsuario(logged))) {
-            SessionManager.logout(ctx);
+            logout(ctx);
         }
     }
 }

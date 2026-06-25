@@ -2,7 +2,6 @@ package com.example.sena;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.text.TextUtils;
 import android.view.View;
 import android.widget.Button;
 import android.widget.ImageView;
@@ -12,6 +11,14 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.sena.api.ApiClient;
+import com.example.sena.api.ProgresoApi;
+import com.example.sena.dto.ProgresoResponse;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 public class Progreso extends AppCompatActivity {
 
@@ -41,20 +48,26 @@ public class Progreso extends AppCompatActivity {
     private LinearLayout navProgreso;
     private LinearLayout navPerfil;
 
+    private SesionManager sesionManager;
+    private ProgresoApi progresoApi;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_progreso);
 
+        sesionManager = new SesionManager(this);
+        progresoApi = ApiClient.getRetrofit().create(ProgresoApi.class);
+
         inicializarVistas();
         configurarEventos();
-        pintarProgreso();
+        cargarProgreso();
     }
 
     @Override
     protected void onResume() {
         super.onResume();
-        pintarProgreso();
+        cargarProgreso();
     }
 
     private void inicializarVistas() {
@@ -109,26 +122,42 @@ public class Progreso extends AppCompatActivity {
         }
     }
 
-    private void pintarProgreso() {
-        String user = AdminSesiones.getLoggedUser(this);
-
-        if (TextUtils.isEmpty(user)) {
+    private void cargarProgreso() {
+        if (!sesionManager.haySesion()) {
             pintarInvitado();
             return;
         }
 
-        int puntos = Administracion.getPuntos(this, user);
-        int nivel = Administracion.getNivel(this, user);
-        int racha = Administracion.getRacha(this, user);
-        int leccionesHoy = Administracion.getLeccionesHoy(this, user);
-        int leccionesCompletadas = Administracion.getLeccionesCompletadas(this, user);
-        boolean premium = PremiumManager.esPremium(this);
-
-        int puntosSiguiente = Administracion.puntosParaSiguienteNivel(nivel);
-
         if (tvTituloProgreso != null) {
             tvTituloProgreso.setText("Progreso");
         }
+
+        progresoApi.obtenerMiProgreso(sesionManager.getBearerToken()).enqueue(new Callback<ProgresoResponse>() {
+            @Override
+            public void onResponse(Call<ProgresoResponse> call, Response<ProgresoResponse> response) {
+                if (response.isSuccessful() && response.body() != null) {
+                    pintarProgreso(response.body());
+                } else {
+                    Toast.makeText(Progreso.this, "No se pudo cargar el progreso", Toast.LENGTH_SHORT).show();
+                }
+            }
+
+            @Override
+            public void onFailure(Call<ProgresoResponse> call, Throwable t) {
+                Toast.makeText(Progreso.this, "No se pudo conectar con el servidor", Toast.LENGTH_SHORT).show();
+            }
+        });
+    }
+
+    private void pintarProgreso(ProgresoResponse progreso) {
+        int puntos = valorSeguro(progreso.getPuntos());
+        int nivel = valorSeguro(progreso.getNivel());
+        int racha = valorSeguro(progreso.getRacha());
+        int leccionesHoy = valorSeguro(progreso.getLeccionesHoy());
+        int leccionesCompletadas = valorSeguro(progreso.getLeccionesCompletadas());
+
+        int puntosSiguiente = puntosParaSiguienteNivel(nivel);
+        int puntosEnNivel = puntos % 100;
 
         if (tvTituloNivel != null) {
             tvTituloNivel.setText("NIVEL " + nivel);
@@ -140,11 +169,11 @@ public class Progreso extends AppCompatActivity {
 
         if (progressNivel != null) {
             progressNivel.setMax(puntosSiguiente);
-            progressNivel.setProgress(Math.min(puntos, puntosSiguiente));
+            progressNivel.setProgress(Math.min(puntosEnNivel, puntosSiguiente));
         }
 
         if (tvProgresoNivel != null) {
-            tvProgresoNivel.setText(Math.min(puntos, puntosSiguiente) + "/" + puntosSiguiente);
+            tvProgresoNivel.setText(Math.min(puntosEnNivel, puntosSiguiente) + "/" + puntosSiguiente);
         }
 
         if (tvTituloRacha != null) {
@@ -164,7 +193,7 @@ public class Progreso extends AppCompatActivity {
         }
 
         if (tvLogrosTitulo != null) {
-            tvLogrosTitulo.setText(premium ? "LOGROS PREMIUM" : "LOGROS");
+            tvLogrosTitulo.setText("LOGROS");
         }
     }
 
@@ -201,6 +230,18 @@ public class Progreso extends AppCompatActivity {
         if (tvSubLecciones != null) {
             tvSubLecciones.setText("0 completadas");
         }
+
+        if (tvLogrosTitulo != null) {
+            tvLogrosTitulo.setText("LOGROS");
+        }
+    }
+
+    private int valorSeguro(Integer valor) {
+        return valor == null ? 0 : valor;
+    }
+
+    private int puntosParaSiguienteNivel(int nivel) {
+        return 100;
     }
 
     private void abrirActividad(Class<?> clase) {

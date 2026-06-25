@@ -29,8 +29,10 @@ drawable bg_badge_purple
 drawable bg_badge_yellow
 drawable bg_bottom_nav_avanzado
 drawable bg_bottom_nav_menu
+drawable bg_btn_primary_sena
 drawable bg_btn_regresar_avanzado
 drawable bg_btn_regresar_menu
+drawable bg_btn_secondary_sena
 drawable bg_card_avanzado_intro
 drawable bg_card_blue
 drawable bg_card_coral
@@ -38,6 +40,7 @@ drawable bg_card_green
 drawable bg_card_memorama
 drawable bg_card_memorama_correct
 drawable bg_card_memorama_selected
+drawable bg_card_payment
 drawable bg_card_purple
 drawable bg_card_sena
 drawable bg_card_yellow
@@ -55,6 +58,7 @@ drawable bg_chip_header_quiz
 drawable bg_chip_learning
 drawable bg_chip_learning_abecedario
 drawable bg_chip_learning_menu
+drawable bg_chip_mint
 drawable bg_chip_progress
 drawable bg_chip_sena
 drawable bg_exit_button
@@ -87,6 +91,8 @@ drawable bg_option_blue
 drawable bg_option_coral
 drawable bg_option_purple
 drawable bg_pair_card
+drawable bg_panel_mint
+drawable bg_panel_white
 drawable bg_progress_bar
 drawable bg_progress_card
 drawable bg_question_card
@@ -200,6 +206,7 @@ id btnCerrarSesion
 id btnConfirmarAccion
 id btnConfirmarEliminarCuenta
 id btnConfirmarPago
+id btnContacto
 id btnContinuarNivel
 id btnCorreoContacto
 id btnCrearCuenta
@@ -636,6 +643,7 @@ layout item_resumen_progreso
 layout layout_estado_vacio
 layout x
 mipmap ic_launcher
+mipmap ic_launcher_foreground
 mipmap ic_launcher_round
 navigation navegador
 raw arroz

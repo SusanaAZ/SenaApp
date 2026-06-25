@@ -21,10 +21,42 @@ public class PremiumManager {
         return "premium_fecha_" + normalizarUsuario(user);
     }
 
+    private static String obtenerUsuarioActual(Context context) {
+        if (context == null) return "";
+
+        SesionManager sesionManager = new SesionManager(context);
+
+        String username = sesionManager.getUsername();
+
+        if (!TextUtils.isEmpty(username)) {
+            return username;
+        }
+
+        String correo = sesionManager.getCorreo();
+
+        if (!TextUtils.isEmpty(correo)) {
+            return correo;
+        }
+
+        String nombre = sesionManager.getNombre();
+
+        if (!TextUtils.isEmpty(nombre)) {
+            return nombre;
+        }
+
+        return "";
+    }
+
     public static boolean esPremium(Context context) {
         if (context == null) return false;
 
-        String user = AdminSesiones.getLoggedUser(context);
+        SesionManager sesionManager = new SesionManager(context);
+
+        if (!sesionManager.haySesion()) {
+            return false;
+        }
+
+        String user = obtenerUsuarioActual(context);
 
         if (TextUtils.isEmpty(user)) {
             return false;
@@ -37,7 +69,13 @@ public class PremiumManager {
     public static void activarPremium(Context context) {
         if (context == null) return;
 
-        String user = AdminSesiones.getLoggedUser(context);
+        SesionManager sesionManager = new SesionManager(context);
+
+        if (!sesionManager.haySesion()) {
+            return;
+        }
+
+        String user = obtenerUsuarioActual(context);
 
         if (TextUtils.isEmpty(user)) {
             return;
@@ -49,12 +87,6 @@ public class PremiumManager {
                 .putBoolean(keyPremium(user), true)
                 .putLong(keyFechaPremium(user), System.currentTimeMillis())
                 .apply();
-
-        /*
-         * También sincronizamos con Administracion porque ahí ya estamos
-         * guardando datos generales del usuario.
-         */
-        Administracion.activarPremium(context, user);
 
         HistorialManager.registrarActividad(
                 context,
@@ -68,7 +100,7 @@ public class PremiumManager {
     public static void desactivarPremium(Context context) {
         if (context == null) return;
 
-        String user = AdminSesiones.getLoggedUser(context);
+        String user = obtenerUsuarioActual(context);
 
         if (TextUtils.isEmpty(user)) {
             return;
@@ -80,14 +112,12 @@ public class PremiumManager {
                 .putBoolean(keyPremium(user), false)
                 .remove(keyFechaPremium(user))
                 .apply();
-
-        Administracion.desactivarPremium(context, user);
     }
 
     public static long getFechaActivacionPremium(Context context) {
         if (context == null) return 0L;
 
-        String user = AdminSesiones.getLoggedUser(context);
+        String user = obtenerUsuarioActual(context);
 
         if (TextUtils.isEmpty(user)) {
             return 0L;

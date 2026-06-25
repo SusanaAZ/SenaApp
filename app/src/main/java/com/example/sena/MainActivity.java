@@ -14,15 +14,19 @@ public class MainActivity extends AppCompatActivity {
     private MaterialButton btnIniciar;
     private MaterialButton btnRegistrarse;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        sesionManager = new SesionManager(this);
+
         /*
-         * Si ya hay sesión iniciada, mandamos directo al Inicio.
-         * Así el usuario no tiene que iniciar sesión cada vez que abre la app.
+         * Ahora la sesión válida es la del token de Spring Boot.
+         * Ya no usamos AdminSesiones aquí.
          */
-        if (AdminSesiones.isLoggedIn(this)) {
+        if (sesionManager.haySesion()) {
             irAInicio();
             return;
         }

@@ -1,17 +1,22 @@
 package com.example.sena;
 
-import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.util.Patterns;
 import android.widget.Button;
 import android.widget.Toast;
 
-import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.sena.api.ApiClient;
+import com.example.sena.api.ContactoApi;
+import com.example.sena.dto.ContactoRequest;
+import com.example.sena.dto.MensajeResponse;
 import com.google.android.material.textfield.TextInputEditText;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 public class ContactoActivity extends AppCompatActivity {
 
@@ -22,13 +27,16 @@ public class ContactoActivity extends AppCompatActivity {
     private Button btnEnviarMensaje;
     private Button btnRegresarContacto;
 
-    private android.view.View btnCorreoContacto;
-    private android.view.View btnWhatsAppContacto;
+    private SesionManager sesionManager;
+    private ContactoApi contactoApi;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_contacto);
+
+        sesionManager = new SesionManager(this);
+        contactoApi = ApiClient.getRetrofit().create(ContactoApi.class);
 
         inicializarVistas();
         precargarDatosUsuario();
@@ -42,25 +50,24 @@ public class ContactoActivity extends AppCompatActivity {
 
         btnEnviarMensaje = findViewById(R.id.btnEnviarMensaje);
         btnRegresarContacto = findViewById(R.id.btnRegresarContacto);
-
-        btnCorreoContacto = findViewById(R.id.btnCorreoContacto);
-        btnWhatsAppContacto = findViewById(R.id.btnWhatsAppContacto);
     }
 
     private void precargarDatosUsuario() {
-        String user = AdminSesiones.getLoggedUser(this);
+        if (!sesionManager.haySesion()) return;
 
-        if (!TextUtils.isEmpty(user)) {
-            String nombre = Administracion.getNombre(this, user);
-            String correo = Administracion.getEmail(this, user);
+        String nombre = sesionManager.getNombre();
+        String correo = sesionManager.getCorreo();
 
-            if (!TextUtils.isEmpty(nombre) && etNombreContacto != null) {
-                etNombreContacto.setText(nombre);
-            }
+        if (TextUtils.isEmpty(nombre)) {
+            nombre = sesionManager.getUsername();
+        }
 
-            if (!TextUtils.isEmpty(correo) && etCorreoContacto != null) {
-                etCorreoContacto.setText(correo);
-            }
+        if (!TextUtils.isEmpty(nombre) && etNombreContacto != null) {
+            etNombreContacto.setText(nombre);
+        }
+
+        if (!TextUtils.isEmpty(correo) && etCorreoContacto != null) {
+            etCorreoContacto.setText(correo);
         }
     }
 
@@ -71,14 +78,6 @@ public class ContactoActivity extends AppCompatActivity {
 
         if (btnRegresarContacto != null) {
             btnRegresarContacto.setOnClickListener(v -> finish());
-        }
-
-        if (btnCorreoContacto != null) {
-            btnCorreoContacto.setOnClickListener(v -> abrirCorreoDirecto());
-        }
-
-        if (btnWhatsAppContacto != null) {
-            btnWhatsAppContacto.setOnClickListener(v -> abrirWhatsApp());
         }
     }
 
@@ -113,60 +112,46 @@ public class ContactoActivity extends AppCompatActivity {
             return;
         }
 
-        new AlertDialog.Builder(this)
-                .setTitle("Mensaje preparado")
-                .setMessage("Tu mensaje está listo para enviarse.\n\nPuedes enviarlo por correo desde tu aplicación de email.")
-                .setPositiveButton("Enviar por correo", (dialog, which) -> abrirCorreo(nombre, correo, mensaje))
-                .setNegativeButton("Cancelar", null)
-                .show();
-    }
+        btnEnviarMensaje.setEnabled(false);
+        btnEnviarMensaje.setText("Enviando...");
 
-    private void abrirCorreoDirecto() {
-        String user = AdminSesiones.getLoggedUser(this);
-        String nombre = TextUtils.isEmpty(user) ? "" : Administracion.getNombre(this, user);
-        String correo = TextUtils.isEmpty(user) ? "" : Administracion.getEmail(this, user);
+        ContactoRequest request = new ContactoRequest(nombre, correo, mensaje);
 
-        abrirCorreo(
-                TextUtils.isEmpty(nombre) ? "Usuario SENA" : nombre,
-                correo,
-                "Hola, necesito ayuda con la aplicación SENA."
-        );
-    }
+        contactoApi.enviarMensaje(request).enqueue(new Callback<MensajeResponse>() {
+            @Override
+            public void onResponse(Call<MensajeResponse> call, Response<MensajeResponse> response) {
+                btnEnviarMensaje.setEnabled(true);
+                btnEnviarMensaje.setText("Enviar mensaje");
 
-    private void abrirCorreo(String nombre, String correoUsuario, String mensaje) {
-        Intent intent = new Intent(Intent.ACTION_SENDTO);
-        intent.setData(Uri.parse("mailto:sena.soporte@example.com"));
-        intent.putExtra(Intent.EXTRA_SUBJECT, "Soporte SENA");
-        intent.putExtra(
-                Intent.EXTRA_TEXT,
-                "Nombre: " + nombre +
-                        "\nCorreo: " + correoUsuario +
-                        "\n\nMensaje:\n" + mensaje
-        );
+                if (response.isSuccessful() && response.body() != null) {
+                    Toast.makeText(
+                            ContactoActivity.this,
+                            response.body().getMensaje(),
+                            Toast.LENGTH_LONG
+                    ).show();
 
-        try {
-            startActivity(Intent.createChooser(intent, "Enviar correo"));
-        } catch (Exception e) {
-            Toast.makeText(this, "No se encontró una app de correo", Toast.LENGTH_SHORT).show();
-        }
-    }
+                    etMensajeContacto.setText("");
+                } else {
+                    Toast.makeText(
+                            ContactoActivity.this,
+                            "No se pudo enviar el mensaje",
+                            Toast.LENGTH_SHORT
+                    ).show();
+                }
+            }
 
-    private void abrirWhatsApp() {
-        /*
-         * Cambia este número cuando tengas uno real.
-         * Formato recomendado: país + número, sin + ni espacios.
-         */
-        String numero = "5210000000000";
-        String mensaje = "Hola, necesito ayuda con la aplicación SENA.";
+            @Override
+            public void onFailure(Call<MensajeResponse> call, Throwable t) {
+                btnEnviarMensaje.setEnabled(true);
+                btnEnviarMensaje.setText("Enviar mensaje");
 
-        Intent intent = new Intent(Intent.ACTION_VIEW);
-        intent.setData(Uri.parse("https://wa.me/" + numero + "?text=" + Uri.encode(mensaje)));
-
-        try {
-            startActivity(intent);
-        } catch (Exception e) {
-            Toast.makeText(this, "No se pudo abrir WhatsApp", Toast.LENGTH_SHORT).show();
-        }
+                Toast.makeText(
+                        ContactoActivity.this,
+                        "No se pudo conectar con el servidor",
+                        Toast.LENGTH_SHORT
+                ).show();
+            }
+        });
     }
 
     private String obtenerTexto(TextInputEditText editText) {

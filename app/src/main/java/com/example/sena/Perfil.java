@@ -8,10 +8,17 @@ import android.view.View;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import android.widget.Button;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.sena.api.ApiClient;
+import com.example.sena.api.ProgresoApi;
+import com.example.sena.dto.ProgresoResponse;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 public class Perfil extends AppCompatActivity {
 
@@ -31,20 +38,28 @@ public class Perfil extends AppCompatActivity {
     private LinearLayout navProgreso;
     private LinearLayout navPerfil;
 
+    private SesionManager sesionManager;
+    private ProgresoApi progresoApi;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_perfil);
 
+        sesionManager = new SesionManager(this);
+        progresoApi = ApiClient.getRetrofit().create(ProgresoApi.class);
+
         inicializarVistas();
-        pintarPerfil();
+        pintarPerfilBase();
+        cargarProgreso();
         configurarEventos();
     }
 
     @Override
     protected void onResume() {
         super.onResume();
-        pintarPerfil();
+        pintarPerfilBase();
+        cargarProgreso();
     }
 
     private void inicializarVistas() {
@@ -65,34 +80,22 @@ public class Perfil extends AppCompatActivity {
         navPerfil = findViewByIdSeguro(R.id.navPerfil);
     }
 
-    private void pintarPerfil() {
-        String user = AdminSesiones.getLoggedUser(this);
-
-        if (TextUtils.isEmpty(user)) {
-            if (tvNombre != null) {
-                tvNombre.setText("Invitado");
-            }
-
-            if (tvNivel != null) {
-                tvNivel.setText("Sin sesión");
-            }
-
-            if (imgAvatar != null) {
-                imgAvatar.setImageResource(R.drawable.ic_perfil);
-            }
-
+    private void pintarPerfilBase() {
+        if (!sesionManager.haySesion()) {
+            if (tvNombre != null) tvNombre.setText("Invitado");
+            if (tvNivel != null) tvNivel.setText("Sin sesión");
+            if (imgAvatar != null) imgAvatar.setImageResource(R.drawable.ic_perfil);
             return;
         }
 
-        String nombre = Administracion.getNombre(this, user);
-        String correo = Administracion.getEmail(this, user);
-        int nivel = Administracion.getNivel(this, user);
-        int puntos = Administracion.getPuntos(this, user);
-        boolean premium = PremiumManager.esPremium(this);
-        int avatar = Administracion.getAvatar(this, user);
+        String nombre = sesionManager.getNombre();
 
         if (TextUtils.isEmpty(nombre)) {
-            nombre = user;
+            nombre = sesionManager.getUsername();
+        }
+
+        if (TextUtils.isEmpty(nombre)) {
+            nombre = "Usuario SENA";
         }
 
         if (tvNombre != null) {
@@ -100,13 +103,56 @@ public class Perfil extends AppCompatActivity {
         }
 
         if (tvNivel != null) {
-            String estado = premium ? "Premium" : "Gratis";
-            tvNivel.setText("Nivel " + nivel + " · " + puntos + " XP · " + estado);
+            tvNivel.setText("Cargando progreso...");
         }
 
         if (imgAvatar != null) {
-            imgAvatar.setImageResource(obtenerAvatarDrawable(avatar));
+            imgAvatar.setImageResource(R.drawable.ic_perfil);
         }
+    }
+
+    private void cargarProgreso() {
+        if (!sesionManager.haySesion()) {
+            return;
+        }
+
+        String token = sesionManager.getBearerToken();
+
+        if (TextUtils.isEmpty(token)) {
+            if (tvNivel != null) tvNivel.setText("Sesión no válida");
+            return;
+        }
+
+        progresoApi.obtenerMiProgreso(token).enqueue(new Callback<ProgresoResponse>() {
+            @Override
+            public void onResponse(Call<ProgresoResponse> call, Response<ProgresoResponse> response) {
+                if (response.isSuccessful() && response.body() != null) {
+                    ProgresoResponse progreso = response.body();
+
+                    int nivel = valorSeguro(progreso.getNivel());
+                    int puntos = valorSeguro(progreso.getPuntos());
+
+                    if (tvNivel != null) {
+                        tvNivel.setText("Nivel " + nivel + " · " + puntos + " XP");
+                    }
+                } else {
+                    if (tvNivel != null) {
+                        tvNivel.setText("Progreso no disponible");
+                    }
+                }
+            }
+
+            @Override
+            public void onFailure(Call<ProgresoResponse> call, Throwable t) {
+                if (tvNivel != null) {
+                    tvNivel.setText("Sin conexión al progreso");
+                }
+            }
+        });
+    }
+
+    private int valorSeguro(Integer valor) {
+        return valor == null ? 0 : valor;
     }
 
     private void configurarEventos() {
@@ -146,31 +192,6 @@ public class Perfil extends AppCompatActivity {
             navPerfil.setOnClickListener(v ->
                     Toast.makeText(this, "Ya estás en Perfil", Toast.LENGTH_SHORT).show()
             );
-        }
-    }
-
-    private int obtenerAvatarDrawable(int avatar) {
-        switch (avatar) {
-            case 1:
-                return R.drawable.ic_perfil;
-
-            case 2:
-                return R.drawable.perfil;
-
-            case 3:
-                return R.drawable.ic_perfil;
-
-            case 4:
-                return R.drawable.perfil;
-
-            case 5:
-                return R.drawable.ic_perfil;
-
-            case 6:
-                return R.drawable.perfil;
-
-            default:
-                return R.drawable.ic_perfil;
         }
     }
 

@@ -1,5 +1,7 @@
 package com.example.sena;
 
+import android.text.TextUtils;
+
 public class Senia {
 
     private final String palabra;
@@ -32,6 +34,10 @@ public class Senia {
         return imagenResId != 0;
     }
 
+    public boolean tieneDescripcion() {
+        return !TextUtils.isEmpty(descripcion);
+    }
+
     private String limpiar(String valor) {
         if (valor == null) {
             return "";
@@ -42,6 +48,10 @@ public class Senia {
 
     @Override
     public String toString() {
+        if (TextUtils.isEmpty(palabra)) {
+            return "Seña";
+        }
+
         return palabra;
     }
 }

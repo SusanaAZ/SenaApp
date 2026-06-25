@@ -3,393 +3,267 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:fillViewport="true"
-    android:background="@drawable/bg_screen_avanzado">
+    android:background="#F3FAF8"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:padding="20dp">
 
-        <!-- Encabezado -->
-        <RelativeLayout
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_chip_mint"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:text="Pago seguro"
+            android:textColor="#047857"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
             android:layout_width="match_parent"
-            android:layout_height="230dp"
-            android:background="@drawable/bg_header_avanzado"
-            android:elevation="10dp"
-            android:paddingStart="22dp"
-            android:paddingEnd="22dp"
-            android:paddingTop="22dp">
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Activar SENA Premium"
+            android:textColor="#102033"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Completa los datos de tu tarjeta para desbloquear el contenido premium."
+            android:textColor="#5B6B84"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_card_payment"
+            android:orientation="vertical"
+            android:padding="18dp">
 
             <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="30dp"
-                android:layout_alignParentStart="true"
-                android:background="@drawable/bg_chip_header_avanzado"
-                android:gravity="center"
-                android:paddingStart="14dp"
-                android:paddingEnd="14dp"
-                android:text="SENA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SENA PREMIUM"
                 android:textColor="@android:color/white"
-                android:textSize="12sp"
+                android:textSize="13sp"
                 android:textStyle="bold" />
 
             <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="30dp"
-                android:layout_alignParentEnd="true"
-                android:background="@drawable/bg_chip_header_avanzado"
-                android:gravity="center"
-                android:paddingStart="14dp"
-                android:paddingEnd="14dp"
-                android:text="Premium"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:text="••••  ••••  ••••  1234"
                 android:textColor="@android:color/white"
-                android:textSize="12sp"
+                android:textSize="22sp"
                 android:textStyle="bold" />
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_centerInParent="true"
-                android:orientation="vertical"
-                android:gravity="center">
+                android:orientation="horizontal">
 
                 <TextView
-                    android:layout_width="92dp"
-                    android:layout_height="92dp"
-                    android:background="@drawable/bg_nav_selected_avanzado"
-                    android:gravity="center"
-                    android:text="$"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Tarjeta verificada"
+                    android:textColor="#CCFBF1"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$49 MXN"
                     android:textColor="@android:color/white"
-                    android:textSize="46sp"
+                    android:textSize="16sp"
                     android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Activar Premium"
-                    android:textColor="@android:color/white"
-                    android:textSize="32sp"
-                    android:textStyle="bold"
-                    android:gravity="center"
-                    android:layout_marginTop="16dp" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Completa tu método de pago para activar Premium"
-                    android:textColor="#E0F2FE"
-                    android:textSize="15sp"
-                    android:gravity="center"
-                    android:layout_marginTop="4dp" />
-
             </LinearLayout>
+        </LinearLayout>
 
-        </RelativeLayout>
-
-        <!-- Contenido -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_panel_white"
             android:orientation="vertical"
-            android:paddingStart="22dp"
-            android:paddingEnd="22dp"
-            android:paddingTop="22dp"
-            android:paddingBottom="30dp">
+            android:padding="18dp">
 
-            <!-- Aviso importante -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:background="@drawable/bg_topic_card_yellow"
-                android:elevation="5dp"
-                android:padding="18dp"
-                android:layout_marginBottom="18dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="28dp"
-                    android:background="@drawable/bg_chip_avanzado"
-                    android:gravity="center"
-                    android:paddingStart="12dp"
-                    android:paddingEnd="12dp"
-                    android:text="Importante"
-                    android:textColor="#0F766E"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Método de pago"
-                    android:textColor="#92400E"
-                    android:textSize="22sp"
-                    android:textStyle="bold"
-                    android:layout_marginTop="12dp" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Para esta versión de prueba, utiliza datos de tarjeta de prueba."
-                    android:textColor="#64748B"
-                    android:textSize="14sp"
-                    android:lineSpacingExtra="2dp"
-                    android:layout_marginTop="5dp" />
-
-            </LinearLayout>
-
-            <!-- Tarjeta de pago -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:background="@drawable/bg_card_avanzado_intro"
-                android:elevation="6dp"
-                android:padding="20dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="28dp"
-                    android:background="@drawable/bg_chip_avanzado"
-                    android:gravity="center"
-                    android:paddingStart="12dp"
-                    android:paddingEnd="12dp"
-                    android:text="Pago seguro"
-                    android:textColor="#0F766E"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Datos de la tarjeta"
-                    android:textColor="#111827"
-                    android:textSize="25sp"
-                    android:textStyle="bold"
-                    android:layout_marginTop="14dp" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Ingresa los datos solicitados para completar la activación Premium."
-                    android:textColor="#64748B"
-                    android:textSize="14sp"
-                    android:lineSpacingExtra="2dp"
-                    android:layout_marginTop="5dp"
-                    android:layout_marginBottom="20dp" />
-
-                <!-- Nombre del titular -->
-                <com.google.android.material.textfield.TextInputLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:hint="Nombre del titular"
-                    android:layout_marginBottom="14dp"
-                    app:boxBackgroundMode="outline"
-                    app:boxBackgroundColor="#FFFFFF"
-                    app:boxCornerRadiusTopStart="18dp"
-                    app:boxCornerRadiusTopEnd="18dp"
-                    app:boxCornerRadiusBottomStart="18dp"
-                    app:boxCornerRadiusBottomEnd="18dp"
-                    app:boxStrokeColor="#0F766E"
-                    app:hintTextColor="#0F766E"
-                    app:startIconDrawable="@android:drawable/ic_menu_myplaces"
-                    app:startIconTint="#0F766E">
-
-                    <com.google.android.material.textfield.TextInputEditText
-                        android:id="@+id/etNombreTitular"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:inputType="textPersonName"
-                        android:textColor="#111827"
-                        android:textColorHint="#64748B"
-                        android:textSize="15sp" />
-
-                </com.google.android.material.textfield.TextInputLayout>
-
-                <!-- Número de tarjeta -->
-                <com.google.android.material.textfield.TextInputLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:hint="Número de tarjeta"
-                    android:layout_marginBottom="14dp"
-                    app:boxBackgroundMode="outline"
-                    app:boxBackgroundColor="#FFFFFF"
-                    app:boxCornerRadiusTopStart="18dp"
-                    app:boxCornerRadiusTopEnd="18dp"
-                    app:boxCornerRadiusBottomStart="18dp"
-                    app:boxCornerRadiusBottomEnd="18dp"
-                    app:boxStrokeColor="#0F766E"
-                    app:hintTextColor="#0F766E"
-                    app:startIconDrawable="@android:drawable/ic_menu_edit"
-                    app:startIconTint="#0F766E">
-
-                    <com.google.android.material.textfield.TextInputEditText
-                        android:id="@+id/etNumeroTarjeta"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:inputType="number"
-                        android:maxLength="16"
-                        android:textColor="#111827"
-                        android:textColorHint="#64748B"
-                        android:textSize="15sp" />
-
-                </com.google.android.material.textfield.TextInputLayout>
-
-                <!-- Fecha y CVV -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:layout_marginBottom="22dp">
-
-                    <com.google.android.material.textfield.TextInputLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:hint="MM/AA"
-                        android:layout_marginEnd="7dp"
-                        app:boxBackgroundMode="outline"
-                        app:boxBackgroundColor="#FFFFFF"
-                        app:boxCornerRadiusTopStart="18dp"
-                        app:boxCornerRadiusTopEnd="18dp"
-                        app:boxCornerRadiusBottomStart="18dp"
-                        app:boxCornerRadiusBottomEnd="18dp"
-                        app:boxStrokeColor="#0F766E"
-                        app:hintTextColor="#0F766E">
-
-                        <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/etFechaTarjeta"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:inputType="text"
-                            android:maxLength="5"
-                            android:textColor="#111827"
-                            android:textColorHint="#64748B"
-                            android:textSize="15sp" />
-
-                    </com.google.android.material.textfield.TextInputLayout>
-
-                    <com.google.android.material.textfield.TextInputLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:hint="CVV"
-                        android:layout_marginStart="7dp"
-                        app:boxBackgroundMode="outline"
-                        app:boxBackgroundColor="#FFFFFF"
-                        app:boxCornerRadiusTopStart="18dp"
-                        app:boxCornerRadiusTopEnd="18dp"
-                        app:boxCornerRadiusBottomStart="18dp"
-                        app:boxCornerRadiusBottomEnd="18dp"
-                        app:boxStrokeColor="#0F766E"
-                        app:hintTextColor="#0F766E">
-
-                        <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/etCvv"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:inputType="numberPassword"
-                            android:maxLength="3"
-                            android:textColor="#111827"
-                            android:textColorHint="#64748B"
-                            android:textSize="15sp" />
-
-                    </com.google.android.material.textfield.TextInputLayout>
-
-                </LinearLayout>
-
-                <!-- Resumen -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical"
-                    android:background="@drawable/bg_topic_card_teal"
-                    android:padding="14dp"
-                    android:layout_marginBottom="22dp">
-
-                    <TextView
-                        android:layout_width="46dp"
-                        android:layout_height="46dp"
-                        android:background="@drawable/bg_icon_teal"
-                        android:gravity="center"
-                        android:text="$"
-                        android:textColor="@android:color/white"
-                        android:textSize="23sp"
-                        android:textStyle="bold" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:orientation="vertical"
-                        android:layout_marginStart="12dp">
-
-                        <TextView
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:text="Total"
-                            android:textColor="#115E59"
-                            android:textSize="15sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:text="$49 MXN · SENA Premium"
-                            android:textColor="#64748B"
-                            android:textSize="12sp"
-                            android:layout_marginTop="2dp" />
-
-                    </LinearLayout>
-
-                </LinearLayout>
-
-                <!-- Confirmar pago -->
-                <Button
-                    android:id="@+id/btnConfirmarPago"
-                    android:layout_width="match_parent"
-                    android:layout_height="58dp"
-                    android:text="Confirmar pago"
-                    android:textAllCaps="false"
-                    android:textSize="17sp"
-                    android:textStyle="bold"
-                    android:background="@drawable/bg_btn_regresar_avanzado"
-                    android:backgroundTint="@null"
-                    android:textColor="@android:color/white"
-                    android:elevation="5dp" />
-
-                <!-- Cancelar -->
-                <Button
-                    android:id="@+id/btnCancelarPago"
-                    android:layout_width="match_parent"
-                    android:layout_height="56dp"
-                    android:text="Cancelar"
-                    android:textAllCaps="false"
-                    android:textSize="16sp"
-                    android:textStyle="bold"
-                    android:textColor="#0F766E"
-                    android:background="@drawable/bg_card_avanzado_intro"
-                    android:backgroundTint="@null"
-                    android:elevation="2dp"
-                    android:layout_marginTop="12dp" />
-
-            </LinearLayout>
-
-            <!-- Aviso inferior -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Versión de prueba: utiliza datos de tarjeta de prueba."
-                android:textColor="#64748B"
-                android:textSize="12sp"
-                android:gravity="center"
-                android:lineSpacingExtra="2dp"
-                android:layout_marginTop="18dp" />
+                android:text="Datos de pago"
+                android:textColor="#102033"
+                android:textSize="18sp"
+                android:textStyle="bold" />
 
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="Nombre del titular"
+                app:boxBackgroundMode="outline"
+                app:boxCornerRadiusBottomEnd="14dp"
+                app:boxCornerRadiusBottomStart="14dp"
+                app:boxCornerRadiusTopEnd="14dp"
+                app:boxCornerRadiusTopStart="14dp"
+                app:boxStrokeColor="#0F766E"
+                app:hintTextColor="#0F766E">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etNombreTitular"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPersonName"
+                    android:singleLine="true" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:hint="Número de tarjeta"
+                app:boxBackgroundMode="outline"
+                app:boxCornerRadiusBottomEnd="14dp"
+                app:boxCornerRadiusBottomStart="14dp"
+                app:boxCornerRadiusTopEnd="14dp"
+                app:boxCornerRadiusTopStart="14dp"
+                app:boxStrokeColor="#0F766E"
+                app:endIconMode="custom"
+                app:endIconDrawable="@android:drawable/ic_lock_lock"
+                app:hintTextColor="#0F766E">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etNumeroTarjeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:digits="0123456789 "
+                    android:inputType="number"
+                    android:maxLength="16"
+                    android:singleLine="true" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:hint="MM/AA"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxStrokeColor="#0F766E"
+                    app:hintTextColor="#0F766E">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etFechaTarjeta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="datetime"
+                        android:maxLength="5"
+                        android:singleLine="true" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:hint="CVV"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxStrokeColor="#0F766E"
+                    app:hintTextColor="#0F766E">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etCvv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="numberPassword"
+                        android:maxLength="3"
+                        android:singleLine="true" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
         </LinearLayout>
 
-    </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_panel_mint"
+            android:orientation="vertical"
+            android:padding="16dp">
 
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resumen"
+                android:textColor="#064E3B"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="SENA Premium · Acceso a contenido avanzado, juegos especiales y cuestionarios premium."
+                android:textColor="#42665D"
+                android:textSize="13sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Total: $49 MXN"
+                android:textColor="#0F766E"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnConfirmarPago"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#0F766E"
+            android:text="Confirmar pago"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnCancelarPago"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#D1FAE5"
+            android:text="Cancelar"
+            android:textAllCaps="false"
+            android:textColor="#0F766E"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
 </ScrollView>

@@ -31,6 +31,7 @@ public class JuegoAdivinanzaActivity extends AppCompatActivity {
     private int puntos = 0;
     private int preguntaActual = 0;
     private boolean respondiendo = false;
+    private SesionManager sesionManager;
 
     private final int[] recursos = {
             R.drawable.a,
@@ -60,6 +61,8 @@ public class JuegoAdivinanzaActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        sesionManager = new SesionManager(this);
+
         if (!validarAccesoPremium()) {
             return;
         }
@@ -72,7 +75,7 @@ public class JuegoAdivinanzaActivity extends AppCompatActivity {
     }
 
     private boolean validarAccesoPremium() {
-        if (!AdminSesiones.isLoggedIn(this)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para jugar Adivinanzas", Toast.LENGTH_SHORT).show();
             finish();
             return false;
@@ -251,14 +254,12 @@ public class JuegoAdivinanzaActivity extends AppCompatActivity {
             videoView.stopPlayback();
         }
 
-        Administracion.sumarPuntosLogged(this, puntos);
-
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntos,
                 "Juego Premium",
                 "Adivinanzas",
-                "Completaste el juego de adivinanzas con " + puntos + " puntos.",
-                puntos
+                "Completaste el juego de adivinanzas con " + puntos + " puntos."
         );
 
         new AlertDialog.Builder(this)

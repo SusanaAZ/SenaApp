@@ -8,7 +8,6 @@
         android:minSdkVersion="24"
         android:targetSdkVersion="36" />
 
-    <!-- Necesario para Retrofit / Spring Boot / enlaces externos -->
     <uses-permission android:name="android.permission.INTERNET" />
 
     <permission
@@ -32,7 +31,7 @@
         android:theme="@style/Theme.SENA"
         android:usesCleartextTraffic="true" >
 
-        <!-- Pantalla principal / launcher -->
+        <!-- Pantalla inicial / launcher -->
         <activity
             android:name="com.example.sena.MainActivity"
             android:exported="true" >
@@ -42,11 +41,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <!-- Inicio / sesión / registro -->
         <activity
             android:name="com.example.sena.Bienvenida"
             android:exported="false" />
+
+        <!-- Inicio / sesión / registro -->
         <activity
             android:name="com.example.sena.InicioSesion"
             android:exported="false" />

@@ -1,6 +1,7 @@
 package com.example.sena;
 
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -25,11 +26,14 @@ public class RankingActivity extends AppCompatActivity {
     private Button btnRegresarRanking;
 
     private List<RankingManager.RankingItem> ranking;
+    private SesionManager sesionManager;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_ranking);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarEventos();
@@ -69,6 +73,12 @@ public class RankingActivity extends AppCompatActivity {
             tvSubtituloRanking.setText("Compara tu avance con otros estudiantes");
         }
 
+        if (!sesionManager.haySesion()) {
+            pintarSinSesion();
+            actualizarLista();
+            return;
+        }
+
         int posicion = RankingManager.obtenerPosicionUsuario(this);
 
         if (posicion > 0) {
@@ -76,7 +86,7 @@ public class RankingActivity extends AppCompatActivity {
                 tvMiPosicionRanking.setText("Tu posición: #" + posicion);
             }
 
-            String user = AdminSesiones.getLoggedUser(this);
+            String user = obtenerUsuarioActual();
             int puntos = Administracion.getPuntos(this, user);
             int nivel = Administracion.getNivel(this, user);
 
@@ -93,9 +103,45 @@ public class RankingActivity extends AppCompatActivity {
             }
         }
 
+        actualizarLista();
+    }
+
+    private void pintarSinSesion() {
+        if (tvMiPosicionRanking != null) {
+            tvMiPosicionRanking.setText("Inicia sesión para ver tu posición");
+        }
+
+        if (tvMiDetalleRanking != null) {
+            tvMiDetalleRanking.setText("Tu ranking se mostrará cuando tengas una sesión activa.");
+        }
+    }
+
+    private void actualizarLista() {
         if (lvRanking != null) {
             lvRanking.setAdapter(new RankingAdapter());
         }
+    }
+
+    private String obtenerUsuarioActual() {
+        String user = sesionManager.getUsername();
+
+        if (!TextUtils.isEmpty(user)) {
+            return user;
+        }
+
+        user = sesionManager.getCorreo();
+
+        if (!TextUtils.isEmpty(user)) {
+            return user;
+        }
+
+        user = sesionManager.getNombre();
+
+        if (!TextUtils.isEmpty(user)) {
+            return user;
+        }
+
+        return "";
     }
 
     private class RankingAdapter extends BaseAdapter {

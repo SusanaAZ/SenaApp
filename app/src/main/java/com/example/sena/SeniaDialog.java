@@ -3,6 +3,7 @@ package com.example.sena;
 import android.app.Dialog;
 import android.content.Context;
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.view.Window;
 import android.view.WindowManager;
 import android.widget.Button;
@@ -31,25 +32,35 @@ public class SeniaDialog extends Dialog {
         ImageView imgSenia = findViewById(R.id.imgSenia);
         Button btnCerrar = findViewById(R.id.btnCerrar);
 
-        if (senia != null) {
-            txtPalabra.setText(senia.getPalabra().isEmpty() ? "Seña" : senia.getPalabra());
+        pintarContenido(txtPalabra, imgSenia);
 
-            if (senia.tieneImagen()) {
+        if (btnCerrar != null) {
+            btnCerrar.setOnClickListener(v -> dismiss());
+        }
+
+        ajustarVentana();
+    }
+
+    private void pintarContenido(TextView txtPalabra, ImageView imgSenia) {
+        String palabra = "Seña";
+
+        if (senia != null && !TextUtils.isEmpty(senia.getPalabra())) {
+            palabra = senia.getPalabra();
+        }
+
+        if (txtPalabra != null) {
+            txtPalabra.setText(palabra);
+        }
+
+        if (imgSenia != null) {
+            if (senia != null && senia.tieneImagen()) {
                 imgSenia.setImageResource(senia.getImagenResId());
             } else {
                 imgSenia.setImageResource(android.R.drawable.ic_menu_gallery);
             }
 
-            imgSenia.setContentDescription("Imagen de " + senia.getPalabra());
-        } else {
-            txtPalabra.setText("Seña");
-            imgSenia.setImageResource(android.R.drawable.ic_menu_gallery);
-            imgSenia.setContentDescription("Imagen de seña");
+            imgSenia.setContentDescription("Imagen de " + palabra);
         }
-
-        btnCerrar.setOnClickListener(v -> dismiss());
-
-        ajustarVentana();
     }
 
     private void ajustarVentana() {

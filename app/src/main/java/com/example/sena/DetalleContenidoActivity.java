@@ -28,7 +28,6 @@ public class DetalleContenidoActivity extends AppCompatActivity {
         recibirDatos();
         pintarDatos();
         configurarEventos();
-        registrarVistaComoPractica();
     }
 
     private void inicializarVistas() {
@@ -112,17 +111,6 @@ public class DetalleContenidoActivity extends AppCompatActivity {
     private void configurarEventos() {
         if (btnRegresar != null) {
             btnRegresar.setOnClickListener(v -> finish());
-        }
-    }
-
-    private void registrarVistaComoPractica() {
-        /*
-         * Esto suma un pequeño avance cuando el usuario abre un contenido.
-         * Si después sientes que suma demasiado, podemos quitarlo o cambiarlo
-         * para que solo sume al completar una lección completa.
-         */
-        if (AdminSesiones.isLoggedIn(this)) {
-            Administracion.sumarPuntosLogged(this, 2);
         }
     }
 }

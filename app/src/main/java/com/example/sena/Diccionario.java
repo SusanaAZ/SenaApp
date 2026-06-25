@@ -2,6 +2,7 @@ package com.example.sena;
 
 import android.os.Bundle;
 import android.widget.Button;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -21,16 +22,15 @@ public class Diccionario extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_diccionario);
 
+        inicializarVistas();
+        cargarDatos();
+        configurarLista();
+        configurarEventos();
+    }
+
+    private void inicializarVistas() {
         rvDiccionario = findViewById(R.id.rvDiccionario);
         btnRegresar = findViewById(R.id.btnRegresar);
-
-        cargarDatos();
-
-        adapter = new DiccionarioAdapter(this, lista);
-        rvDiccionario.setLayoutManager(new LinearLayoutManager(this));
-        rvDiccionario.setAdapter(adapter);
-
-        btnRegresar.setOnClickListener(v -> finish());
     }
 
     private void cargarDatos() {
@@ -46,6 +46,23 @@ public class Diccionario extends AppCompatActivity {
         lista.add(new Senia("Perro", buscarDrawable("lsm_perro")));
         lista.add(new Senia("Gato", buscarDrawable("lsm_gato")));
         lista.add(new Senia("Comida", buscarDrawable("lsm_comida")));
+    }
+
+    private void configurarLista() {
+        if (rvDiccionario == null) {
+            Toast.makeText(this, "No se pudo cargar el diccionario", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        adapter = new DiccionarioAdapter(this, lista);
+        rvDiccionario.setLayoutManager(new LinearLayoutManager(this));
+        rvDiccionario.setAdapter(adapter);
+    }
+
+    private void configurarEventos() {
+        if (btnRegresar != null) {
+            btnRegresar.setOnClickListener(v -> finish());
+        }
     }
 
     private int buscarDrawable(String nombre) {

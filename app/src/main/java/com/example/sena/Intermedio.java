@@ -22,9 +22,13 @@ public class Intermedio extends AppCompatActivity {
     private View navProgreso;
     private View navPerfil;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        sesionManager = new SesionManager(this);
 
         if (!validarAccesoPremium()) {
             return;
@@ -37,7 +41,7 @@ public class Intermedio extends AppCompatActivity {
     }
 
     private boolean validarAccesoPremium() {
-        if (!AdminSesiones.isLoggedIn(this)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para acceder a Intermedio", Toast.LENGTH_SHORT).show();
             abrirLogin();
             finish();
@@ -55,60 +59,60 @@ public class Intermedio extends AppCompatActivity {
     }
 
     private void inicializarVistas() {
-        itemOficiosProfesiones = findViewById(R.id.itemOficiosProfesiones);
-        itemAdjetivos = findViewById(R.id.itemAdjetivos);
-        itemPreguntas = findViewById(R.id.itemPreguntas);
-        itemNegaciones = findViewById(R.id.itemNegaciones);
-        itemFrasesCotidianas = findViewById(R.id.itemFrasesCotidianas);
-        itemTransporte = findViewById(R.id.itemTransporte);
-        itemLugares = findViewById(R.id.itemLugares);
+        itemOficiosProfesiones = findViewByIdSeguro(R.id.itemOficiosProfesiones);
+        itemAdjetivos = findViewByIdSeguro(R.id.itemAdjetivos);
+        itemPreguntas = findViewByIdSeguro(R.id.itemPreguntas);
+        itemNegaciones = findViewByIdSeguro(R.id.itemNegaciones);
+        itemFrasesCotidianas = findViewByIdSeguro(R.id.itemFrasesCotidianas);
+        itemTransporte = findViewByIdSeguro(R.id.itemTransporte);
+        itemLugares = findViewByIdSeguro(R.id.itemLugares);
 
-        btnRegresar = findViewById(R.id.btnRegresar);
-        navDiccionario = findViewById(R.id.navDiccionario);
-        navProgreso = findViewById(R.id.navProgreso);
-        navPerfil = findViewById(R.id.navPerfil);
+        btnRegresar = findViewByIdSeguro(R.id.btnRegresar);
+        navDiccionario = findViewByIdSeguro(R.id.navDiccionario);
+        navProgreso = findViewByIdSeguro(R.id.navProgreso);
+        navPerfil = findViewByIdSeguro(R.id.navPerfil);
     }
 
     private void configurarClicks() {
         if (itemOficiosProfesiones != null) {
             itemOficiosProfesiones.setOnClickListener(v ->
-                    abrirCategoria("INT_OFICIOS", "Oficios y Profesiones")
+                    abrirCategoria(ModuleStructure.INT_OFICIOS, "Oficios y Profesiones")
             );
         }
 
         if (itemAdjetivos != null) {
             itemAdjetivos.setOnClickListener(v ->
-                    abrirCategoria("INT_ADJETIVOS", "Adjetivos")
+                    abrirCategoria(ModuleStructure.INT_ADJETIVOS, "Adjetivos")
             );
         }
 
         if (itemPreguntas != null) {
             itemPreguntas.setOnClickListener(v ->
-                    abrirCategoria("INT_PREGUNTAS", "Preguntas")
+                    abrirCategoria(ModuleStructure.INT_PREGUNTAS, "Preguntas")
             );
         }
 
         if (itemNegaciones != null) {
             itemNegaciones.setOnClickListener(v ->
-                    abrirCategoria("INT_NEG_AFIR", "Negaciones y Afirmaciones")
+                    abrirCategoria(ModuleStructure.INT_NEG_AFIR, "Negaciones y Afirmaciones")
             );
         }
 
         if (itemFrasesCotidianas != null) {
             itemFrasesCotidianas.setOnClickListener(v ->
-                    abrirCategoria("INT_FRASES", "Frases Cotidianas")
+                    abrirCategoria(ModuleStructure.INT_FRASES, "Frases Cotidianas")
             );
         }
 
         if (itemTransporte != null) {
             itemTransporte.setOnClickListener(v ->
-                    abrirCategoria("INT_TRANS_DIR", "Transporte y Direcciones")
+                    abrirCategoria(ModuleStructure.INT_TRANS_DIR, "Transporte y Direcciones")
             );
         }
 
         if (itemLugares != null) {
             itemLugares.setOnClickListener(v ->
-                    abrirCategoria("INT_LUGARES", "Lugares")
+                    abrirCategoria(ModuleStructure.INT_LUGARES, "Lugares")
             );
         }
 
@@ -117,59 +121,61 @@ public class Intermedio extends AppCompatActivity {
         }
 
         if (navDiccionario != null) {
-            navDiccionario.setOnClickListener(v ->
-                    startActivity(new Intent(this, AbecedarioMenuActivity.class))
-            );
+            navDiccionario.setOnClickListener(v -> abrirActividad(AbecedarioMenuActivity.class));
         }
 
         if (navProgreso != null) {
-            navProgreso.setOnClickListener(v ->
-                    startActivity(new Intent(this, Progreso.class))
-            );
+            navProgreso.setOnClickListener(v -> abrirPantallaPrivada(Progreso.class));
         }
 
         if (navPerfil != null) {
-            navPerfil.setOnClickListener(v ->
-                    startActivity(new Intent(this, Perfil.class))
-            );
+            navPerfil.setOnClickListener(v -> abrirPantallaPrivada(Perfil.class));
         }
     }
 
-    private void abrirCategoria(String categoryKey, String titulo) {
+    private void abrirCategoria(String sectionId, String titulo) {
         Intent intent = new Intent(this, CategoriaListaActivity.class);
 
         intent.putExtra("MODE", CategoriaListaActivity.MODE_ITEMS);
         intent.putExtra("MODULE_KEY", ModuleStructure.INTERMEDIO);
-        intent.putExtra("CATEGORY_KEY", categoryKey);
+        intent.putExtra("SECTION_ID", sectionId);
+        intent.putExtra("SECTION_TITLE", titulo);
+
+        intent.putExtra("CATEGORY_KEY", sectionId);
         intent.putExtra("TITLE", titulo);
 
         startActivity(intent);
     }
 
-    private void abrirLogin() {
-        abrirPrimeraPantallaDisponible(
-                "com.example.sena.InicioSesion",
-                "com.example.sena.Login",
-                "com.example.sena.IniciarSesion",
-                "com.example.sena.LoginActivity"
-        );
-    }
-
-    private boolean abrirPrimeraPantallaDisponible(String... nombresClases) {
-        for (String nombreClase : nombresClases) {
-            try {
-                Class<?> clase = Class.forName(nombreClase);
-                Intent intent = new Intent(this, clase);
-                startActivity(intent);
-                return true;
-            } catch (ClassNotFoundException ignored) {
-                // Probamos con el siguiente nombre.
-            } catch (Exception e) {
-                Toast.makeText(this, "No se pudo abrir la pantalla", Toast.LENGTH_SHORT).show();
-                return false;
-            }
+    private void abrirPantallaPrivada(Class<?> clase) {
+        if (!sesionManager.haySesion()) {
+            Toast.makeText(this, "Inicia sesión para continuar", Toast.LENGTH_SHORT).show();
+            abrirLogin();
+            return;
         }
 
-        return false;
+        abrirActividad(clase);
+    }
+
+    private void abrirActividad(Class<?> clase) {
+        try {
+            Intent intent = new Intent(this, clase);
+            startActivity(intent);
+        } catch (Exception e) {
+            Toast.makeText(this, "Pantalla no disponible", Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    private void abrirLogin() {
+        abrirActividad(InicioSesion.class);
+    }
+
+    @SuppressWarnings("unchecked")
+    private <T extends View> T findViewByIdSeguro(int id) {
+        try {
+            return (T) findViewById(id);
+        } catch (Exception e) {
+            return null;
+        }
     }
 }

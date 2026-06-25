@@ -16,9 +16,19 @@ public class Bienvenida extends AppCompatActivity {
     private View btnIniciar;
     private View btnRegistrarse;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        sesionManager = new SesionManager(this);
+
+        if (sesionManager.haySesion()) {
+            abrirInicioLimpiandoPila();
+            return;
+        }
+
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_bienvenida);
 
@@ -55,34 +65,27 @@ public class Bienvenida extends AppCompatActivity {
     }
 
     private void abrirLogin() {
-        abrirPrimeraPantallaDisponible(
-                "com.example.sena.Login",
-                "com.example.sena.IniciarSesion",
-                "com.example.sena.InicioSesion",
-                "com.example.sena.LoginActivity"
-        );
+        try {
+            Intent intent = new Intent(this, InicioSesion.class);
+            startActivity(intent);
+        } catch (Exception e) {
+            Toast.makeText(this, "No se pudo abrir inicio de sesión", Toast.LENGTH_SHORT).show();
+        }
     }
 
     private void abrirRegistro() {
-        abrirPrimeraPantallaDisponible(
-                "com.example.sena.Registro",
-                "com.example.sena.Registrarse",
-                "com.example.sena.RegistroActivity"
-        );
+        try {
+            Intent intent = new Intent(this, Registro.class);
+            startActivity(intent);
+        } catch (Exception e) {
+            Toast.makeText(this, "No se pudo abrir registro", Toast.LENGTH_SHORT).show();
+        }
     }
 
-    private void abrirPrimeraPantallaDisponible(String... nombresClases) {
-        for (String nombreClase : nombresClases) {
-            try {
-                Class<?> clase = Class.forName(nombreClase);
-                Intent intent = new Intent(this, clase);
-                startActivity(intent);
-                return;
-            } catch (ClassNotFoundException ignored) {
-                // Probamos con el siguiente nombre.
-            }
-        }
-
-        Toast.makeText(this, "Pantalla no encontrada", Toast.LENGTH_SHORT).show();
+    private void abrirInicioLimpiandoPila() {
+        Intent intent = new Intent(this, Inicio.class);
+        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+        startActivity(intent);
+        finish();
     }
 }

@@ -12,10 +12,14 @@ public class PremiumActivity extends AppCompatActivity {
     private Button btnActivarPremium;
     private Button btnRegresarPremium;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_premium);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarEventos();
@@ -27,24 +31,30 @@ public class PremiumActivity extends AppCompatActivity {
     }
 
     private void configurarEventos() {
-        btnActivarPremium.setOnClickListener(v -> {
-            if (!AdminSesiones.isLoggedIn(this)) {
-                Toast.makeText(this, "Inicia sesión para activar Premium", Toast.LENGTH_SHORT).show();
-                irLogin();
-                return;
-            }
+        if (btnActivarPremium != null) {
+            btnActivarPremium.setOnClickListener(v -> activarPremium());
+        }
 
-            if (PremiumManager.esPremium(this)) {
-                Toast.makeText(this, "Tu cuenta ya es Premium", Toast.LENGTH_SHORT).show();
-                startActivity(new Intent(this, PagoExitosoActivity.class));
-                return;
-            }
+        if (btnRegresarPremium != null) {
+            btnRegresarPremium.setOnClickListener(v -> finish());
+        }
+    }
 
-            Intent intent = new Intent(this, PagoSimuladoActivity.class);
-            startActivity(intent);
-        });
+    private void activarPremium() {
+        if (!sesionManager.haySesion()) {
+            Toast.makeText(this, "Inicia sesión para activar Premium", Toast.LENGTH_SHORT).show();
+            irLogin();
+            return;
+        }
 
-        btnRegresarPremium.setOnClickListener(v -> finish());
+        if (PremiumManager.esPremium(this)) {
+            Toast.makeText(this, "Tu cuenta ya es Premium", Toast.LENGTH_SHORT).show();
+            startActivity(new Intent(this, PagoExitosoActivity.class));
+            return;
+        }
+
+        Intent intent = new Intent(this, PagoSimuladoActivity.class);
+        startActivity(intent);
     }
 
     private void irLogin() {

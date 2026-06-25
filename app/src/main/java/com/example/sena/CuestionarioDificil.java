@@ -37,6 +37,7 @@ public class CuestionarioDificil extends AppCompatActivity {
     private int preguntaActual = 0;
     private int puntos = 0;
     private boolean respondiendo = false;
+    private SesionManager sesionManager;
 
     private final String[] preguntas = {
             "¿Qué seña representa esta palabra?",
@@ -77,6 +78,8 @@ public class CuestionarioDificil extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        sesionManager = new SesionManager(this);
+
         if (!validarAccesoPremium()) {
             return;
         }
@@ -89,7 +92,7 @@ public class CuestionarioDificil extends AppCompatActivity {
     }
 
     private boolean validarAccesoPremium() {
-        if (!AdminSesiones.isLoggedIn(this)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para acceder al cuestionario difícil", Toast.LENGTH_SHORT).show();
             finish();
             return false;
@@ -294,14 +297,12 @@ public class CuestionarioDificil extends AppCompatActivity {
             videoPregunta.stopPlayback();
         }
 
-        Administracion.sumarPuntosLogged(this, puntos);
-
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntos,
                 "Cuestionario Premium",
                 "Cuestionario Difícil",
-                "Completaste el cuestionario difícil con " + puntos + " puntos.",
-                puntos
+                "Completaste el cuestionario difícil con " + puntos + " puntos."
         );
 
         new AlertDialog.Builder(this)

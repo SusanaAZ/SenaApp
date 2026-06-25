@@ -33,11 +33,14 @@ public class QuizActivity extends AppCompatActivity {
     private int puntos = 0;
     private int correctas = 0;
     private boolean respondiendo = false;
+    private SesionManager sesionManager;
 
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
         setContentView(R.layout.activity_quiz);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         cargarQuizDesdeIntent();
@@ -84,7 +87,7 @@ public class QuizActivity extends AppCompatActivity {
             return true;
         }
 
-        if (!AdminSesiones.isLoggedIn(this)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para acceder a este cuestionario", Toast.LENGTH_SHORT).show();
             startActivity(new Intent(this, InicioSesion.class));
             finish();
@@ -243,15 +246,14 @@ public class QuizActivity extends AppCompatActivity {
     }
 
     private void finalizarQuiz() {
-        Administracion.sumarPuntosLogged(this, puntos);
-        Administracion.registrarLeccionCompletadaLogged(this);
+        String tipo = quiz.isPremium() ? "Cuestionario Premium" : "Cuestionario";
 
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
-                quiz.isPremium() ? "Cuestionario Premium" : "Cuestionario",
+                puntos,
+                tipo,
                 quiz.getTitle(),
-                "Completaste " + quiz.getTitle() + " con " + correctas + " de " + quiz.getTotalQuestions() + " respuestas correctas.",
-                puntos
+                "Completaste " + quiz.getTitle() + " con " + correctas + " de " + quiz.getTotalQuestions() + " respuestas correctas."
         );
 
         new AlertDialog.Builder(this)

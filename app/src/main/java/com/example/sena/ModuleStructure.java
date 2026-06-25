@@ -528,8 +528,8 @@ public class ModuleStructure {
     public static boolean isPremiumSection(String sectionId) {
         sectionId = safe(sectionId);
 
-        return sectionId.startsWith("INT_")
-                || sectionId.startsWith("AV_")
+        return getSectionIds(INTERMEDIO).contains(sectionId)
+                || getSectionIds(AVANZADO).contains(sectionId)
                 || sectionId.startsWith("AVA_");
     }
 

@@ -21,7 +21,17 @@ public class HistorialManager {
     }
 
     private static String prefijoUsuario(Context ctx) {
-        String user = AdminSesiones.getLoggedUser(ctx);
+        if (ctx == null) {
+            return "guest_";
+        }
+
+        SesionManager sesionManager = new SesionManager(ctx);
+
+        String user = sesionManager.getUsername();
+
+        if (TextUtils.isEmpty(user)) {
+            user = sesionManager.getCorreo();
+        }
 
         if (TextUtils.isEmpty(user)) {
             return "guest_";

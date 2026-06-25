@@ -28,15 +28,30 @@ public class LeccionesActivity extends AppCompatActivity {
     private List<String> sectionTitles;
     private List<String> sectionIds;
 
+    private SesionManager sesionManager;
+    private LeccionesAdapter adapter;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_lecciones);
 
+        sesionManager = new SesionManager(this);
+
         recibirExtras();
         inicializarVistas();
         configurarEventos();
         cargarLecciones();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        actualizarResumenProgreso();
+
+        if (adapter != null) {
+            adapter.notifyDataSetChanged();
+        }
     }
 
     private void recibirExtras() {
@@ -73,34 +88,50 @@ public class LeccionesActivity extends AppCompatActivity {
             tvTituloLeccionesPantalla.setText(title);
         }
 
+        actualizarResumenProgreso();
+
+        if (lvLecciones != null) {
+            adapter = new LeccionesAdapter();
+            lvLecciones.setAdapter(adapter);
+
+            lvLecciones.setOnItemClickListener((parent, view, position, id) -> abrirLeccion(position));
+        }
+    }
+
+    private void actualizarResumenProgreso() {
         if (tvSubtituloLecciones != null) {
             int percent = ModuleProgressManager.getProgressPercent(this, moduleKey);
             tvSubtituloLecciones.setText("Progreso del módulo: " + percent + "%");
         }
+    }
 
-        if (lvLecciones != null) {
-            lvLecciones.setAdapter(new LeccionesAdapter());
+    private void abrirLeccion(int position) {
+        if (sectionIds == null || sectionTitles == null) return;
+        if (position < 0 || position >= sectionIds.size() || position >= sectionTitles.size()) return;
 
-            lvLecciones.setOnItemClickListener((parent, view, position, id) -> {
-                if (sectionIds == null || position < 0 || position >= sectionIds.size()) return;
+        String sectionId = sectionIds.get(position);
+        String sectionTitle = sectionTitles.get(position);
 
-                String sectionId = sectionIds.get(position);
-                String sectionTitle = sectionTitles.get(position);
+        if (ModuleStructure.isPremiumSection(sectionId)) {
+            if (!sesionManager.haySesion()) {
+                Toast.makeText(this, "Inicia sesión para acceder a Premium", Toast.LENGTH_SHORT).show();
+                startActivity(new Intent(this, InicioSesion.class));
+                return;
+            }
 
-                if (ModuleStructure.isPremiumSection(sectionId) && !PremiumManager.esPremium(this)) {
-                    Toast.makeText(this, "Esta lección forma parte de SENA Premium", Toast.LENGTH_SHORT).show();
-                    startActivity(new Intent(this, PremiumActivity.class));
-                    return;
-                }
-
-                Intent intent = new Intent(this, CategoriaListaActivity.class);
-                intent.putExtra("MODE", CategoriaListaActivity.MODE_ITEMS);
-                intent.putExtra("SECTION_ID", sectionId);
-                intent.putExtra("SECTION_TITLE", sectionTitle);
-                intent.putExtra("MODULE_KEY", moduleKey);
-                startActivity(intent);
-            });
+            if (!PremiumManager.esPremium(this)) {
+                Toast.makeText(this, "Esta lección forma parte de SENA Premium", Toast.LENGTH_SHORT).show();
+                startActivity(new Intent(this, PremiumActivity.class));
+                return;
+            }
         }
+
+        Intent intent = new Intent(this, CategoriaListaActivity.class);
+        intent.putExtra("MODE", CategoriaListaActivity.MODE_ITEMS);
+        intent.putExtra("SECTION_ID", sectionId);
+        intent.putExtra("SECTION_TITLE", sectionTitle);
+        intent.putExtra("MODULE_KEY", moduleKey);
+        startActivity(intent);
     }
 
     private class LeccionesAdapter extends BaseAdapter {

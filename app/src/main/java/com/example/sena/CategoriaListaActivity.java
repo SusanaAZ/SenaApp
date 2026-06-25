@@ -3,11 +3,11 @@ package com.example.sena;
 import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseAdapter;
-import android.widget.Button;
 import android.widget.FrameLayout;
 import android.widget.ListView;
 import android.widget.TextView;
@@ -25,12 +25,16 @@ public class CategoriaListaActivity extends AppCompatActivity {
 
     private TextView tvTitulo;
     private ListView lvCategoria;
-    private Button btnBack;
+    private View btnBack;
+
+    private SesionManager sesionManager;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_categoria_lista);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         cargarContenido();
@@ -53,17 +57,12 @@ public class CategoriaListaActivity extends AppCompatActivity {
         Intent intent = getIntent();
 
         String mode = intent.getStringExtra("MODE");
-        if (mode == null) mode = MODE_SECTIONS;
+        if (TextUtils.isEmpty(mode)) mode = MODE_SECTIONS;
 
-        /*
-         * Compatibilidad:
-         * Algunas clases antiguas mandan CATEGORY_KEY aunque ponen MODE_SECTIONS.
-         * Si viene CATEGORY_KEY, realmente queremos abrir directamente los items.
-         */
         String categoryKey = intent.getStringExtra("CATEGORY_KEY");
         String title = intent.getStringExtra("TITLE");
 
-        if (categoryKey != null && !categoryKey.trim().isEmpty()) {
+        if (!TextUtils.isEmpty(categoryKey)) {
             mostrarItems(categoryKey, title);
             return;
         }
@@ -79,7 +78,7 @@ public class CategoriaListaActivity extends AppCompatActivity {
     }
 
     private void mostrarSecciones(String moduleKey) {
-        if (moduleKey == null || moduleKey.trim().isEmpty()) {
+        if (TextUtils.isEmpty(moduleKey)) {
             moduleKey = ModuleStructure.INTRO;
         }
 
@@ -90,40 +89,53 @@ public class CategoriaListaActivity extends AppCompatActivity {
             tvTitulo.setText(getModuleTitle(moduleKey));
         }
 
-        if (titles == null || ids == null || titles.isEmpty() || ids.isEmpty()) {
+        if (titles == null || ids == null || titles.isEmpty() || ids.isEmpty() || lvCategoria == null) {
             mostrarListaVacia("No hay secciones disponibles");
             return;
         }
 
         lvCategoria.setAdapter(new TextoCardAdapter(titles, "Categoría"));
 
+        String finalModuleKey = moduleKey;
+
         lvCategoria.setOnItemClickListener((parent, view, position, id) -> {
             if (position < 0 || position >= ids.size()) return;
 
+            String sectionId = ids.get(position);
+            String sectionTitle = titles.get(position);
+
+            if (!puedeAbrirSeccion(sectionId)) {
+                return;
+            }
+
             Intent i = new Intent(this, CategoriaListaActivity.class);
             i.putExtra("MODE", MODE_ITEMS);
-            i.putExtra("SECTION_ID", ids.get(position));
-            i.putExtra("SECTION_TITLE", titles.get(position));
+            i.putExtra("MODULE_KEY", finalModuleKey);
+            i.putExtra("SECTION_ID", sectionId);
+            i.putExtra("SECTION_TITLE", sectionTitle);
             startActivity(i);
         });
     }
 
     private void mostrarItems(String sectionId, String sectionTitle) {
-        if (sectionId == null || sectionId.trim().isEmpty()) {
+        if (TextUtils.isEmpty(sectionId)) {
             Toast.makeText(this, "Sección no válida", Toast.LENGTH_SHORT).show();
             finish();
             return;
         }
 
+        if (!puedeAbrirSeccion(sectionId)) {
+            finish();
+            return;
+        }
+
         if (tvTitulo != null) {
-            tvTitulo.setText(sectionTitle != null && !sectionTitle.trim().isEmpty()
-                    ? sectionTitle
-                    : "Contenido");
+            tvTitulo.setText(!TextUtils.isEmpty(sectionTitle) ? sectionTitle : "Contenido");
         }
 
         List<ContenidoItem> items = ModuleStructure.getItems(sectionId);
 
-        if (items == null || items.isEmpty()) {
+        if (items == null || items.isEmpty() || lvCategoria == null) {
             mostrarListaVacia("No hay contenido disponible");
             return;
         }
@@ -135,6 +147,7 @@ public class CategoriaListaActivity extends AppCompatActivity {
             if (position < 0 || position >= items.size()) return;
 
             ContenidoItem item = items.get(position);
+            if (item == null) return;
 
             Intent d = new Intent(this, DetalleContenidoActivity.class);
             d.putExtra("TITULO", item.getTitulo());
@@ -144,7 +157,29 @@ public class CategoriaListaActivity extends AppCompatActivity {
         });
     }
 
+    private boolean puedeAbrirSeccion(String sectionId) {
+        if (!ModuleStructure.isPremiumSection(sectionId)) {
+            return true;
+        }
+
+        if (!sesionManager.haySesion()) {
+            Toast.makeText(this, "Inicia sesión para acceder a Premium", Toast.LENGTH_SHORT).show();
+            startActivity(new Intent(this, InicioSesion.class));
+            return false;
+        }
+
+        if (!PremiumManager.esPremium(this)) {
+            Toast.makeText(this, "Esta sección forma parte de SENA Premium", Toast.LENGTH_SHORT).show();
+            startActivity(new Intent(this, PremiumActivity.class));
+            return false;
+        }
+
+        return true;
+    }
+
     private void mostrarListaVacia(String mensaje) {
+        if (lvCategoria == null) return;
+
         List<String> vacio = new ArrayList<>();
         vacio.add(mensaje);
 
@@ -158,13 +193,10 @@ public class CategoriaListaActivity extends AppCompatActivity {
         switch (moduleKey) {
             case ModuleStructure.BASICO:
                 return "Básico";
-
             case ModuleStructure.INTERMEDIO:
                 return "Intermedio";
-
             case ModuleStructure.AVANZADO:
                 return "Avanzado";
-
             case ModuleStructure.INTRO:
             default:
                 return "Introducción";
@@ -189,11 +221,6 @@ public class CategoriaListaActivity extends AppCompatActivity {
         return (int) (value * getResources().getDisplayMetrics().density);
     }
 
-    /*
-     * Adapter visual programático.
-     * Así no dependemos de que el XML del item se llame de cierta forma.
-     * Usa los drawables que ya creamos para el diseño nuevo.
-     */
     private class TextoCardAdapter extends BaseAdapter {
 
         private final List<String> datos;
@@ -243,7 +270,7 @@ public class CategoriaListaActivity extends AppCompatActivity {
             badge.setWidth(dp(46));
             badge.setHeight(dp(46));
             badge.setGravity(Gravity.CENTER);
-            badge.setText(etiqueta == null || etiqueta.length() < 3 ? "LSM" : etiqueta.substring(0, 3).toUpperCase());
+            badge.setText(getBadgeText());
             badge.setTextColor(Color.WHITE);
             badge.setTextSize(11);
             badge.setTypeface(null, android.graphics.Typeface.BOLD);
@@ -255,7 +282,7 @@ public class CategoriaListaActivity extends AppCompatActivity {
             titulo.setTextSize(16);
             titulo.setTypeface(null, android.graphics.Typeface.BOLD);
             titulo.setMaxLines(2);
-            titulo.setEllipsize(android.text.TextUtils.TruncateAt.END);
+            titulo.setEllipsize(TextUtils.TruncateAt.END);
 
             android.widget.LinearLayout.LayoutParams tituloParams =
                     new android.widget.LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
@@ -263,7 +290,7 @@ public class CategoriaListaActivity extends AppCompatActivity {
             titulo.setLayoutParams(tituloParams);
 
             TextView flecha = new TextView(CategoriaListaActivity.this);
-            flecha.setText("→");
+            flecha.setText(">");
             flecha.setTextSize(22);
             flecha.setGravity(Gravity.CENTER);
             flecha.setTextColor(getTextColor(position));
@@ -279,52 +306,51 @@ public class CategoriaListaActivity extends AppCompatActivity {
             return contenedor;
         }
 
+        private String getBadgeText() {
+            if (TextUtils.isEmpty(etiqueta)) return "LSM";
+            return etiqueta.length() < 3 ? etiqueta.toUpperCase() : etiqueta.substring(0, 3).toUpperCase();
+        }
+
         private int getCardBackground(int position) {
-            switch (position % 6) {
+            switch (position % 5) {
                 case 0:
                     return R.drawable.bg_topic_card_green;
                 case 1:
                     return R.drawable.bg_topic_card_blue;
                 case 2:
-                    return R.drawable.bg_topic_card_purple;
+                    return R.drawable.bg_topic_card_teal;
                 case 3:
                     return R.drawable.bg_topic_card_yellow;
-                case 4:
-                    return R.drawable.bg_topic_card_teal;
                 default:
                     return R.drawable.bg_topic_card_coral;
             }
         }
 
         private int getIconBackground(int position) {
-            switch (position % 6) {
+            switch (position % 5) {
                 case 0:
                     return R.drawable.bg_icon_green;
                 case 1:
                     return R.drawable.bg_icon_blue;
                 case 2:
-                    return R.drawable.bg_icon_purple;
+                    return R.drawable.bg_icon_teal;
                 case 3:
                     return R.drawable.bg_icon_yellow;
-                case 4:
-                    return R.drawable.bg_icon_teal;
                 default:
                     return R.drawable.bg_icon_coral;
             }
         }
 
         private int getTextColor(int position) {
-            switch (position % 6) {
+            switch (position % 5) {
                 case 0:
                     return Color.parseColor("#14532D");
                 case 1:
                     return Color.parseColor("#075985");
                 case 2:
-                    return Color.parseColor("#581C87");
+                    return Color.parseColor("#115E59");
                 case 3:
                     return Color.parseColor("#92400E");
-                case 4:
-                    return Color.parseColor("#115E59");
                 default:
                     return Color.parseColor("#9F1239");
             }

@@ -218,18 +218,12 @@ public class Alimentos extends AppCompatActivity {
 
         int puntosGanados = puntos * 10;
 
-        // Suma puntos al usuario activo.
-        Administracion.sumarPuntosLogged(this, puntosGanados);
-
-        // Cuenta como lección/práctica completada.
-        Administracion.registrarLeccionCompletadaLogged(this);
-
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntosGanados,
                 "Cuestionario",
                 "Cuestionario de Alimentos",
-                "Completaste el cuestionario de alimentos con " + puntos + " de " + videos.length + " respuestas correctas.",
-                puntosGanados
+                "Completaste el cuestionario de alimentos con " + puntos + " de " + videos.length + " respuestas correctas."
         );
 
         new AlertDialog.Builder(this)

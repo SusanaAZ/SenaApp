@@ -37,6 +37,7 @@ public class CuestionarioIntermedio extends AppCompatActivity {
     private int preguntaActual = 0;
     private int puntos = 0;
     private boolean respondiendo = false;
+    private SesionManager sesionManager;
 
     private final String[] preguntas = {
             "¿Qué palabra representa este video?",
@@ -72,6 +73,8 @@ public class CuestionarioIntermedio extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        sesionManager = new SesionManager(this);
+
         if (!validarAccesoPremium()) {
             return;
         }
@@ -84,7 +87,7 @@ public class CuestionarioIntermedio extends AppCompatActivity {
     }
 
     private boolean validarAccesoPremium() {
-        if (!AdminSesiones.isLoggedIn(this)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para acceder al cuestionario intermedio", Toast.LENGTH_SHORT).show();
             abrirLogin();
             finish();
@@ -284,15 +287,12 @@ public class CuestionarioIntermedio extends AppCompatActivity {
             videoPregunta.stopPlayback();
         }
 
-        Administracion.sumarPuntosLogged(this, puntos);
-        Administracion.registrarLeccionCompletadaLogged(this);
-
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntos,
                 "Cuestionario Premium",
                 "Cuestionario Intermedio",
-                "Completaste el cuestionario intermedio con " + puntos + " puntos.",
-                puntos
+                "Completaste el cuestionario intermedio con " + puntos + " puntos."
         );
 
         new AlertDialog.Builder(this)

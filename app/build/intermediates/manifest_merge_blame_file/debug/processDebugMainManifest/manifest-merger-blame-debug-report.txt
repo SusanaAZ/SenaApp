@@ -8,417 +8,416 @@
 8        android:minSdkVersion="24"
 9        android:targetSdkVersion="36" />
 10
-11    <!-- Necesario para Retrofit / Spring Boot / enlaces externos -->
-12    <uses-permission android:name="android.permission.INTERNET" />
-12-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:6:5-67
-12-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:6:22-64
-13
-14    <permission
-14-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
-15        android:name="com.example.sena.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-15-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
-16        android:protectionLevel="signature" />
-16-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
-17
-18    <uses-permission android:name="com.example.sena.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-18-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
-18-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
-19
-20    <application
-20-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:8:5-209:19
-21        android:allowBackup="true"
-21-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:9:9-35
-22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-22-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
-23        android:dataExtractionRules="@xml/data_extraction_rules"
-23-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:10:9-65
-24        android:debuggable="true"
-25        android:extractNativeLibs="false"
-26        android:fullBackupContent="@xml/backup_rules"
-26-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:11:9-54
-27        android:icon="@mipmap/ic_launcher"
-27-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:12:9-43
-28        android:label="@string/app_name"
-28-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:13:9-41
-29        android:roundIcon="@mipmap/ic_launcher_round"
-29-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:14:9-54
-30        android:supportsRtl="true"
-30-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:15:9-35
-31        android:testOnly="true"
-32        android:theme="@style/Theme.SENA"
-32-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:16:9-42
-33        android:usesCleartextTraffic="true" >
-33-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:17:9-44
-34
-35        <!-- Pantalla principal / launcher -->
-36        <activity
-36-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:21:9-28:20
-37            android:name="com.example.sena.MainActivity"
-37-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:22:13-41
-38            android:exported="true" >
-38-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:23:13-36
-39            <intent-filter>
-39-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:24:13-27:29
-40                <action android:name="android.intent.action.MAIN" />
-40-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:25:17-69
-40-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:25:25-66
-41
-42                <category android:name="android.intent.category.LAUNCHER" />
-42-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:26:17-77
-42-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:26:27-74
-43            </intent-filter>
-44        </activity>
-45
-46        <!-- Inicio / sesión / registro -->
-47        <activity
-47-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:31:9-33:40
-48            android:name="com.example.sena.Bienvenida"
-48-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:32:13-39
-49            android:exported="false" />
-49-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:33:13-37
-50        <activity
-50-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:35:9-37:40
-51            android:name="com.example.sena.InicioSesion"
-51-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:36:13-41
-52            android:exported="false" />
-52-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:37:13-37
-53        <activity
-53-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:39:9-41:40
-54            android:name="com.example.sena.Registro"
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:5:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+14        android:name="com.example.sena.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.example.sena.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:7:5-208:19
+20        android:allowBackup="true"
+20-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:8:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.13.1] C:\Users\arred\.gradle\caches\8.13\transforms\ba1ab6044e129dd953649fe3bba2739d\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+22        android:dataExtractionRules="@xml/data_extraction_rules"
+22-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:9:9-65
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:fullBackupContent="@xml/backup_rules"
+25-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:10:9-54
+26        android:icon="@mipmap/ic_launcher"
+26-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:11:9-43
+27        android:label="@string/app_name"
+27-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:12:9-41
+28        android:roundIcon="@mipmap/ic_launcher_round"
+28-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:13:9-54
+29        android:supportsRtl="true"
+29-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:14:9-35
+30        android:testOnly="true"
+31        android:theme="@style/Theme.SENA"
+31-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:15:9-42
+32        android:usesCleartextTraffic="true" >
+32-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:16:9-44
+33
+34        <!-- Pantalla inicial / launcher -->
+35        <activity
+35-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:20:9-27:20
+36            android:name="com.example.sena.MainActivity"
+36-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:21:13-41
+37            android:exported="true" >
+37-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:22:13-36
+38            <intent-filter>
+38-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:23:13-26:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:24:17-69
+39-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:24:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:25:17-77
+41-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:25:27-74
+42            </intent-filter>
+43        </activity>
+44        <activity
+44-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:29:9-31:40
+45            android:name="com.example.sena.Bienvenida"
+45-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:30:13-39
+46            android:exported="false" />
+46-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:31:13-37
+47
+48        <!-- Inicio / sesión / registro -->
+49        <activity
+49-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:34:9-36:40
+50            android:name="com.example.sena.InicioSesion"
+50-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:35:13-41
+51            android:exported="false" />
+51-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:36:13-37
+52        <activity
+52-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:38:9-40:40
+53            android:name="com.example.sena.Registro"
+53-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:39:13-37
+54            android:exported="false" />
 54-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:40:13-37
-55            android:exported="false" />
-55-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:41:13-37
-56        <activity
-56-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:43:9-45:40
-57            android:name="com.example.sena.Inicio"
-57-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:44:13-35
-58            android:exported="false" />
-58-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:45:13-37
-59
-60        <!-- Módulos principales -->
-61        <activity
-61-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:48:9-50:40
-62            android:name="com.example.sena.Introduccion"
-62-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:49:13-41
-63            android:exported="false" />
-63-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:50:13-37
-64        <activity
-64-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:52:9-54:40
-65            android:name="com.example.sena.Basico"
-65-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:53:13-35
-66            android:exported="false" />
-66-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:54:13-37
-67        <activity
-67-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:56:9-58:40
-68            android:name="com.example.sena.Intermedio"
-68-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:57:13-39
-69            android:exported="false" />
-69-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:58:13-37
-70        <activity
-70-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:60:9-62:40
-71            android:name="com.example.sena.Avanzado"
+55        <activity
+55-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:42:9-44:40
+56            android:name="com.example.sena.Inicio"
+56-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:43:13-35
+57            android:exported="false" />
+57-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:44:13-37
+58
+59        <!-- Módulos principales -->
+60        <activity
+60-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:47:9-49:40
+61            android:name="com.example.sena.Introduccion"
+61-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:48:13-41
+62            android:exported="false" />
+62-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:49:13-37
+63        <activity
+63-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:51:9-53:40
+64            android:name="com.example.sena.Basico"
+64-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:52:13-35
+65            android:exported="false" />
+65-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:53:13-37
+66        <activity
+66-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:55:9-57:40
+67            android:name="com.example.sena.Intermedio"
+67-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:56:13-39
+68            android:exported="false" />
+68-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:57:13-37
+69        <activity
+69-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:59:9-61:40
+70            android:name="com.example.sena.Avanzado"
+70-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:60:13-37
+71            android:exported="false" />
 71-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:61:13-37
-72            android:exported="false" />
-72-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:62:13-37
-73
-74        <!-- Diccionario / contenido -->
-75        <activity
-75-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:65:9-67:40
-76            android:name="com.example.sena.AbecedarioMenuActivity"
-76-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:66:13-51
-77            android:exported="false" />
-77-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:67:13-37
-78        <activity
-78-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:69:9-71:40
-79            android:name="com.example.sena.CategoriaListaActivity"
-79-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:70:13-51
-80            android:exported="false" />
-80-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:71:13-37
-81        <activity
-81-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:73:9-75:40
-82            android:name="com.example.sena.DetalleContenidoActivity"
-82-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:74:13-53
-83            android:exported="false" />
-83-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:75:13-37
-84        <activity
-84-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:77:9-79:40
-85            android:name="com.example.sena.Diccionario"
-85-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:78:13-40
-86            android:exported="false" />
-86-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:79:13-37
-87
-88        <!-- Cuestionarios por categoría -->
-89        <activity
-89-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:82:9-84:40
-90            android:name="com.example.sena.Colores"
-90-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:83:13-36
-91            android:exported="false" />
-91-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:84:13-37
-92        <activity
-92-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:86:9-88:40
-93            android:name="com.example.sena.Numeros"
-93-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:87:13-36
-94            android:exported="false" />
-94-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:88:13-37
-95        <activity
-95-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:90:9-92:40
-96            android:name="com.example.sena.Alimentos"
-96-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:91:13-38
-97            android:exported="false" />
-97-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:92:13-37
-98        <activity
-98-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:94:9-96:40
-99            android:name="com.example.sena.Animales"
+72
+73        <!-- Diccionario / contenido -->
+74        <activity
+74-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:64:9-66:40
+75            android:name="com.example.sena.AbecedarioMenuActivity"
+75-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:65:13-51
+76            android:exported="false" />
+76-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:66:13-37
+77        <activity
+77-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:68:9-70:40
+78            android:name="com.example.sena.CategoriaListaActivity"
+78-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:69:13-51
+79            android:exported="false" />
+79-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:70:13-37
+80        <activity
+80-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:72:9-74:40
+81            android:name="com.example.sena.DetalleContenidoActivity"
+81-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:73:13-53
+82            android:exported="false" />
+82-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:74:13-37
+83        <activity
+83-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:76:9-78:40
+84            android:name="com.example.sena.Diccionario"
+84-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:77:13-40
+85            android:exported="false" />
+85-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:78:13-37
+86
+87        <!-- Cuestionarios por categoría -->
+88        <activity
+88-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:81:9-83:40
+89            android:name="com.example.sena.Colores"
+89-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:82:13-36
+90            android:exported="false" />
+90-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:83:13-37
+91        <activity
+91-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:85:9-87:40
+92            android:name="com.example.sena.Numeros"
+92-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:86:13-36
+93            android:exported="false" />
+93-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:87:13-37
+94        <activity
+94-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:89:9-91:40
+95            android:name="com.example.sena.Alimentos"
+95-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:90:13-38
+96            android:exported="false" />
+96-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:91:13-37
+97        <activity
+97-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:93:9-95:40
+98            android:name="com.example.sena.Animales"
+98-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:94:13-37
+99            android:exported="false" />
 99-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:95:13-37
-100            android:exported="false" />
-100-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:96:13-37
-101        <activity
-101-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:98:9-100:40
-102            android:name="com.example.sena.Cuerpo"
-102-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:99:13-35
-103            android:exported="false" />
-103-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:100:13-37
-104        <activity
-104-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:102:9-104:40
-105            android:name="com.example.sena.Vestimenta"
-105-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:103:13-39
-106            android:exported="false" />
-106-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:104:13-37
-107
-108        <!-- Cuestionarios generales -->
-109        <activity
-109-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:107:9-109:40
-110            android:name="com.example.sena.Cuestionarios"
-110-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:108:13-42
-111            android:exported="false" />
-111-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:109:13-37
-112        <activity
-112-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:111:9-113:40
-113            android:name="com.example.sena.CuestionarioFacil"
-113-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:112:13-46
-114            android:exported="false" />
-114-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:113:13-37
-115        <activity
-115-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:115:9-117:40
-116            android:name="com.example.sena.CuestionarioIntermedio"
-116-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:116:13-51
-117            android:exported="false" />
-117-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:117:13-37
-118        <activity
-118-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:119:9-121:40
-119            android:name="com.example.sena.CuestionarioDificil"
-119-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:120:13-48
-120            android:exported="false" />
-120-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:121:13-37
-121        <activity
-121-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:123:9-125:40
-122            android:name="com.example.sena.QuizActivity"
-122-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:124:13-41
-123            android:exported="false" />
-123-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:125:13-37
-124
-125        <!-- Juegos -->
-126        <activity
-126-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:128:9-130:40
-127            android:name="com.example.sena.Juegos"
-127-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:129:13-35
-128            android:exported="false" />
-128-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:130:13-37
-129        <activity
-129-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:132:9-134:40
-130            android:name="com.example.sena.JuegoMemoriaActivity"
-130-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:133:13-49
-131            android:exported="false" />
-131-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:134:13-37
-132        <activity
-132-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:136:9-138:40
-133            android:name="com.example.sena.JuegoAdivinanzaActivity"
-133-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:137:13-52
-134            android:exported="false" />
-134-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:138:13-37
-135        <activity
-135-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:140:9-142:40
-136            android:name="com.example.sena.JuegoCrucigramaActivity"
-136-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:141:13-52
-137            android:exported="false" />
-137-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:142:13-37
-138        <activity
-138-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:144:9-146:40
-139            android:name="com.example.sena.JuegoParejasActivity"
-139-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:145:13-49
-140            android:exported="false" />
-140-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:146:13-37
-141
-142        <!-- Perfil / progreso / configuración -->
-143        <activity
-143-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:149:9-151:40
-144            android:name="com.example.sena.Perfil"
-144-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:150:13-35
-145            android:exported="false" />
-145-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:151:13-37
-146        <activity
-146-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:153:9-155:40
-147            android:name="com.example.sena.Progreso"
+100        <activity
+100-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:97:9-99:40
+101            android:name="com.example.sena.Cuerpo"
+101-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:98:13-35
+102            android:exported="false" />
+102-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:99:13-37
+103        <activity
+103-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:101:9-103:40
+104            android:name="com.example.sena.Vestimenta"
+104-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:102:13-39
+105            android:exported="false" />
+105-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:103:13-37
+106
+107        <!-- Cuestionarios generales -->
+108        <activity
+108-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:106:9-108:40
+109            android:name="com.example.sena.Cuestionarios"
+109-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:107:13-42
+110            android:exported="false" />
+110-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:108:13-37
+111        <activity
+111-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:110:9-112:40
+112            android:name="com.example.sena.CuestionarioFacil"
+112-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:111:13-46
+113            android:exported="false" />
+113-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:112:13-37
+114        <activity
+114-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:114:9-116:40
+115            android:name="com.example.sena.CuestionarioIntermedio"
+115-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:115:13-51
+116            android:exported="false" />
+116-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:116:13-37
+117        <activity
+117-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:118:9-120:40
+118            android:name="com.example.sena.CuestionarioDificil"
+118-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:119:13-48
+119            android:exported="false" />
+119-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:120:13-37
+120        <activity
+120-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:122:9-124:40
+121            android:name="com.example.sena.QuizActivity"
+121-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:123:13-41
+122            android:exported="false" />
+122-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:124:13-37
+123
+124        <!-- Juegos -->
+125        <activity
+125-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:127:9-129:40
+126            android:name="com.example.sena.Juegos"
+126-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:128:13-35
+127            android:exported="false" />
+127-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:129:13-37
+128        <activity
+128-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:131:9-133:40
+129            android:name="com.example.sena.JuegoMemoriaActivity"
+129-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:132:13-49
+130            android:exported="false" />
+130-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:133:13-37
+131        <activity
+131-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:135:9-137:40
+132            android:name="com.example.sena.JuegoAdivinanzaActivity"
+132-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:136:13-52
+133            android:exported="false" />
+133-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:137:13-37
+134        <activity
+134-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:139:9-141:40
+135            android:name="com.example.sena.JuegoCrucigramaActivity"
+135-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:140:13-52
+136            android:exported="false" />
+136-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:141:13-37
+137        <activity
+137-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:143:9-145:40
+138            android:name="com.example.sena.JuegoParejasActivity"
+138-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:144:13-49
+139            android:exported="false" />
+139-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:145:13-37
+140
+141        <!-- Perfil / progreso / configuración -->
+142        <activity
+142-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:148:9-150:40
+143            android:name="com.example.sena.Perfil"
+143-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:149:13-35
+144            android:exported="false" />
+144-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:150:13-37
+145        <activity
+145-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:152:9-154:40
+146            android:name="com.example.sena.Progreso"
+146-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:153:13-37
+147            android:exported="false" />
 147-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:154:13-37
-148            android:exported="false" />
-148-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:155:13-37
-149        <activity
-149-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:157:9-159:40
-150            android:name="com.example.sena.Configuracion"
-150-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:158:13-42
-151            android:exported="false" />
-151-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:159:13-37
-152        <activity
-152-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:161:9-163:40
-153            android:name="com.example.sena.EditarPerfilActivity"
-153-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:162:13-49
-154            android:exported="false" />
-154-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:163:13-37
-155        <activity
-155-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:165:9-167:40
-156            android:name="com.example.sena.CambiarContrasenaActivity"
-156-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:166:13-54
-157            android:exported="false" />
-157-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:167:13-37
-158
-159        <!-- Premium / pago -->
-160        <activity
-160-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:170:9-172:40
-161            android:name="com.example.sena.PremiumActivity"
-161-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:171:13-44
-162            android:exported="false" />
-162-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:172:13-37
-163        <activity
-163-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:174:9-176:40
-164            android:name="com.example.sena.PagoSimuladoActivity"
-164-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:175:13-49
-165            android:exported="false" />
-165-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:176:13-37
-166        <activity
-166-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:178:9-180:40
-167            android:name="com.example.sena.PagoExitosoActivity"
-167-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:179:13-48
-168            android:exported="false" />
-168-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:180:13-37
-169
-170        <!-- Soporte / legales -->
-171        <activity
-171-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:183:9-185:40
-172            android:name="com.example.sena.ContactoActivity"
-172-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:184:13-45
-173            android:exported="false" />
-173-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:185:13-37
-174        <activity
-174-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:187:9-189:40
-175            android:name="com.example.sena.TerminosActivity"
-175-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:188:13-45
-176            android:exported="false" />
-176-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:189:13-37
-177
-178        <!-- Historial / ranking / lecciones -->
-179        <activity
-179-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:192:9-194:40
-180            android:name="com.example.sena.HistorialActivity"
-180-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:193:13-46
-181            android:exported="false" />
-181-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:194:13-37
-182        <activity
-182-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:196:9-198:40
-183            android:name="com.example.sena.RankingActivity"
-183-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:197:13-44
-184            android:exported="false" />
-184-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:198:13-37
-185        <activity
-185-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:200:9-202:40
-186            android:name="com.example.sena.LeccionesActivity"
-186-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:201:13-46
-187            android:exported="false" />
-187-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:202:13-37
-188        <activity
-188-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:204:9-207:43
-189            android:name="com.example.sena.DetalleActividadActivity"
-189-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:205:13-53
-190            android:exported="false" />
-190-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:206:13-37
-191
-192        <uses-library
-192-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
-193            android:name="androidx.window.extensions"
-193-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
-194            android:required="false" />
-194-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
-195        <uses-library
-195-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
-196            android:name="androidx.window.sidecar"
-196-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
-197            android:required="false" />
-197-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
-198
-199        <provider
-199-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
-200            android:name="androidx.startup.InitializationProvider"
-200-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
-201            android:authorities="com.example.sena.androidx-startup"
-201-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
-202            android:exported="false" >
-202-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
-203            <meta-data
-203-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
-204                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-204-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
-205                android:value="androidx.startup" />
-205-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
-206            <meta-data
-206-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\arred\.gradle\caches\8.13\transforms\3c30eeb0cad5f77fe0edd14702ed8c95\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:29:13-31:52
-207                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-207-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\arred\.gradle\caches\8.13\transforms\3c30eeb0cad5f77fe0edd14702ed8c95\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:30:17-78
-208                android:value="androidx.startup" />
-208-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\arred\.gradle\caches\8.13\transforms\3c30eeb0cad5f77fe0edd14702ed8c95\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:31:17-49
-209            <meta-data
-209-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
-210                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-210-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
-211                android:value="androidx.startup" />
-211-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
-212        </provider>
-213
-214        <receiver
-214-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
-215            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-215-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
-216            android:directBootAware="false"
-216-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
-217            android:enabled="true"
-217-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
-218            android:exported="true"
-218-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
-219            android:permission="android.permission.DUMP" >
-219-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
-220            <intent-filter>
-220-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
-221                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-221-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
-221-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
-222            </intent-filter>
-223            <intent-filter>
-223-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
-224                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-224-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
-224-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
-225            </intent-filter>
-226            <intent-filter>
-226-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
-227                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-227-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
-227-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
-228            </intent-filter>
-229            <intent-filter>
-229-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
-230                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-230-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
-230-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
-231            </intent-filter>
-232        </receiver>
-233    </application>
-234
-235</manifest>
+148        <activity
+148-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:156:9-158:40
+149            android:name="com.example.sena.Configuracion"
+149-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:157:13-42
+150            android:exported="false" />
+150-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:158:13-37
+151        <activity
+151-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:160:9-162:40
+152            android:name="com.example.sena.EditarPerfilActivity"
+152-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:161:13-49
+153            android:exported="false" />
+153-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:162:13-37
+154        <activity
+154-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:164:9-166:40
+155            android:name="com.example.sena.CambiarContrasenaActivity"
+155-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:165:13-54
+156            android:exported="false" />
+156-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:166:13-37
+157
+158        <!-- Premium / pago -->
+159        <activity
+159-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:169:9-171:40
+160            android:name="com.example.sena.PremiumActivity"
+160-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:170:13-44
+161            android:exported="false" />
+161-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:171:13-37
+162        <activity
+162-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:173:9-175:40
+163            android:name="com.example.sena.PagoSimuladoActivity"
+163-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:174:13-49
+164            android:exported="false" />
+164-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:175:13-37
+165        <activity
+165-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:177:9-179:40
+166            android:name="com.example.sena.PagoExitosoActivity"
+166-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:178:13-48
+167            android:exported="false" />
+167-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:179:13-37
+168
+169        <!-- Soporte / legales -->
+170        <activity
+170-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:182:9-184:40
+171            android:name="com.example.sena.ContactoActivity"
+171-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:183:13-45
+172            android:exported="false" />
+172-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:184:13-37
+173        <activity
+173-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:186:9-188:40
+174            android:name="com.example.sena.TerminosActivity"
+174-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:187:13-45
+175            android:exported="false" />
+175-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:188:13-37
+176
+177        <!-- Historial / ranking / lecciones -->
+178        <activity
+178-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:191:9-193:40
+179            android:name="com.example.sena.HistorialActivity"
+179-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:192:13-46
+180            android:exported="false" />
+180-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:193:13-37
+181        <activity
+181-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:195:9-197:40
+182            android:name="com.example.sena.RankingActivity"
+182-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:196:13-44
+183            android:exported="false" />
+183-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:197:13-37
+184        <activity
+184-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:199:9-201:40
+185            android:name="com.example.sena.LeccionesActivity"
+185-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:200:13-46
+186            android:exported="false" />
+186-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:201:13-37
+187        <activity
+187-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:203:9-206:43
+188            android:name="com.example.sena.DetalleActividadActivity"
+188-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:204:13-53
+189            android:exported="false" />
+189-->C:\SenaApp-master\app\src\main\AndroidManifest.xml:205:13-37
+190
+191        <uses-library
+191-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+192            android:name="androidx.window.extensions"
+192-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+193            android:required="false" />
+193-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+194        <uses-library
+194-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+195            android:name="androidx.window.sidecar"
+195-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+196            android:required="false" />
+196-->[androidx.window:window:1.0.0] C:\Users\arred\.gradle\caches\8.13\transforms\b09e560c300db1104d8f989e856fae38\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+197
+198        <provider
+198-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+199            android:name="androidx.startup.InitializationProvider"
+199-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+200            android:authorities="com.example.sena.androidx-startup"
+200-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+201            android:exported="false" >
+201-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+202            <meta-data
+202-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+203                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+203-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+204                android:value="androidx.startup" />
+204-->[androidx.emoji2:emoji2:1.2.0] C:\Users\arred\.gradle\caches\8.13\transforms\e9691107425db64e8cca32433fd05129\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+205            <meta-data
+205-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\arred\.gradle\caches\8.13\transforms\3c30eeb0cad5f77fe0edd14702ed8c95\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:29:13-31:52
+206                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+206-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\arred\.gradle\caches\8.13\transforms\3c30eeb0cad5f77fe0edd14702ed8c95\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:30:17-78
+207                android:value="androidx.startup" />
+207-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\arred\.gradle\caches\8.13\transforms\3c30eeb0cad5f77fe0edd14702ed8c95\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:31:17-49
+208            <meta-data
+208-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+209                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+209-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+210                android:value="androidx.startup" />
+210-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+211        </provider>
+212
+213        <receiver
+213-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+214            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+214-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+215            android:directBootAware="false"
+215-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+216            android:enabled="true"
+216-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+217            android:exported="true"
+217-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+218            android:permission="android.permission.DUMP" >
+218-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+219            <intent-filter>
+219-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+220                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+220-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+220-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+221            </intent-filter>
+222            <intent-filter>
+222-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+223                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+223-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+223-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+224            </intent-filter>
+225            <intent-filter>
+225-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+226                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+226-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+226-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+227            </intent-filter>
+228            <intent-filter>
+228-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+229                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+229-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+229-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arred\.gradle\caches\8.13\transforms\2a3edee2584b07d9b6150944f9517d13\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+230            </intent-filter>
+231        </receiver>
+232    </application>
+233
+234</manifest>

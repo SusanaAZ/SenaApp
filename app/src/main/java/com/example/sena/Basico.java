@@ -22,71 +22,61 @@ public class Basico extends AppCompatActivity {
     private View navProgreso;
     private View navPerfil;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_basico);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarClicks();
     }
 
     private void inicializarVistas() {
-        itemFamilia = findViewById(R.id.itemFamilia);
-        itemPronombres = findViewById(R.id.itemPronombres);
-        itemTiempo = findViewById(R.id.itemTiempo);
-        itemSaludos = findViewById(R.id.itemSaludos);
-        itemPalabrasBasicas = findViewById(R.id.itemPalabrasBasicas);
-        itemVerbos = findViewById(R.id.itemVerbos);
-        itemEmociones = findViewById(R.id.itemEmociones);
+        itemFamilia = findViewByIdSeguro(R.id.itemFamilia);
+        itemPronombres = findViewByIdSeguro(R.id.itemPronombres);
+        itemTiempo = findViewByIdSeguro(R.id.itemTiempo);
+        itemSaludos = findViewByIdSeguro(R.id.itemSaludos);
+        itemPalabrasBasicas = findViewByIdSeguro(R.id.itemPalabrasBasicas);
+        itemVerbos = findViewByIdSeguro(R.id.itemVerbos);
+        itemEmociones = findViewByIdSeguro(R.id.itemEmociones);
 
-        btnRegresar = findViewById(R.id.btnRegresar);
-        navDiccionario = findViewById(R.id.navDiccionario);
-        navProgreso = findViewById(R.id.navProgreso);
-        navPerfil = findViewById(R.id.navPerfil);
+        btnRegresar = findViewByIdSeguro(R.id.btnRegresar);
+        navDiccionario = findViewByIdSeguro(R.id.navDiccionario);
+        navProgreso = findViewByIdSeguro(R.id.navProgreso);
+        navPerfil = findViewByIdSeguro(R.id.navPerfil);
     }
 
     private void configurarClicks() {
         if (itemFamilia != null) {
-            itemFamilia.setOnClickListener(v ->
-                    abrirCategoria("BAS_FAMILIA", "Familia")
-            );
+            itemFamilia.setOnClickListener(v -> abrirCategoria(ModuleStructure.BAS_FAMILIA, "Familia"));
         }
 
         if (itemPronombres != null) {
-            itemPronombres.setOnClickListener(v ->
-                    abrirCategoria("BAS_PRONOMBRES", "Pronombres")
-            );
+            itemPronombres.setOnClickListener(v -> abrirCategoria(ModuleStructure.BAS_PRONOMBRES, "Pronombres"));
         }
 
         if (itemTiempo != null) {
-            itemTiempo.setOnClickListener(v ->
-                    abrirCategoria("BAS_TIEMPO", "Semana / Mes / Año")
-            );
+            itemTiempo.setOnClickListener(v -> abrirCategoria(ModuleStructure.BAS_TIEMPO, "Semana / Mes / Año"));
         }
 
         if (itemSaludos != null) {
-            itemSaludos.setOnClickListener(v ->
-                    abrirCategoria("BAS_SALUDOS", "Saludos")
-            );
+            itemSaludos.setOnClickListener(v -> abrirCategoria(ModuleStructure.BAS_SALUDOS, "Saludos"));
         }
 
         if (itemPalabrasBasicas != null) {
-            itemPalabrasBasicas.setOnClickListener(v ->
-                    abrirCategoria("BAS_PALABRAS", "Palabras básicas")
-            );
+            itemPalabrasBasicas.setOnClickListener(v -> abrirCategoria(ModuleStructure.BAS_PALABRAS, "Palabras básicas"));
         }
 
         if (itemVerbos != null) {
-            itemVerbos.setOnClickListener(v ->
-                    abrirCategoria("BAS_VERBOS", "Verbos")
-            );
+            itemVerbos.setOnClickListener(v -> abrirCategoria(ModuleStructure.BAS_VERBOS, "Verbos"));
         }
 
         if (itemEmociones != null) {
-            itemEmociones.setOnClickListener(v ->
-                    abrirCategoria("BAS_EMOCIONES", "Emociones y Sentimientos")
-            );
+            itemEmociones.setOnClickListener(v -> abrirCategoria(ModuleStructure.BAS_EMOCIONES, "Emociones y Sentimientos"));
         }
 
         if (btnRegresar != null) {
@@ -94,33 +84,40 @@ public class Basico extends AppCompatActivity {
         }
 
         if (navDiccionario != null) {
-            navDiccionario.setOnClickListener(v ->
-                    abrirPantalla(AbecedarioMenuActivity.class)
-            );
+            navDiccionario.setOnClickListener(v -> abrirPantalla(AbecedarioMenuActivity.class));
         }
 
         if (navProgreso != null) {
-            navProgreso.setOnClickListener(v ->
-                    abrirPantalla(Progreso.class)
-            );
+            navProgreso.setOnClickListener(v -> abrirPantallaPrivada(Progreso.class));
         }
 
         if (navPerfil != null) {
-            navPerfil.setOnClickListener(v ->
-                    abrirPantalla(Perfil.class)
-            );
+            navPerfil.setOnClickListener(v -> abrirPantallaPrivada(Perfil.class));
         }
     }
 
     private void abrirCategoria(String categoryKey, String titulo) {
         Intent intent = new Intent(this, CategoriaListaActivity.class);
 
-        intent.putExtra("MODE", CategoriaListaActivity.MODE_SECTIONS);
+        intent.putExtra("MODE", CategoriaListaActivity.MODE_ITEMS);
         intent.putExtra("MODULE_KEY", ModuleStructure.BASICO);
+        intent.putExtra("SECTION_ID", categoryKey);
+        intent.putExtra("SECTION_TITLE", titulo);
+
         intent.putExtra("CATEGORY_KEY", categoryKey);
         intent.putExtra("TITLE", titulo);
 
         startActivity(intent);
+    }
+
+    private void abrirPantallaPrivada(Class<?> clase) {
+        if (!sesionManager.haySesion()) {
+            Toast.makeText(this, "Inicia sesión para continuar", Toast.LENGTH_SHORT).show();
+            abrirPantalla(InicioSesion.class);
+            return;
+        }
+
+        abrirPantalla(clase);
     }
 
     private void abrirPantalla(Class<?> clase) {
@@ -129,6 +126,15 @@ public class Basico extends AppCompatActivity {
             startActivity(intent);
         } catch (Exception e) {
             Toast.makeText(this, "Pantalla no disponible", Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    @SuppressWarnings("unchecked")
+    private <T extends View> T findViewByIdSeguro(int id) {
+        try {
+            return (T) findViewById(id);
+        } catch (Exception e) {
+            return null;
         }
     }
 }

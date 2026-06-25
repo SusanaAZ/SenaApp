@@ -177,14 +177,13 @@ public class JuegoMemoriaActivity extends AppCompatActivity {
 
     private void finalizarJuego() {
         juegoTerminado = true;
-        Administracion.sumarPuntosLogged(this, puntos);
 
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntos,
                 "Juego",
                 "Memorama",
-                "Completaste el memorama con " + puntos + " puntos.",
-                puntos
+                "Completaste el memorama con " + puntos + " puntos."
         );
 
         new AlertDialog.Builder(this)

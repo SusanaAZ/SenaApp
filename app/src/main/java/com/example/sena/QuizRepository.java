@@ -4,18 +4,24 @@ import java.util.Arrays;
 
 public class QuizRepository {
 
+    public static final String QUIZ_FACIL = "QUIZ_FACIL";
+    public static final String QUIZ_INTERMEDIO = "QUIZ_INTERMEDIO";
+    public static final String QUIZ_DIFICIL = "QUIZ_DIFICIL";
+
+    private QuizRepository() {
+    }
+
     public static Quiz getQuizById(String quizId) {
-        if (quizId == null) quizId = "";
+        String id = quizId == null ? "" : quizId.trim().toUpperCase();
 
-        switch (quizId.trim().toUpperCase()) {
-
-            case "QUIZ_INTERMEDIO":
+        switch (id) {
+            case QUIZ_INTERMEDIO:
                 return getQuizIntermedio();
 
-            case "QUIZ_DIFICIL":
+            case QUIZ_DIFICIL:
                 return getQuizDificil();
 
-            case "QUIZ_FACIL":
+            case QUIZ_FACIL:
             default:
                 return getQuizFacil();
         }
@@ -23,7 +29,7 @@ public class QuizRepository {
 
     private static Quiz getQuizFacil() {
         return new Quiz(
-                "QUIZ_FACIL",
+                QUIZ_FACIL,
                 "Cuestionario Fácil",
                 "Fácil",
                 Arrays.asList(
@@ -53,7 +59,7 @@ public class QuizRepository {
 
     private static Quiz getQuizIntermedio() {
         return new Quiz(
-                "QUIZ_INTERMEDIO",
+                QUIZ_INTERMEDIO,
                 "Cuestionario Intermedio",
                 "Intermedio",
                 Arrays.asList(
@@ -83,7 +89,7 @@ public class QuizRepository {
 
     private static Quiz getQuizDificil() {
         return new Quiz(
-                "QUIZ_DIFICIL",
+                QUIZ_DIFICIL,
                 "Cuestionario Difícil",
                 "Difícil",
                 Arrays.asList(

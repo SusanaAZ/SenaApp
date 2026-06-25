@@ -21,11 +21,15 @@ public class Juegos extends AppCompatActivity {
     private View navProgreso;
     private View navPerfil;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_juegos);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarEventos();
@@ -35,12 +39,6 @@ public class Juegos extends AppCompatActivity {
         itemMemoria = findViewByIdSeguro(R.id.itemMemoria);
         itemAdivinanzas = findViewByIdSeguro(R.id.itemAdivinanzas);
         itemCrucigrama = findViewByIdSeguro(R.id.itemCrucigrama);
-
-        /*
-         * Si agregas una tarjeta para parejas en activity_juegos.xml,
-         * ponle android:id="@+id/itemParejas".
-         * Si no existe, no truena.
-         */
         itemParejas = findViewByIdSeguro(getIdPorNombre("itemParejas"));
 
         btnRegresar = findViewByIdSeguro(R.id.btnRegresar);
@@ -87,19 +85,19 @@ public class Juegos extends AppCompatActivity {
 
         if (navProgreso != null) {
             navProgreso.setOnClickListener(v ->
-                    abrirActividad(Progreso.class)
+                    abrirPantallaPrivada(Progreso.class)
             );
         }
 
         if (navPerfil != null) {
             navPerfil.setOnClickListener(v ->
-                    abrirActividad(Perfil.class)
+                    abrirPantallaPrivada(Perfil.class)
             );
         }
     }
 
     private void abrirJuegoPremium(Class<?> clase, String nombreJuego) {
-        if (!AdminSesiones.isLoggedIn(this)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para jugar " + nombreJuego, Toast.LENGTH_SHORT).show();
             abrirLogin();
             return;
@@ -108,6 +106,16 @@ public class Juegos extends AppCompatActivity {
         if (!PremiumManager.esPremium(this)) {
             Toast.makeText(this, nombreJuego + " forma parte de SENA Premium", Toast.LENGTH_SHORT).show();
             abrirActividad(PremiumActivity.class);
+            return;
+        }
+
+        abrirActividad(clase);
+    }
+
+    private void abrirPantallaPrivada(Class<?> clase) {
+        if (!sesionManager.haySesion()) {
+            Toast.makeText(this, "Inicia sesión para continuar", Toast.LENGTH_SHORT).show();
+            abrirLogin();
             return;
         }
 
@@ -124,44 +132,14 @@ public class Juegos extends AppCompatActivity {
     }
 
     private void abrirLogin() {
-        abrirPrimeraPantallaDisponible(
-                "com.example.sena.InicioSesion",
-                "com.example.sena.Login",
-                "com.example.sena.IniciarSesion",
-                "com.example.sena.LoginActivity"
-        );
+        Intent intent = new Intent(this, InicioSesion.class);
+        startActivity(intent);
     }
 
     private void regresarInicio() {
-        boolean abierto = abrirPrimeraPantallaDisponible(
-                "com.example.sena.Inicio",
-                "com.example.sena.MenuActivity",
-                "com.example.sena.MainActivity"
-        );
-
-        if (abierto) {
-            finish();
-        } else {
-            finish();
-        }
-    }
-
-    private boolean abrirPrimeraPantallaDisponible(String... nombresClases) {
-        for (String nombreClase : nombresClases) {
-            try {
-                Class<?> clase = Class.forName(nombreClase);
-                Intent intent = new Intent(this, clase);
-                startActivity(intent);
-                return true;
-            } catch (ClassNotFoundException ignored) {
-                // Probamos el siguiente nombre.
-            } catch (Exception e) {
-                Toast.makeText(this, "No se pudo abrir la pantalla", Toast.LENGTH_SHORT).show();
-                return false;
-            }
-        }
-
-        return false;
+        Intent intent = new Intent(this, Inicio.class);
+        startActivity(intent);
+        finish();
     }
 
     private int getIdPorNombre(String nombreId) {

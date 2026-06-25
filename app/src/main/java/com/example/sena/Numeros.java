@@ -235,15 +235,12 @@ public class Numeros extends AppCompatActivity {
 
         int puntosGanados = puntos * 10;
 
-        Administracion.sumarPuntosLogged(this, puntosGanados);
-        Administracion.registrarLeccionCompletadaLogged(this);
-
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntosGanados,
                 "Cuestionario",
                 "Cuestionario de Números",
-                "Completaste el cuestionario de números con " + puntos + " de " + videos.length + " respuestas correctas.",
-                puntosGanados
+                "Completaste el cuestionario de números con " + puntos + " de " + videos.length + " respuestas correctas."
         );
 
         new AlertDialog.Builder(this)

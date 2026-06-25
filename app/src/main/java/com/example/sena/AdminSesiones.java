@@ -21,7 +21,6 @@ public class AdminSesiones {
         if (ctx == null) return;
 
         String user = normalizarUsuario(username);
-
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
 
         if (TextUtils.isEmpty(user)) {
@@ -41,12 +40,30 @@ public class AdminSesiones {
     public static String getLoggedUser(Context ctx) {
         if (ctx == null) return "";
 
+        SesionManager sesionManager = new SesionManager(ctx);
+
+        String username = sesionManager.getUsername();
+        if (!TextUtils.isEmpty(username)) {
+            return normalizarUsuario(username);
+        }
+
+        String correo = sesionManager.getCorreo();
+        if (!TextUtils.isEmpty(correo)) {
+            return normalizarUsuario(correo);
+        }
+
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         return sp.getString(KEY_USER, "");
     }
 
     public static boolean isLoggedIn(Context ctx) {
         if (ctx == null) return false;
+
+        SesionManager sesionManager = new SesionManager(ctx);
+
+        if (sesionManager.haySesion()) {
+            return true;
+        }
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         boolean marcadoComoLogueado = sp.getBoolean(KEY_IS_LOGGED, false);
@@ -57,6 +74,9 @@ public class AdminSesiones {
 
     public static void logout(Context ctx) {
         if (ctx == null) return;
+
+        SesionManager sesionManager = new SesionManager(ctx);
+        sesionManager.cerrarSesion();
 
         SharedPreferences sp = ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE);
         sp.edit()

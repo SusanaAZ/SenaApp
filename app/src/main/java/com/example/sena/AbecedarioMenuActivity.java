@@ -15,26 +15,27 @@ public class AbecedarioMenuActivity extends AppCompatActivity {
     private View navProgreso;
     private View navPerfil;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_abecedario_menu);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarClicks();
     }
 
     private void inicializarVistas() {
-        btnRegresar = findViewById(R.id.btnRegresar);
+        btnRegresar = findViewByIdSeguro(R.id.btnRegresar);
 
-        // En algunos layouts el ID del diccionario se llama navDiccionario
-        navDiccionario = findViewById(R.id.navDiccionario);
+        navDiccionario = findViewByIdSeguro(R.id.navDiccionario);
+        navAbecedarioMenuActivity = findViewByIdSeguro(R.id.navAbecedarioMenuActivity);
 
-        // En el menú principal vi que también usabas este ID
-        navAbecedarioMenuActivity = findViewById(R.id.navAbecedarioMenuActivity);
-
-        navProgreso = findViewById(R.id.navProgreso);
-        navPerfil = findViewById(R.id.navPerfil);
+        navProgreso = findViewByIdSeguro(R.id.navProgreso);
+        navPerfil = findViewByIdSeguro(R.id.navPerfil);
     }
 
     private void configurarClicks() {
@@ -42,7 +43,6 @@ public class AbecedarioMenuActivity extends AppCompatActivity {
             btnRegresar.setOnClickListener(v -> finish());
         }
 
-        // Ya estamos en Diccionario/Abecedario, entonces solo mostramos aviso suave
         if (navDiccionario != null) {
             navDiccionario.setOnClickListener(v ->
                     Toast.makeText(this, "Ya estás en Diccionario", Toast.LENGTH_SHORT).show()
@@ -56,25 +56,39 @@ public class AbecedarioMenuActivity extends AppCompatActivity {
         }
 
         if (navProgreso != null) {
-            navProgreso.setOnClickListener(v ->
-                    abrirPantalla("com.example.sena.Progreso")
-            );
+            navProgreso.setOnClickListener(v -> abrirPantallaPrivada(Progreso.class));
         }
 
         if (navPerfil != null) {
-            navPerfil.setOnClickListener(v ->
-                    abrirPantalla("com.example.sena.Perfil")
-            );
+            navPerfil.setOnClickListener(v -> abrirPantallaPrivada(Perfil.class));
         }
     }
 
-    private void abrirPantalla(String nombreClase) {
+    private void abrirPantallaPrivada(Class<?> clase) {
+        if (!sesionManager.haySesion()) {
+            Toast.makeText(this, "Inicia sesión para continuar", Toast.LENGTH_SHORT).show();
+            abrirPantalla(InicioSesion.class);
+            return;
+        }
+
+        abrirPantalla(clase);
+    }
+
+    private void abrirPantalla(Class<?> clase) {
         try {
-            Class<?> clase = Class.forName(nombreClase);
             Intent intent = new Intent(this, clase);
             startActivity(intent);
-        } catch (ClassNotFoundException e) {
-            Toast.makeText(this, "Pantalla no encontrada", Toast.LENGTH_SHORT).show();
+        } catch (Exception e) {
+            Toast.makeText(this, "Pantalla no disponible", Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    @SuppressWarnings("unchecked")
+    private <T extends View> T findViewByIdSeguro(int id) {
+        try {
+            return (T) findViewById(id);
+        } catch (Exception e) {
+            return null;
         }
     }
 }

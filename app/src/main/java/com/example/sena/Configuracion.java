@@ -12,7 +12,13 @@ import android.widget.Toast;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.sena.api.ApiClient;
+import com.example.sena.api.AuthApi;
 import com.google.android.material.textfield.TextInputEditText;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 public class Configuracion extends AppCompatActivity {
 
@@ -27,10 +33,16 @@ public class Configuracion extends AppCompatActivity {
 
     private TextView tvNombreUsuario;
 
+    private SesionManager sesionManager;
+    private AuthApi authApi;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_configuracion);
+
+        sesionManager = new SesionManager(this);
+        authApi = ApiClient.getRetrofit().create(AuthApi.class);
 
         inicializarVistas();
         pintarUsuario();
@@ -38,36 +50,34 @@ public class Configuracion extends AppCompatActivity {
     }
 
     private void inicializarVistas() {
-        btnBack = findViewById(R.id.btnBack);
-        btnSettings = findViewById(R.id.btnSettings);
+        btnBack = findViewByIdSeguro(R.id.btnBack);
+        btnSettings = findViewByIdSeguro(R.id.btnSettings);
 
-        // Algunos layouts anteriores tenían botón regresar normal.
         btnRegresar = findViewByIdSeguro(R.id.btnRegresar);
-
         tvNombreUsuario = findViewByIdSeguro(R.id.tvNombreUsuario);
 
         btnTerminos = findViewByIdSeguro(R.id.btnTerminos);
+        btnContacto = findViewByIdSeguro(R.id.btnContacto);
         btnCerrarSesion = findViewByIdSeguro(R.id.btnCerrarSesion);
         btnEliminarCuenta = findViewByIdSeguro(R.id.btnEliminarCuenta);
-
-        // Agrega android:id="@+id/btnContacto" al bloque de Contáctanos.
-        btnContacto = findViewByIdSeguro(getIdPorNombre("btnContacto"));
     }
 
     private void pintarUsuario() {
-        String user = AdminSesiones.getLoggedUser(this);
-
-        if (TextUtils.isEmpty(user)) {
+        if (!sesionManager.haySesion()) {
             if (tvNombreUsuario != null) {
                 tvNombreUsuario.setText("Invitado");
             }
             return;
         }
 
-        String nombre = Administracion.getNombre(this, user);
+        String nombre = sesionManager.getNombre();
 
         if (TextUtils.isEmpty(nombre)) {
-            nombre = user;
+            nombre = sesionManager.getUsername();
+        }
+
+        if (TextUtils.isEmpty(nombre)) {
+            nombre = "Usuario SENA";
         }
 
         if (tvNombreUsuario != null) {
@@ -91,18 +101,11 @@ public class Configuracion extends AppCompatActivity {
         }
 
         if (btnTerminos != null) {
-            btnTerminos.setOnClickListener(v -> abrirPrimeraPantallaDisponible(
-                    "com.example.sena.TerminosActivity",
-                    "com.example.sena.Terminos",
-                    "com.example.sena.TerminosCondiciones"
-            ));
+            btnTerminos.setOnClickListener(v -> abrirActividad(TerminosActivity.class));
         }
 
         if (btnContacto != null) {
-            btnContacto.setOnClickListener(v -> abrirPrimeraPantallaDisponible(
-                    "com.example.sena.ContactoActivity",
-                    "com.example.sena.Contacto"
-            ));
+            btnContacto.setOnClickListener(v -> abrirActividad(ContactoActivity.class));
         }
 
         if (btnCerrarSesion != null) {
@@ -118,13 +121,35 @@ public class Configuracion extends AppCompatActivity {
         new AlertDialog.Builder(this)
                 .setTitle("Cerrar sesión")
                 .setMessage("¿Seguro que quieres cerrar sesión?")
-                .setPositiveButton("Sí, cerrar", (dialog, which) -> {
-                    AdminSesiones.logout(this);
-                    Toast.makeText(this, "Sesión cerrada", Toast.LENGTH_SHORT).show();
-                    irABienvenida();
-                })
+                .setPositiveButton("Sí, cerrar", (dialog, which) -> cerrarSesion())
                 .setNegativeButton("Cancelar", null)
                 .show();
+    }
+
+    private void cerrarSesion() {
+        String bearerToken = sesionManager.getBearerToken();
+
+        if (bearerToken == null) {
+            sesionManager.cerrarSesion();
+            irAPantallaInicial();
+            return;
+        }
+
+        authApi.logout(bearerToken).enqueue(new Callback<com.example.sena.dto.MensajeResponse>() {
+            @Override
+            public void onResponse(Call<com.example.sena.dto.MensajeResponse> call, Response<com.example.sena.dto.MensajeResponse> response) {
+                sesionManager.cerrarSesion();
+                Toast.makeText(Configuracion.this, "Sesión cerrada", Toast.LENGTH_SHORT).show();
+                irAPantallaInicial();
+            }
+
+            @Override
+            public void onFailure(Call<com.example.sena.dto.MensajeResponse> call, Throwable t) {
+                sesionManager.cerrarSesion();
+                Toast.makeText(Configuracion.this, "Sesión cerrada localmente", Toast.LENGTH_SHORT).show();
+                irAPantallaInicial();
+            }
+        });
     }
 
     private void mostrarDialogoEliminarCuenta() {
@@ -158,66 +183,28 @@ public class Configuracion extends AppCompatActivity {
                     return;
                 }
 
-                String user = AdminSesiones.getLoggedUser(this);
-
-                if (TextUtils.isEmpty(user)) {
-                    Toast.makeText(this, "No hay una cuenta activa", Toast.LENGTH_SHORT).show();
-                    dialog.dismiss();
-                    irABienvenida();
-                    return;
-                }
-
-                Administracion.eliminarCuenta(this, user);
-                Toast.makeText(this, "Cuenta eliminada", Toast.LENGTH_SHORT).show();
                 dialog.dismiss();
-                irABienvenida();
+                Toast.makeText(this, "La eliminación de cuenta se conectará al backend después", Toast.LENGTH_LONG).show();
             });
         }
 
         dialog.show();
     }
 
-    private void irABienvenida() {
-        abrirPrimeraPantallaDisponibleLimpiandoPila(
-                "com.example.sena.Bienvenida",
-                "com.example.sena.MainActivity"
-        );
-    }
-
-    private void abrirPrimeraPantallaDisponible(String... nombresClases) {
-        for (String nombreClase : nombresClases) {
-            try {
-                Class<?> clase = Class.forName(nombreClase);
-                Intent intent = new Intent(this, clase);
-                startActivity(intent);
-                return;
-            } catch (ClassNotFoundException ignored) {
-                // Probamos con el siguiente nombre.
-            }
-        }
-
-        Toast.makeText(this, "Pantalla no encontrada", Toast.LENGTH_SHORT).show();
-    }
-
-    private void abrirPrimeraPantallaDisponibleLimpiandoPila(String... nombresClases) {
-        for (String nombreClase : nombresClases) {
-            try {
-                Class<?> clase = Class.forName(nombreClase);
-                Intent intent = new Intent(this, clase);
-                intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
-                startActivity(intent);
-                finish();
-                return;
-            } catch (ClassNotFoundException ignored) {
-                // Probamos con el siguiente nombre.
-            }
-        }
-
+    private void irAPantallaInicial() {
+        Intent intent = new Intent(this, MainActivity.class);
+        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+        startActivity(intent);
         finish();
     }
 
-    private int getIdPorNombre(String nombreId) {
-        return getResources().getIdentifier(nombreId, "id", getPackageName());
+    private void abrirActividad(Class<?> clase) {
+        try {
+            Intent intent = new Intent(this, clase);
+            startActivity(intent);
+        } catch (Exception e) {
+            Toast.makeText(this, "Pantalla no disponible", Toast.LENGTH_SHORT).show();
+        }
     }
 
     @SuppressWarnings("unchecked")

@@ -1,6 +1,7 @@
 package com.example.sena;
 
 import android.content.Context;
+import android.text.TextUtils;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -61,13 +62,31 @@ public class RankingManager {
 
         if (context == null) return lista;
 
-        String usuarioActual = AdminSesiones.getLoggedUser(context);
+        SesionManager sesionManager = new SesionManager(context);
 
-        if (usuarioActual == null || usuarioActual.trim().isEmpty()) {
+        if (!sesionManager.haySesion()) {
             return lista;
         }
 
-        String nombre = Administracion.getNombre(context, usuarioActual);
+        String usuarioActual = sesionManager.getUsername();
+        String nombre = sesionManager.getNombre();
+
+        if (TextUtils.isEmpty(usuarioActual)) {
+            usuarioActual = sesionManager.getCorreo();
+        }
+
+        if (TextUtils.isEmpty(usuarioActual)) {
+            usuarioActual = "usuario";
+        }
+
+        if (TextUtils.isEmpty(nombre)) {
+            nombre = usuarioActual;
+        }
+
+        /*
+         * Estos datos siguen como respaldo local.
+         * La versión buena del ranking debe venir del backend.
+         */
         int puntos = Administracion.getPuntos(context, usuarioActual);
         int nivel = Administracion.getNivel(context, usuarioActual);
         int racha = Administracion.getRacha(context, usuarioActual);
@@ -76,18 +95,13 @@ public class RankingManager {
         lista.add(new RankingItem(
                 1,
                 usuarioActual,
-                nombre == null || nombre.trim().isEmpty() ? usuarioActual : nombre,
+                nombre,
                 puntos,
                 nivel,
                 racha,
                 avatar
         ));
 
-        /*
-         * Ranking local limitado:
-         * por ahora solo aparece el usuario actual.
-         * Con Spring Boot aquí se cargará el ranking global real.
-         */
         Collections.sort(lista, (a, b) -> Integer.compare(b.getPuntos(), a.getPuntos()));
 
         List<RankingItem> conPosiciones = new ArrayList<>();
@@ -110,10 +124,21 @@ public class RankingManager {
     }
 
     public static int obtenerPosicionUsuario(Context context) {
-        List<RankingItem> ranking = obtenerRankingLocal(context);
-        String user = AdminSesiones.getLoggedUser(context);
+        if (context == null) return -1;
 
-        if (user == null) return -1;
+        SesionManager sesionManager = new SesionManager(context);
+
+        String user = sesionManager.getUsername();
+
+        if (TextUtils.isEmpty(user)) {
+            user = sesionManager.getCorreo();
+        }
+
+        if (TextUtils.isEmpty(user)) {
+            return -1;
+        }
+
+        List<RankingItem> ranking = obtenerRankingLocal(context);
 
         for (RankingItem item : ranking) {
             if (user.equalsIgnoreCase(item.getUsuario())) {

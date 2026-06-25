@@ -8,7 +8,15 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.sena.api.ApiClient;
+import com.example.sena.api.AuthApi;
+import com.example.sena.dto.LoginRequest;
+import com.example.sena.dto.LoginResponse;
 import com.google.android.material.button.MaterialButton;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 public class InicioSesion extends AppCompatActivity {
 
@@ -18,10 +26,17 @@ public class InicioSesion extends AppCompatActivity {
     private MaterialButton btnEntrar;
     private MaterialButton btnRegresar;
 
+    private AuthApi authApi;
+    private SesionManager sesionManager;
+    private boolean loginEnProceso = false;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_inicio_sesion);
+
+        authApi = ApiClient.getRetrofit().create(AuthApi.class);
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarEventos();
@@ -37,11 +52,12 @@ public class InicioSesion extends AppCompatActivity {
 
     private void configurarEventos() {
         btnEntrar.setOnClickListener(v -> iniciarSesion());
-
         btnRegresar.setOnClickListener(v -> regresarPantallaInicial());
     }
 
     private void iniciarSesion() {
+        if (loginEnProceso) return;
+
         String usuario = obtenerTexto(etUsuarioLogin);
         String pass = obtenerTexto(etContrasenaLogin);
 
@@ -59,51 +75,79 @@ public class InicioSesion extends AppCompatActivity {
             return;
         }
 
-        int resultado = Administracion.login(this, usuario, pass);
+        loginEnProceso = true;
+        actualizarBotonEntrar(false, "Entrando...");
 
-        switch (resultado) {
-            case 0:
-                abrirInicio(usuario);
-                break;
+        LoginRequest request = new LoginRequest(usuario, pass);
 
-            case 1:
-                etUsuarioLogin.setError("Ese usuario no existe");
-                etUsuarioLogin.requestFocus();
-                Toast.makeText(this, "Ese usuario no existe. Regístrate primero.", Toast.LENGTH_SHORT).show();
-                break;
+        authApi.login(request).enqueue(new Callback<LoginResponse>() {
+            @Override
+            public void onResponse(Call<LoginResponse> call, Response<LoginResponse> response) {
+                loginEnProceso = false;
+                actualizarBotonEntrar(true, "Entrar");
 
-            case 2:
-                etContrasenaLogin.setError("Contraseña incorrecta");
-                etContrasenaLogin.requestFocus();
-                Toast.makeText(this, "Contraseña incorrecta.", Toast.LENGTH_SHORT).show();
-                break;
+                if (!response.isSuccessful() || response.body() == null) {
+                    etUsuarioLogin.setError("Revisa tu usuario");
+                    etContrasenaLogin.setError("Revisa tu contraseña");
+                    Toast.makeText(InicioSesion.this, "Usuario o contraseña incorrectos", Toast.LENGTH_SHORT).show();
+                    return;
+                }
 
-            case 3:
-            default:
-                Toast.makeText(this, "Completa usuario y contraseña.", Toast.LENGTH_SHORT).show();
-                break;
+                LoginResponse loginResponse = response.body();
+
+                if (loginResponse.getUsuario() == null || TextUtils.isEmpty(loginResponse.getToken())) {
+                    Toast.makeText(InicioSesion.this, "Respuesta inválida del servidor", Toast.LENGTH_SHORT).show();
+                    return;
+                }
+
+                sesionManager.guardarSesion(
+                        loginResponse.getToken(),
+                        loginResponse.getUsuario().getId(),
+                        loginResponse.getUsuario().getNombre(),
+                        loginResponse.getUsuario().getUsername(),
+                        loginResponse.getUsuario().getCorreo()
+                );
+
+                if (!sesionManager.haySesion()) {
+                    Toast.makeText(InicioSesion.this, "No se pudo guardar la sesión", Toast.LENGTH_SHORT).show();
+                    return;
+                }
+
+                String nombre = loginResponse.getUsuario().getNombre();
+                if (TextUtils.isEmpty(nombre)) {
+                    nombre = loginResponse.getUsuario().getUsername();
+                }
+
+                abrirInicio(nombre);
+            }
+
+            @Override
+            public void onFailure(Call<LoginResponse> call, Throwable t) {
+                loginEnProceso = false;
+                actualizarBotonEntrar(true, "Entrar");
+
+                Toast.makeText(
+                        InicioSesion.this,
+                        "No se pudo conectar con el servidor: " + t.getMessage(),
+                        Toast.LENGTH_LONG
+                ).show();
+            }
+        });
+    }
+
+    private void actualizarBotonEntrar(boolean enabled, String text) {
+        if (btnEntrar != null) {
+            btnEntrar.setEnabled(enabled);
+            btnEntrar.setText(text);
         }
     }
 
-    private void abrirInicio(String usuario) {
-        /*
-         * Administracion.login(...) ya guarda la sesión.
-         * No hace falta volver a llamar SessionManager.setLoggedUser(...).
-         */
-
-        String userLogueado = AdminSesiones.getLoggedUser(this);
-
-        if (TextUtils.isEmpty(userLogueado)) {
-            userLogueado = usuario;
+    private void abrirInicio(String nombreUsuario) {
+        if (TextUtils.isEmpty(nombreUsuario)) {
+            nombreUsuario = "usuario";
         }
 
-        String nombre = Administracion.getNombre(this, userLogueado);
-
-        if (TextUtils.isEmpty(nombre)) {
-            nombre = userLogueado;
-        }
-
-        Toast.makeText(this, "Bienvenido " + nombre, Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "Bienvenido " + nombreUsuario, Toast.LENGTH_SHORT).show();
 
         Intent intent = new Intent(this, Inicio.class);
         intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
@@ -112,33 +156,9 @@ public class InicioSesion extends AppCompatActivity {
     }
 
     private void regresarPantallaInicial() {
-        boolean abierto = abrirPrimeraPantallaDisponible(
-                "com.example.sena.MainActivity",
-                "com.example.sena.Bienvenida"
-        );
-
-        if (!abierto) {
-            finish();
-        }
-    }
-
-    private boolean abrirPrimeraPantallaDisponible(String... nombresClases) {
-        for (String nombreClase : nombresClases) {
-            try {
-                Class<?> clase = Class.forName(nombreClase);
-                Intent intent = new Intent(this, clase);
-                startActivity(intent);
-                finish();
-                return true;
-            } catch (ClassNotFoundException ignored) {
-                // Probamos el siguiente nombre.
-            } catch (Exception e) {
-                Toast.makeText(this, "No se pudo abrir la pantalla", Toast.LENGTH_SHORT).show();
-                return false;
-            }
-        }
-
-        return false;
+        Intent intent = new Intent(this, MainActivity.class);
+        startActivity(intent);
+        finish();
     }
 
     private String obtenerTexto(EditText editText) {

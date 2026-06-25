@@ -30,6 +30,7 @@ public class JuegoCrucigramaActivity extends AppCompatActivity {
 
     private int puntos = 0;
     private boolean resultadoGuardado = false;
+    private SesionManager sesionManager;
 
     private final String[] respuestas = {
             "A", "B", "C", "D", "E", "F", "G", "H"
@@ -38,6 +39,8 @@ public class JuegoCrucigramaActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        sesionManager = new SesionManager(this);
 
         if (!validarAccesoPremium()) {
             return;
@@ -51,7 +54,7 @@ public class JuegoCrucigramaActivity extends AppCompatActivity {
     }
 
     private boolean validarAccesoPremium() {
-        if (!AdminSesiones.isLoggedIn(this)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para jugar Crucigrama", Toast.LENGTH_SHORT).show();
             finish();
             return false;
@@ -117,14 +120,12 @@ public class JuegoCrucigramaActivity extends AppCompatActivity {
         if (!resultadoGuardado) {
             int puntosGanados = puntos * 5;
 
-            Administracion.sumarPuntosLogged(this, puntosGanados);
-
-            HistorialManager.registrarActividad(
+            ProgresoBackendHelper.sumarPuntos(
                     this,
+                    puntosGanados,
                     "Juego Premium",
                     "Crucigrama",
-                    "Verificaste el crucigrama con " + puntos + " de " + respuestas.length + " respuestas correctas.",
-                    puntosGanados
+                    "Verificaste el crucigrama con " + puntos + " de " + respuestas.length + " respuestas correctas."
             );
 
             resultadoGuardado = true;

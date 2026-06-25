@@ -22,21 +22,20 @@ public class Introduccion extends AppCompatActivity {
     private View navProgreso;
     private View navPerfil;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_introduccion);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarEventos();
     }
 
     private void inicializarVistas() {
-        /*
-         * Estos IDs vienen heredados del layout original.
-         * Aunque los nombres digan Familia/Pronombres/etc.,
-         * aquí representan Abecedario/Colores/Números/etc.
-         */
         itemAbecedario = findViewByIdSeguro(R.id.itemFamilia);
         itemColores = findViewByIdSeguro(R.id.itemPronombres);
         itemNumeros = findViewByIdSeguro(R.id.itemTiempo);
@@ -54,45 +53,31 @@ public class Introduccion extends AppCompatActivity {
 
     private void configurarEventos() {
         if (itemAbecedario != null) {
-            itemAbecedario.setOnClickListener(v ->
-                    abrirActividad(AbecedarioMenuActivity.class)
-            );
+            itemAbecedario.setOnClickListener(v -> abrirActividad(AbecedarioMenuActivity.class));
         }
 
         if (itemColores != null) {
-            itemColores.setOnClickListener(v ->
-                    abrirActividad(Colores.class)
-            );
+            itemColores.setOnClickListener(v -> abrirActividad(Colores.class));
         }
 
         if (itemNumeros != null) {
-            itemNumeros.setOnClickListener(v ->
-                    abrirActividad(Numeros.class)
-            );
+            itemNumeros.setOnClickListener(v -> abrirActividad(Numeros.class));
         }
 
         if (itemAlimentos != null) {
-            itemAlimentos.setOnClickListener(v ->
-                    abrirActividad(Alimentos.class)
-            );
+            itemAlimentos.setOnClickListener(v -> abrirActividad(Alimentos.class));
         }
 
         if (itemAnimales != null) {
-            itemAnimales.setOnClickListener(v ->
-                    abrirActividad(Animales.class)
-            );
+            itemAnimales.setOnClickListener(v -> abrirActividad(Animales.class));
         }
 
         if (itemCuerpo != null) {
-            itemCuerpo.setOnClickListener(v ->
-                    abrirActividad(Cuerpo.class)
-            );
+            itemCuerpo.setOnClickListener(v -> abrirActividad(Cuerpo.class));
         }
 
         if (itemVestimenta != null) {
-            itemVestimenta.setOnClickListener(v ->
-                    abrirActividad(Vestimenta.class)
-            );
+            itemVestimenta.setOnClickListener(v -> abrirActividad(Vestimenta.class));
         }
 
         if (btnRegresar != null) {
@@ -100,22 +85,26 @@ public class Introduccion extends AppCompatActivity {
         }
 
         if (navDiccionario != null) {
-            navDiccionario.setOnClickListener(v ->
-                    abrirActividad(AbecedarioMenuActivity.class)
-            );
+            navDiccionario.setOnClickListener(v -> abrirActividad(AbecedarioMenuActivity.class));
         }
 
         if (navProgreso != null) {
-            navProgreso.setOnClickListener(v ->
-                    abrirActividad(Progreso.class)
-            );
+            navProgreso.setOnClickListener(v -> abrirPantallaPrivada(Progreso.class));
         }
 
         if (navPerfil != null) {
-            navPerfil.setOnClickListener(v ->
-                    abrirActividad(Perfil.class)
-            );
+            navPerfil.setOnClickListener(v -> abrirPantallaPrivada(Perfil.class));
         }
+    }
+
+    private void abrirPantallaPrivada(Class<?> clase) {
+        if (!sesionManager.haySesion()) {
+            Toast.makeText(this, "Inicia sesión para continuar", Toast.LENGTH_SHORT).show();
+            abrirActividad(InicioSesion.class);
+            return;
+        }
+
+        abrirActividad(clase);
     }
 
     private void abrirActividad(Class<?> clase) {

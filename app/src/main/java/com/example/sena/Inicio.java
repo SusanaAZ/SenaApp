@@ -21,19 +21,21 @@ public class Inicio extends AppCompatActivity {
     private View navProgreso;
     private View navPerfil;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        if (!AdminSesiones.isLoggedIn(this)) {
+        sesionManager = new SesionManager(this);
+
+        if (!sesionManager.haySesion()) {
             abrirLoginLimpiandoPila();
             return;
         }
 
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_inicio);
-
-        AdminSesiones.guardarUltimaPantalla(this, "Inicio");
 
         inicializarVistas();
         configurarEventos();
@@ -54,9 +56,7 @@ public class Inicio extends AppCompatActivity {
 
     private void configurarEventos() {
         if (btnIntroduccion != null) {
-            btnIntroduccion.setOnClickListener(v ->
-                    abrirActividad(Introduccion.class)
-            );
+            btnIntroduccion.setOnClickListener(v -> abrirActividad(Introduccion.class));
         }
 
         if (btnBasico != null) {
@@ -72,41 +72,27 @@ public class Inicio extends AppCompatActivity {
         }
 
         if (btnJuegos != null) {
-            btnJuegos.setOnClickListener(v ->
-                    abrirActividad(Juegos.class)
-            );
+            btnJuegos.setOnClickListener(v -> abrirActividad(Juegos.class));
         }
 
         if (btnCuestionarios != null) {
-            btnCuestionarios.setOnClickListener(v ->
-                    abrirActividad(Cuestionarios.class)
-            );
+            btnCuestionarios.setOnClickListener(v -> abrirActividad(Cuestionarios.class));
         }
 
         if (navAbecedarioMenuActivity != null) {
-            navAbecedarioMenuActivity.setOnClickListener(v ->
-                    abrirActividad(AbecedarioMenuActivity.class)
-            );
+            navAbecedarioMenuActivity.setOnClickListener(v -> abrirActividad(AbecedarioMenuActivity.class));
         }
 
         if (navProgreso != null) {
-            navProgreso.setOnClickListener(v ->
-                    abrirActividad(Progreso.class)
-            );
+            navProgreso.setOnClickListener(v -> abrirActividad(Progreso.class));
         }
 
         if (navPerfil != null) {
-            navPerfil.setOnClickListener(v ->
-                    abrirActividad(Perfil.class)
-            );
+            navPerfil.setOnClickListener(v -> abrirActividad(Perfil.class));
         }
     }
 
     private void abrirBasico() {
-        /*
-         * Básico es gratis, pero respeta el avance de Introducción.
-         * Si después quieres permitir Básico sin completar Introducción, quitamos este bloque.
-         */
         if (!ModuleProgressManager.isModuleCompleted(this, ModuleStructure.INTRO)) {
             int seen = ModuleProgressManager.getSeenCount(this, ModuleStructure.INTRO);
             int total = ModuleStructure.getTotalItemsForModule(ModuleStructure.INTRO);
@@ -123,10 +109,6 @@ public class Inicio extends AppCompatActivity {
     }
 
     private void abrirIntermedio() {
-        /*
-         * Intermedio será Premium.
-         * También revisa avance de Básico para mantener flujo tipo niveles.
-         */
         if (!PremiumManager.esPremium(this)) {
             Toast.makeText(this, "Intermedio forma parte de SENA Premium", Toast.LENGTH_SHORT).show();
             abrirActividad(PremiumActivity.class);
@@ -149,10 +131,6 @@ public class Inicio extends AppCompatActivity {
     }
 
     private void abrirAvanzado() {
-        /*
-         * Avanzado será Premium.
-         * También revisa avance de Intermedio.
-         */
         if (!PremiumManager.esPremium(this)) {
             Toast.makeText(this, "Avanzado forma parte de SENA Premium", Toast.LENGTH_SHORT).show();
             abrirActividad(PremiumActivity.class);
@@ -185,15 +163,13 @@ public class Inicio extends AppCompatActivity {
 
     private void abrirLoginLimpiandoPila() {
         boolean abierto = abrirPrimeraPantallaDisponibleLimpiandoPila(
-                "com.example.sena.InicioSesion",
-                "com.example.sena.Login",
-                "com.example.sena.IniciarSesion",
-                "com.example.sena.LoginActivity",
-                "com.example.sena.Bienvenida"
+                "com.example.sena.Bienvenida",
+                "com.example.sena.MainActivity",
+                "com.example.sena.InicioSesion"
         );
 
         if (!abierto) {
-            Toast.makeText(this, "No se encontró pantalla de inicio de sesión", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "No se encontró pantalla inicial", Toast.LENGTH_LONG).show();
             finish();
         }
     }

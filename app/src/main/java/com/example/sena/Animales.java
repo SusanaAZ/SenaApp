@@ -221,15 +221,12 @@ public class Animales extends AppCompatActivity {
 
         int puntosGanados = puntos * 10;
 
-        Administracion.sumarPuntosLogged(this, puntosGanados);
-        Administracion.registrarLeccionCompletadaLogged(this);
-
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntosGanados,
                 "Cuestionario",
                 "Cuestionario de Animales",
-                "Completaste el cuestionario de animales con " + puntos + " de " + videos.length + " respuestas correctas.",
-                puntosGanados
+                "Completaste el cuestionario de animales con " + puntos + " de " + videos.length + " respuestas correctas."
         );
 
         new AlertDialog.Builder(this)

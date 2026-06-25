@@ -19,11 +19,15 @@ public class Cuestionarios extends AppCompatActivity {
     private View navProgreso;
     private View navPerfil;
 
+    private SesionManager sesionManager;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_cuestionarios);
+
+        sesionManager = new SesionManager(this);
 
         inicializarVistas();
         configurarEventos();
@@ -62,21 +66,15 @@ public class Cuestionarios extends AppCompatActivity {
         }
 
         if (navDiccionario != null) {
-            navDiccionario.setOnClickListener(v ->
-                    abrirActividad(AbecedarioMenuActivity.class)
-            );
+            navDiccionario.setOnClickListener(v -> abrirActividad(AbecedarioMenuActivity.class));
         }
 
         if (navProgreso != null) {
-            navProgreso.setOnClickListener(v ->
-                    abrirActividad(Progreso.class)
-            );
+            navProgreso.setOnClickListener(v -> abrirActividad(Progreso.class));
         }
 
         if (navPerfil != null) {
-            navPerfil.setOnClickListener(v ->
-                    abrirActividad(Perfil.class)
-            );
+            navPerfil.setOnClickListener(v -> abrirActividad(Perfil.class));
         }
     }
 
@@ -90,9 +88,9 @@ public class Cuestionarios extends AppCompatActivity {
     }
 
     private void abrirActividadPremium(Class<?> activityDestino, String nombreSeccion) {
-        if (!AdminSesiones.isLoggedIn(this)) {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para acceder a " + nombreSeccion, Toast.LENGTH_SHORT).show();
-            abrirLogin();
+            abrirActividad(InicioSesion.class);
             return;
         }
 
@@ -105,48 +103,9 @@ public class Cuestionarios extends AppCompatActivity {
         abrirActividad(activityDestino);
     }
 
-    private void abrirLogin() {
-        abrirPrimeraPantallaDisponible(
-                "com.example.sena.Login",
-                "com.example.sena.IniciarSesion",
-                "com.example.sena.InicioSesion",
-                "com.example.sena.LoginActivity"
-        );
-    }
-
     private void regresarInicio() {
-        /*
-         * Intentamos volver al inicio principal. Si no existe alguna clase,
-         * prueba con las demás. Si ninguna existe, simplemente cierra pantalla.
-         */
-        boolean abierto = abrirPrimeraPantallaDisponible(
-                "com.example.sena.Inicio",
-                "com.example.sena.MenuActivity",
-                "com.example.sena.MainActivity"
-        );
-
-        if (abierto) {
-            finish();
-        } else {
-            finish();
-        }
-    }
-
-    private boolean abrirPrimeraPantallaDisponible(String... nombresClases) {
-        for (String nombreClase : nombresClases) {
-            try {
-                Class<?> clase = Class.forName(nombreClase);
-                Intent intent = new Intent(this, clase);
-                startActivity(intent);
-                return true;
-            } catch (ClassNotFoundException ignored) {
-                // Probamos con el siguiente nombre.
-            } catch (Exception e) {
-                Toast.makeText(this, "No se pudo abrir la pantalla", Toast.LENGTH_SHORT).show();
-                return false;
-            }
-        }
-
-        return false;
+        Intent intent = new Intent(this, Inicio.class);
+        startActivity(intent);
+        finish();
     }
 }

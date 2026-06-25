@@ -317,14 +317,12 @@ public class JuegoParejasActivity extends AppCompatActivity {
     private void finalizarJuego() {
         juegoTerminado = true;
 
-        Administracion.sumarPuntosLogged(this, puntos);
-
-        HistorialManager.registrarActividad(
+        ProgresoBackendHelper.sumarPuntos(
                 this,
+                puntos,
                 "Juego",
                 "Encuentra las parejas",
-                "Completaste el juego de parejas con " + puntos + " puntos en " + intentos + " intentos.",
-                puntos
+                "Completaste el juego de parejas con " + puntos + " puntos en " + intentos + " intentos."
         );
 
         new AlertDialog.Builder(this)

@@ -1,6 +1,7 @@
 package com.example.sena;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 
 public class Quiz {
@@ -20,7 +21,7 @@ public class Quiz {
         this.id = limpiar(id);
         this.title = limpiar(title);
         this.level = limpiar(level);
-        this.questions = questions != null ? questions : new ArrayList<>();
+        this.questions = questions == null ? new ArrayList<>() : new ArrayList<>(questions);
         this.premium = premium;
         this.pointsPerCorrect = Math.max(1, pointsPerCorrect);
     }
@@ -38,7 +39,7 @@ public class Quiz {
     }
 
     public List<Question> getQuestions() {
-        return questions;
+        return Collections.unmodifiableList(questions);
     }
 
     public boolean isPremium() {
@@ -50,7 +51,7 @@ public class Quiz {
     }
 
     public int getTotalQuestions() {
-        return questions == null ? 0 : questions.size();
+        return questions.size();
     }
 
     public int getMaxPoints() {
@@ -60,12 +61,11 @@ public class Quiz {
     public boolean isValid() {
         return !id.isEmpty()
                 && !title.isEmpty()
-                && questions != null
                 && !questions.isEmpty();
     }
 
     public Question getQuestionAt(int index) {
-        if (questions == null || index < 0 || index >= questions.size()) {
+        if (index < 0 || index >= questions.size()) {
             return null;
         }
 

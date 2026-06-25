@@ -7,7 +7,15 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.sena.api.ApiClient;
+import com.example.sena.api.AuthApi;
+import com.example.sena.dto.CambiarPasswordRequest;
+import com.example.sena.dto.MensajeResponse;
 import com.google.android.material.textfield.TextInputEditText;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 public class CambiarContrasenaActivity extends AppCompatActivity {
 
@@ -18,15 +26,23 @@ public class CambiarContrasenaActivity extends AppCompatActivity {
     private Button btnGuardarContrasena;
     private Button btnRegresarContrasena;
 
-    private String usuarioActual = "";
+    private SesionManager sesionManager;
+    private AuthApi authApi;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_cambiar_contrasena);
 
+        sesionManager = new SesionManager(this);
+        authApi = ApiClient.getRetrofit().create(AuthApi.class);
+
         inicializarVistas();
-        validarSesion();
+
+        if (!validarSesion()) {
+            return;
+        }
+
         configurarEventos();
     }
 
@@ -39,13 +55,14 @@ public class CambiarContrasenaActivity extends AppCompatActivity {
         btnRegresarContrasena = findViewById(R.id.btnRegresarContrasena);
     }
 
-    private void validarSesion() {
-        usuarioActual = AdminSesiones.getLoggedUser(this);
-
-        if (TextUtils.isEmpty(usuarioActual)) {
+    private boolean validarSesion() {
+        if (!sesionManager.haySesion()) {
             Toast.makeText(this, "Inicia sesión para cambiar tu contraseña", Toast.LENGTH_SHORT).show();
             finish();
+            return false;
         }
+
+        return true;
     }
 
     private void configurarEventos() {
@@ -77,48 +94,85 @@ public class CambiarContrasenaActivity extends AppCompatActivity {
             return;
         }
 
+        if (nueva.length() < 6) {
+            etNuevaContrasena.setError("Usa mínimo 6 caracteres");
+            etNuevaContrasena.requestFocus();
+            return;
+        }
+
         if (TextUtils.isEmpty(confirmar)) {
             etConfirmarContrasena.setError("Confirma la nueva contraseña");
             etConfirmarContrasena.requestFocus();
             return;
         }
 
-        int resultado = Administracion.cambiarPassword(
-                this,
-                usuarioActual,
-                actual,
-                nueva,
-                confirmar
-        );
+        if (!nueva.equals(confirmar)) {
+            etConfirmarContrasena.setError("Las contraseñas no coinciden");
+            etConfirmarContrasena.requestFocus();
+            return;
+        }
 
-        switch (resultado) {
-            case 0:
-                Toast.makeText(this, "Contraseña actualizada", Toast.LENGTH_SHORT).show();
-                finish();
-                break;
+        enviarCambioPassword(actual, nueva, confirmar);
+    }
 
-            case 1:
-                Toast.makeText(this, "Completa todos los campos", Toast.LENGTH_SHORT).show();
-                break;
+    private void enviarCambioPassword(String actual, String nueva, String confirmar) {
+        if (btnGuardarContrasena != null) {
+            btnGuardarContrasena.setEnabled(false);
+            btnGuardarContrasena.setText("Guardando...");
+        }
 
-            case 2:
-                etContrasenaActual.setError("Contraseña actual incorrecta");
-                etContrasenaActual.requestFocus();
-                break;
+        CambiarPasswordRequest request = new CambiarPasswordRequest(actual, nueva, confirmar);
 
-            case 3:
-                etNuevaContrasena.setError("Usa mínimo 6 caracteres");
-                etNuevaContrasena.requestFocus();
-                break;
+        authApi.cambiarPassword(sesionManager.getBearerToken(), request)
+                .enqueue(new Callback<MensajeResponse>() {
+                    @Override
+                    public void onResponse(Call<MensajeResponse> call, Response<MensajeResponse> response) {
+                        restaurarBoton();
 
-            case 4:
-                etConfirmarContrasena.setError("Las contraseñas no coinciden");
-                etConfirmarContrasena.requestFocus();
-                break;
+                        if (response.isSuccessful()) {
+                            Toast.makeText(
+                                    CambiarContrasenaActivity.this,
+                                    "Contraseña actualizada",
+                                    Toast.LENGTH_SHORT
+                            ).show();
+                            finish();
+                            return;
+                        }
 
-            default:
-                Toast.makeText(this, "No se pudo cambiar la contraseña", Toast.LENGTH_SHORT).show();
-                break;
+                        manejarError(response.code());
+                    }
+
+                    @Override
+                    public void onFailure(Call<MensajeResponse> call, Throwable t) {
+                        restaurarBoton();
+
+                        Toast.makeText(
+                                CambiarContrasenaActivity.this,
+                                "Error de conexión con el servidor",
+                                Toast.LENGTH_SHORT
+                        ).show();
+                    }
+                });
+    }
+
+    private void manejarError(int code) {
+        if (code == 401) {
+            Toast.makeText(this, "Sesión inválida. Inicia sesión nuevamente.", Toast.LENGTH_LONG).show();
+            return;
+        }
+
+        if (code == 500) {
+            Toast.makeText(this, "No se pudo cambiar la contraseña. Revisa los datos.", Toast.LENGTH_LONG).show();
+            return;
+        }
+
+        Toast.makeText(this, "No se pudo cambiar la contraseña. Código: " + code, Toast.LENGTH_LONG).show();
+    }
+
+    private void restaurarBoton() {
+        if (btnGuardarContrasena != null) {
+            btnGuardarContrasena.setEnabled(true);
+            btnGuardarContrasena.setText("Guardar contraseña");
         }
     }
 
